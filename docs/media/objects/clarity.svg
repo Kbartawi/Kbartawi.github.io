@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" stroke="#172943" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="rotate(28)">
+      <path d="M0 0v5" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(20)">
+      <circle cx="2" cy="2" r=".7" stroke="none" fill="#fffaeb"/>
+    </pattern>
+    <linearGradient id="enamel" x1="0" x2="1" y1=".3" y2=".85">
+      <stop stop-color="#fffaeb"/>
+      <stop offset=".58" stop-color="#faf1da"/>
+      <stop offset="1" stop-color="#b7b6ae"/>
+    </linearGradient>
+    <g id="screw">
+      <circle r="3.7" fill="#fffaeb" stroke-width="1.6"/>
+      <path d="M-1.5 1.5 1.5-1.5" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <ellipse cx="230" cy="250" rx="118" ry="9" stroke="none" fill="#172943" opacity=".13"/>
+  <!-- Spring steel headband and padded lining. -->
+  <path stroke-width="2.6" fill="#172943" d="M115 147C95-14 350-38 354 128l-19 3C327 9 152 25 155 142Z"/>
+  <path stroke="#fffaeb" stroke-dasharray="2 4" d="M139 123C143 11 310-7 336 110"/>
+  <path stroke-width="2.5" fill="url(#enamel)" d="M116 150C88-9 310-39 335 117l-7 7C308-14 105 7 127 150Z"/>
+  <path stroke-width="1.15" d="M119 131C109-5 295-24 327 104"/>
+  <path stroke="#fffaeb" stroke-width="1.4" d="M213 22q58-13 108 27"/>
+  <path fill="#ff5629" stroke-width="2.3" d="m309 73 25-9 11 21-26 9Z"/>
+  <path stroke-width="2" d="m315 76 19-7"/>
+  <!-- Inner cup and perforated cushion. -->
+  <g transform="translate(322 151) rotate(-13)">
+    <rect x="1" y="-79" width="15" height="51" rx="4" fill="#fffaeb" stroke-width="2.2"/>
+    <path stroke-width="1.3" d="M11-77v41M5-72h3m-3 5h3m-3 5h3M5-57h3"/>
+    <path fill="url(#enamel)" stroke-width="2.5" d="M-7-52Q2-56 19-52c40 12 42 95 4 107q-9 3-30 1Z"/>
+    <path fill="url(#hatch)" stroke="none" d="M-7-48c39-7 45 75 43 94q-8 12-43 10Z"/>
+    <path stroke-width="1.8" d="M22-50c21 13 29 82 0 105"/>
+    <path fill="#172943" stroke-width="2.4" d="M-15-52C34-61 39 54-6 57c-52 4-58-102-9-109Z"/>
+    <ellipse cx="-14" cy="3" rx="20" ry="35" fill="url(#mesh)" stroke="#fffaeb" stroke-width="1.2"/>
+    <path stroke="#fffaeb" stroke-width="1.1" d="M-30-38C-2-68 32 9 2 43M-39-21q-9 23 2 48m10 13q11 15 25 8"/>
+    <path stroke-width="2.4" stroke="#fffaeb" d="M43-15v25"/>
+    <use href="#screw" x="42" y="1"/>
+  </g>
+  <!-- Near cup, adjustment rail and yoke. -->
+  <path fill="#ff5629" stroke-width="2.4" d="m112 78 30 6-5 22-31-6Z"/>
+  <path stroke-width="1.3" d="m113 82 24 5-3 14"/>
+  <path fill="#fffaeb" stroke-width="2.2" d="m113 102 17 3-7 40-17-4Z"/>
+  <path stroke-width="1.4" d="m117 104-7 34m11-28 5 1m-6 4 5 1m-6 4 5 1"/>
+  <g transform="translate(149 169) rotate(13)">
+    <path fill="#172943" stroke-width="2.6" d="M-4-57h24c54 0 54 113 3 113H-4Z"/>
+    <path stroke="#fffaeb" stroke-width="1.2" d="M16-52C53-51 68 27 27 51m3-98q20 11 23 46"/>
+    <path fill="#ff5629" stroke-width="2.3" d="M-9-56H5C52-56 52 55 6 55H-9Z"/>
+    <path fill="url(#enamel)" stroke-width="2.6" d="M-21-53q5-3 19-3c45 0 49 111 1 111q-11 0-21-3c-38-11-39-92 1-105Z"/>
+    <path fill="url(#hatch)" stroke="none" d="M-21-53C25-64 35 44-16 53l16 1C46 43 39-63-2-55Z"/>
+    <ellipse cx="-13" rx="35" ry="53" stroke-width="1.7"/>
+    <ellipse cx="-14" rx="28" ry="44" stroke-width="1.4"/>
+    <g stroke-width="3">
+      <path d="M-21-12h14M-24-6h20M-26 0h24M-24 6h20m-17 6h14"/>
+    </g>
+    <use href="#screw" x="-15" y="-32"/>
+    <use href="#screw" x="-15" y="32"/>
+    <path d="M-40 12Q-57 14-55-3l6-45q1-6 8-6h15" stroke-width="9"/>
+    <path d="M-40 12Q-57 14-55-3l6-45q1-6 8-6h15" stroke="#fffaeb" stroke-width="4.5"/>
+    <use href="#screw" x="-39" y="12"/>
+  </g>
+  <!-- Articulated microphone arm. -->
+  <path d="M166 185c30 47 53 63 119 52" stroke-width="10"/>
+  <path d="M166 185c30 47 53 63 119 52" stroke="#fffaeb" stroke-width="4.6"/>
+  <path d="M182 209q8 11 23 20" stroke-width="10" stroke-dasharray="1.6 2"/>
+  <circle cx="166" cy="185" r="13" fill="#172943" stroke-width="2.5"/>
+  <circle cx="164" cy="184" r="10" fill="#ff5629" stroke-width="2.2"/>
+  <use href="#screw" x="164" y="184"/>
+  <g transform="translate(291 236) rotate(-10)">
+    <rect x="-26" y="-6" width="17" height="12" rx="2" fill="#ff5629" stroke-width="2"/>
+    <rect x="-17" y="-12" width="43" height="24" rx="11" fill="#172943" stroke-width="2"/>
+    <rect x="-14" y="-9" width="36" height="18" rx="8" fill="url(#mesh)"/>
+    <path d="M-9-7H9" stroke="#fffaeb" stroke-width="1.6"/>
+  </g>
+</svg>

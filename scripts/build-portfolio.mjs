@@ -1,3 +1,4 @@
+import { renderHome } from './render-home.mjs';
 import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir, access, rm } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
@@ -126,22 +127,6 @@ function visual(p) {
  if(p.slug==='sanad') return `<div class="project-art art-oris" role="img" aria-label="Illustrative Sanad enterprise support conversation with human handoff. Not a product screenshot."><div class="support-ui"><div class="support-header"><span class="support-avatar">س</span><div><strong>Support<br>conversation</strong></div><span class="online-dot"></span></div><div class="support-message customer" lang="ar" dir="rtl">أحتاج مساعدة في طلبي</div><div class="support-message agent">I can help with that from your knowledge base.<br><strong>Handing over to your support team.</strong></div><div class="support-source"><span>●</span><div>Company knowledge<br><strong>Human handoff when needed</strong></div></div></div><span class="art-label">ILLUSTRATIVE SUPPORT AGENT</span></div>`;
  return `<div class="project-art art-quote"><div class="quote-window"><div class="quote-toolbar"><span>quote operations<span>.</span></span><span>SAMPLE QUOTATION</span></div><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"></div><div class="quote-chip">Review the quotation ${arrow}</div><span class="art-label">FICTIONAL SAMPLE DATA</span></div>`;
 }
-function categoryOf(p) {
- return ['frame', 'mandoob'].includes(p.slug) ? 'personal' : p.model === 'B2B' ? 'business' : 'creative';
-}
-function card(p,index) {
- return `<article class="project-card ${escape(p.theme)}" data-category="${categoryOf(p)}"><a class="card-link" href="${profileUrl(p)}"><div class="card-top">${mark(p)}<span>${String(index+1).padStart(2,'0')} / ${escape(p.category)}</span></div>${visual(p)}<div class="card-body"><div class="card-meta">${tag(p.model)}${tag(p.cardStage || p.stage,'stage')}</div><h3>${escape(p.headline[0])}<br><em>${escape(p.headline[1])}</em></h3><p>${escape(p.summary)}</p><div class="card-bottom"><span>For ${escape(p.cardAudience || p.audience)}</span><span class="card-arrow" aria-hidden="true">↗</span></div></div></a></article>`;
-}
-function home(){
- const total = data.projects.length;
- const business = data.projects.filter(p => categoryOf(p) === 'business').length;
- const personal = data.projects.filter(p => categoryOf(p) === 'personal').length;
- const creative = data.projects.filter(p => categoryOf(p) === 'creative').length;
- return document(data.title,data.description,'/',`<section class="hero"><p class="eyebrow"><span class="live-dot"></span>KHALED / FOUNDER & PILOT / DUBAI</p><h1>Building AI<br><em>products.</em></h1><div class="hero-bottom"><p>${escape(data.intro).replace(/\n/g, '<br>')}</p><a class="text-action" href="#projects">See the projects <span aria-hidden="true">↓</span></a></div><div class="hero-index"><span>01 / Business software</span><span>02 / Personal tools</span><span>03 / Games</span><span class="index-count">${total} PROJECTS</span></div></section>
- <section id="projects" class="work-section" aria-labelledby="work-heading"><div class="section-bar"><div><p class="eyebrow">PRODUCT PORTFOLIO</p><h2 id="work-heading">Products &amp; research<span>.</span></h2></div><div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All work <span>${total}</span></button><button type="button" data-filter="business" aria-pressed="false">Business <span>${business}</span></button><button type="button" data-filter="personal" aria-pressed="false">Personal tools <span>${personal}</span></button><button type="button" data-filter="creative" aria-pressed="false">Creative <span>${creative}</span></button></div></div><p id="filter-status" class="sr-only" role="status" aria-live="polite">Showing all ${total} projects.</p><div class="project-grid">${data.projects.map(card).join('')}</div></section>
- <section class="about-section" id="about"><div><h2>Founder profile.</h2></div><div><p>${escape(data.about)}</p><p>My aviation background shapes how I work: clear procedures, documented decisions and evidence before calling a product ready.</p><a class="text-action" href="${escape(data.github)}" target="_blank" rel="noopener noreferrer">More on GitHub ${arrow}</a></div></section>
- <section class="colophon"><p class="eyebrow">PRODUCT STATUS</p><p>Each profile includes the target customer, product demos, technical and commercial readiness, and the next validation milestone.</p></section>`);
-}
 function profile(p,index){
  const next=data.projects[(index+1)%data.projects.length];
  const deliverables=p.deliverables||p.features.slice(0,3);const cases=p.useCases||[p.audience];
@@ -174,7 +159,7 @@ function gallery(p) {
 }
 
 await mkdir(out, { recursive: true });
-await writeFile(resolve(out, 'index.html'), home());
+await writeFile(resolve(out, 'index.html'), renderHome(data, origin));
 await writeFile(resolve(out, '.nojekyll'), '');
 await writeFile(resolve(out, '404.html'), document('Page not found / Khaled', 'Return to the portfolio.', '/404.html', '<section class="hero"><p class="eyebrow">404 / PAGE NOT FOUND</p><h1>Back to<br><em>the work.</em></h1><a class="button-primary" href="/">Explore the portfolio ↗</a></section>'));
 await mkdir(resolve(out, 'projects'), { recursive: true });

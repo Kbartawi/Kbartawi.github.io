@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none" stroke="#172943" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="grain" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="rotate(28)">
+      <path d="M0 0v5" opacity=".62" stroke-width="1.2"/>
+    </pattern>
+    <path id="line" d="M0 0c34 7 91 29 110 52m12 3c27-4 66 17 110 43"/>
+    <path id="edge" d="M49 107c38 8 107 30 126 63 33-16 97 30 136 56"/>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2=".97">
+      <stop stop-color="#fffaeb"/>
+      <stop offset=".4" stop-color="#fffaeb"/>
+      <stop offset=".475" stop-color="#c6c4bc"/>
+      <stop offset=".51" stop-color="#f4eddb"/>
+      <stop offset=".56" stop-color="#fffaeb"/>
+    </linearGradient>
+  </defs>
+  <path fill="#172943" opacity=".15" stroke="none" d="M56 136 183 53l269 121-126 89q-11 4-20-1l-113-53q-12 5-25-5Z"/>
+  <!-- Cloth binding and the rounded spine. -->
+  <g stroke-width="2.4">
+    <path fill="#172943" d="M42 121 161 38l271 120v8l-118 84q-4 3-10 0l-119-54q-14 7-25-9L47 134q-6-3-5-13Z"/>
+    <path fill="#ff5629" d="M43 119 161 35l271 121v4l-119 84q-3 2-7 0l-121-54q-13 6-24-10L44 126q-4-3-1-7Z"/>
+    <path fill="#ece5d7" d="M49 107 165 26l261 118v15l-115 82c-39-26-103-72-136-56-19-33-88-55-126-63Z"/>
+    <path fill="url(#grain)" d="m311 226 115-82v15l-115 82Z"/>
+  </g>
+  <g stroke-width=".85" opacity=".74">
+    <use href="#edge" y="4"/>
+    <use href="#edge" y="8"/>
+    <use href="#edge" y="11"/>
+    <path d="m313 230 100-71m-78 58 91-65m-114 85 26-18"/>
+  </g>
+  <path fill="url(#fold)" stroke-width="2.3" d="M164 25c38 8 107 30 126 63 33-16 97 30 136 56l-115 82c-39-26-103-72-136-56-19-33-88-55-126-63Z"/>
+  <path fill="url(#grain)" opacity=".44" stroke="none" d="M265 65q17 11 25 23 7-4 15-4l-115 82q-8 0-15 4-8-12-25-23Z"/>
+  <path d="m290 88-115 82" stroke-width="1.8"/>
+  <g stroke-width=".9" opacity=".55">
+    <use href="#line" x="159" y="42"/>
+    <use href="#line" x="148" y="50"/>
+    <use href="#line" x="137" y="58"/>
+    <use href="#line" x="126" y="66"/>
+    <use href="#line" x="115" y="74"/>
+    <use href="#line" x="104" y="82"/>
+    <use href="#line" x="93" y="90"/>
+    <use href="#line" x="82" y="98"/>
+  </g>
+  <path stroke="#ff5629" stroke-width="1.3" d="m184 40-95 68m306 28-95 68"/>
+  <path fill="#ff5629" stroke-width="1.8" d="M193 168q9-1 20 3l-7 6v12l-41 35-1-13-19-1 42-31v-7Z"/>
+  <path stroke-width="1.2" d="m187 179 19-2m-51 30 35-29"/>
+  <!-- Fountain pen. -->
+  <path stroke-width="1.8" d="M193 159c7-7 14-2 9 1s-5-8 3-5c11 5 9 9 17 5s11 3 8 6"/>
+  <g transform="translate(229 167) rotate(-29)">
+    <path fill="#172943" stroke="none" opacity=".2" d="M0 0 21 1h121q11 1 8 13H25Z"/>
+    <g stroke-width="2">
+      <path fill="#fffaeb" d="m0 0 16-6 10 2v8L16 6Z"/>
+      <path fill="#172943" d="M23-7h6v2l20-2V7L29 5v2h-6Z"/>
+      <path fill="#ff5629" d="M45-7h93q13 0 13 7t-13 7H45Z"/>
+      <path fill="#172943" d="M98-8h43q13 0 13 8t-13 8H98Z"/>
+      <path fill="#fffaeb" d="M91-8h8V8h-8Z"/>
+      <path fill="#ff5629" d="m139-7-1-3H88l-4 3 4 2 5-1h40l1 3h5Z"/>
+    </g>
+    <path d="M0 0h14m37-6V6m3-12V6"/>
+    <circle cx="14" r="1.2" fill="#172943"/>
+    <path stroke="#fffaeb" stroke-width="1.4" d="M57-4h29M30-2h11m102-2q5 0 7 4M105 4h30"/>
+    <path stroke-width="1.4" d="M57 4h33"/>
+  </g>
+</svg>

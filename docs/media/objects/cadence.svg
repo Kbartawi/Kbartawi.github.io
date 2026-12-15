@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" stroke="#172943" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="rotate(28)">
+      <path d="M0 0v5" stroke-width="1.4"/>
+    </pattern>
+    <g id="ring">
+      <ellipse rx="5" ry="4" cy="13" fill="#172943"/>
+      <path d="M0 13C-10-2-4-20 5-20q10 0 9 20" stroke-width="6.5"/>
+      <path d="M0 13C-10-2-4-20 5-20q10 0 9 20" stroke-width="2.7" stroke="#fff9e9"/>
+    </g>
+    <g id="day">
+      <path d="M-4 0h8" stroke-width="3.6"/>
+    </g>
+    <g id="week">
+      <use href="#day"/>
+      <use href="#day" x="23"/>
+      <use href="#day" x="46"/>
+      <use href="#day" x="69"/>
+      <use href="#day" x="92"/>
+      <use href="#day" x="115" stroke="#ff5629"/>
+      <use href="#day" x="138" stroke="#ff5629"/>
+    </g>
+  </defs>
+  <g transform="translate(-10 1)">
+    <path fill="#172943" opacity=".16" stroke="none" d="m116 199 77-32 220 50-78 43Z"/>
+    <!-- Folded board and gusset. -->
+    <g stroke-width="2.4">
+      <path fill="#172943" d="m160 35 195 54 36 125-58 35-213-56Z"/>
+      <path fill="#ff5629" d="m355 89 4-2 38 125-6 3Z"/>
+      <path fill="#ff5629" d="m331 244 24-16 5 1 31-20 6 3-38 26-4-1-24 15Z"/>
+      <path fill="#f2e9d5" d="m359 104 29 104-39-10Z"/>
+      <path fill="url(#hatch)" d="m359 104 29 104-39-10Z"/>
+      <path fill="#e5ddcc" d="m355 89 7 2-34 160-8-3Z"/>
+    </g>
+    <path d="m358 94-33 152m30-55 26 7"/>
+    <g transform="matrix(1 .276 -.225 1 160 35)">
+      <path fill="#172943" stroke-width="2.4" d="M0 0h195v161H-3V1Z"/>
+      <path fill="#ff5629" d="M-1 4h194v153H-1Z"/>
+      <path fill="#d6cfbe" stroke-width="2" d="M3 0h190l4 4v145q0 3-4 4H8l-5-4Z"/>
+      <path d="M195 4v143q0 4-4 4H6m185-2 5 3"/>
+      <path fill="#fffaeb" stroke-width="2" d="M3 0h190v119l-30 30H6q-3 0-3-3Z"/>
+      <path fill="#ff5629" stroke-width="2" d="M3 0h190v31H3Z"/>
+      <path d="M7 4h182" stroke="#fff9e9" stroke-width="1.4"/>
+      <path d="M3 28h190"/>
+      <g>
+        <use href="#ring" x="24"/>
+        <use href="#ring" x="44"/>
+        <use href="#ring" x="64"/>
+        <use href="#ring" x="132"/>
+        <use href="#ring" x="152"/>
+        <use href="#ring" x="172"/>
+      </g>
+      <g stroke-width=".9" opacity=".75">
+        <path d="M18 45h161v70l-18 17H18ZM41 45v87m23-87v87m23-87v87m23-87v87m23-87v87m23-87v87M18 62h161M18 80h161M18 98h161M18 116h159"/>
+      </g>
+      <g transform="translate(29 54)">
+        <use href="#day" x="46"/>
+        <use href="#day" x="69"/>
+        <use href="#day" x="92"/>
+        <use href="#day" x="115" stroke="#ff5629"/>
+        <use href="#day" x="138" stroke="#ff5629"/>
+        <use href="#week" y="17"/>
+        <use href="#week" y="35"/>
+        <use href="#week" y="53"/>
+        <use href="#day" y="70"/>
+        <use href="#day" x="23" y="70"/>
+        <use href="#day" x="46" y="70"/>
+        <use href="#day" x="69" y="70"/>
+        <path d="M80 23C66 15 48 35 57 44s32-6 25-17c-6-9-20-2-22 2" stroke="#ff5629" stroke-width="3.5"/>
+      </g>
+      <path fill="url(#hatch)" stroke="none" d="M163 149q-7-13-5-28 21 3 35-2Z"/>
+      <path fill="#f1e5cf" stroke-width="1.8" d="M163 149q3-14-2-31 16 5 32 1Z"/>
+    </g>
+  </g>
+</svg>

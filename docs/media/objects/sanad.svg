@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none" stroke="#172943" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="rotate(28)">
+      <path d="M0 0v5" stroke-width="1.5"/>
+    </pattern>
+    <linearGradient id="stock" x1="0" y1="0" x2=".32" y2="1">
+      <stop stop-color="#fffcf1"/>
+      <stop offset="1" stop-color="#f7eedb"/>
+    </linearGradient>
+    <path id="depth" d="m9 7-15 11q-9 7-9 22v65q0 13 10 21l15 10q7 5 19 5h115l40 29 16-11-4-20q22-4 22-29V33Z"/>
+    <g id="stud">
+      <path d="M1-13h-5c-18 0-18 26 0 26h5Z" fill="#172943"/>
+      <circle r="13" cx="1" fill="#ff5629" stroke-width="2.2"/>
+      <path d="M-6-5q3-5 10-4" stroke="#fffaeb" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <path fill="#172943" stroke="none" opacity=".13" d="m86 226 170-32 146 44-74 22-186-29Z"/>
+  <!-- Rear casting. -->
+  <g transform="matrix(-1 -.197 0 1 288 54)">
+    <use href="#depth" fill="#d6cdbb" stroke-width="2.5"/>
+    <use href="#depth" fill="url(#hatch)" stroke-width="2.5"/>
+    <path fill="#172943" d="m11 122 10 12h121l42 36-7-41Z"/>
+    <path fill="url(#stock)" stroke-width="2.6" d="M0 28Q0 0 28 0h162q28 0 28 28v73q0 28-28 28l9 30-44-30H28Q0 129 0 101Z"/>
+    <path stroke-width="1.3" d="M7 28Q7 7 28 7h162q21 0 21 21v73q0 21-21 21h-9l5 19-29-19H28q-21 0-21-21Z"/>
+    <path d="m-11 106 11-7m-12-56L0 34m34 96-10 7m109-7-8 8" stroke-width="1.5"/>
+    <g stroke-width="2.2">
+      <path d="M127 30q4 32 33 34-29 6-33 35-6-29-35-35 29-4 35-34Z" fill="#172943" transform="translate(-5 3)"/>
+      <path d="M127 30q4 32 33 34-29 6-33 35-6-29-35-35 29-4 35-34Z" fill="#ff5629"/>
+      <path d="M168 24q2 15 16 17-14 2-16 17-2-15-16-17 14-2 16-17Z" fill="#fffaeb"/>
+      <path d="M173 75v17m8-8h-16M90 34v12m6-6H84"/>
+    </g>
+    <path d="M128 48q3 10 13 14" stroke="#fffaeb" stroke-width="1.6"/>
+  </g>
+  <!-- Front casting and three raised dots. -->
+  <g transform="matrix(.9 .204 0 .84 209 83)">
+    <use href="#depth" fill="#d6cdbb" stroke-width="2.8"/>
+    <use href="#depth" fill="url(#hatch)" stroke-width="2.8"/>
+    <path fill="#172943" d="m11 122 10 12h121l42 36-7-41Z"/>
+    <path fill="url(#stock)" stroke-width="2.9" d="M0 28Q0 0 28 0h162q28 0 28 28v73q0 28-28 28l9 30-44-30H28Q0 129 0 101Z"/>
+    <path stroke-width="1.5" d="M7 28Q7 7 28 7h162q21 0 21 21v73q0 21-21 21h-9l5 19-29-19H28q-21 0-21-21Z"/>
+    <path d="m-11 106 11-7m-12-56L0 34m34 96-10 7m109-7-8 8" stroke-width="1.5"/>
+    <use href="#stud" x="61" y="65"/>
+    <use href="#stud" x="111" y="65"/>
+    <use href="#stud" x="161" y="65"/>
+  </g>
+</svg>
