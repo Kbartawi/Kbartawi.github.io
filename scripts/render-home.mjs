@@ -36,7 +36,7 @@ function header(url) {
 function hero(intro) {
   return `<section class="hero wrap" aria-labelledby="headline">
     <div class="intro">
-      <p class="eyebrow"><span class="wing" aria-hidden="true"><i></i><i></i><i></i></span>Khaled <span class="slash">/</span> Founder and former pilot<span class="city"><span class="slash">/</span> Dubai</span></p>
+      <p class="eyebrow"><span class="wing" aria-hidden="true"><i></i><i></i><i></i></span>Khaled <span class="slash">/</span> Founder &amp; Pilot<span class="city"><span class="slash">/</span> Dubai</span></p>
       <h1 id="headline">Building AI<br><em>products<span>.</span></em></h1>
       <p class="bio">${escape(intro.split('\n')[0])}</p>
       <a href="#projects" class="jump">View projects ${icon('down')}</a>
@@ -130,7 +130,7 @@ function about(data) {
   return `<section class="about wrap" id="about" aria-labelledby="about-heading">
       <div>
         <p class="eyebrow"><span class="wing" aria-hidden="true"><i></i><i></i><i></i></span>About Khaled</p>
-        <h2 id="about-heading">Founder <em>&amp; pilot<span>.</span></em></h2>
+        <h2 id="about-heading">Founder <em>and former pilot<span>.</span></em></h2>
         <p>${escape(data.intro.split('\n').slice(1).join(' '))}</p>
       </div>
       <div class="biography">
