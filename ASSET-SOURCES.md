@@ -46,7 +46,7 @@ No product layout or styling was invented for these screenshots. Captures were i
 
 The five images come from the Mandoob test app’s screenshot set. They show sample accounts and fictional answers. Full-size WebP files and resized thumbnails retain the original portrait proportions. The embedded video is a web encode of the owner-provided Mandoob demo, including its simulated DEWA portal.
 
-## Reduced portfolio — 29 December 2026
+## Reduced portfolio (29 December 2026)
 
 The portfolio now shows fewer projects, so the sections above describe some files that are no longer here. They remain in Git history.
 

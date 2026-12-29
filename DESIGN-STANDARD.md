@@ -32,7 +32,7 @@ Avoid motivational slogans, founder manifestos, rhyming sales lines and claims t
 - [ ] Run build and check. Review generated content, phone layouts, public deployment and source-of-truth asset captions.
 - [ ] GitHub light/dark portfolio previews must include every project card, complete. Capture the full rendered page before cropping to the project section; a viewport-only screenshot silently truncates the lower rows. `node scripts/capture-previews.mjs` does this and prints the card count. Check image dimensions and visually inspect the last row, then refresh the profile image URLs when publishing.
 
-## Portfolio scope — 29 December 2026
+## Portfolio scope and verification (29 December 2026)
 
 The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl and Quote Operations as products, then Dubai Game and Frame as side projects. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
 
