@@ -9,7 +9,7 @@ export const glance = {
     status: 'Web beta you can try. Preparing a first pilot.'
   },
   oris: {
-    what: 'AI customer service agent for every customer conversation',
+    what: 'AI customer service agent for WhatsApp and web chat',
     industry: 'Retail, travel and hospitality, technology, telecoms', for: 'Customer service teams', buyer: 'Heads of customer service and operations',
     where: 'Arabic-speaking markets · Arabic and English',
     features: ['Answers from documents the business uploads', 'Works on WhatsApp and a website chat', 'Replies in Arabic and English', 'Staff can read every chat and reply'],
