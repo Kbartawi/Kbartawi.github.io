@@ -2,36 +2,36 @@
 // Every line must already be true in the project's catalogue entry. Say what works today.
 export const glance = {
   readycheck: {
-    what: 'Room inspection app for holiday homes and hotels',
-    industry: 'Hospitality', for: 'Cleaners and supervisors', buyer: 'Operations managers and cleaning company owners',
+    what: 'Property care and inspection app for short-term rentals and hotels',
+    industry: 'Short-term rentals and hotels', for: 'Cleaners and supervisors in the field', buyer: 'Rental operators and cleaning companies',
     where: 'Dubai, UAE · English and Arabic',
     features: ['Guided photos for each room', 'Flags visible issues for a supervisor', 'Retake request for a single room', 'Signed-off handover report'],
     status: 'Web beta you can try. Preparing a first pilot.'
   },
   oris: {
-    what: 'AI customer support on WhatsApp and web chat',
-    industry: 'Any business with customer enquiries', for: 'Customer support teams', buyer: 'Support and operations leads',
+    what: 'AI customer service agent for every customer conversation',
+    industry: 'Retail, travel and hospitality, technology, telecoms', for: 'Customer service teams', buyer: 'Heads of customer service and operations',
     where: 'Arabic-speaking markets · Arabic and English',
     features: ['Answers from documents the business uploads', 'Works on WhatsApp and a website chat', 'Replies in Arabic and English', 'Staff can read every chat and reply'],
     status: 'Live app. No verified paying customers yet.'
   },
   manzl: {
-    what: 'AI leasing assistant for property teams',
-    industry: 'Real estate', for: 'Leasing agents and coordinators', buyer: 'Brokerages and property managers',
+    what: 'AI leasing assistant for residential property',
+    industry: 'Residential property', for: 'Leasing teams', buyer: 'Property owners, operators and managers',
     where: 'UAE · English and Arabic',
     features: ['Asks for budget, area, move-in date and cheques', 'Proposes a viewing slot', 'Writes a summary for the agent'],
     status: 'Online demo with simulated WhatsApp. No pilot yet.'
   },
   'quote-operations': {
-    what: 'Quotation software for HVAC equipment sales',
-    industry: 'HVAC and building equipment', for: 'Salespeople and estimators', buyer: 'Sales directors and quotation managers',
+    what: 'AI quoting for equipment distributors',
+    industry: 'Distribution, starting with HVAC', for: 'Inside sales and quotation teams', buyer: 'Distributors and equipment suppliers',
     where: 'UAE · Reads English and Arabic requests',
     features: ['Reads a request from text or PDF', 'Suggests products and shows each price source', 'Flags missing details', 'A second person approves every quotation'],
     status: 'Online sample you can try. No pilot yet.'
   },
   stackline: {
-    what: 'Electricity and maintenance planning for chlorine plants',
-    industry: 'Chemicals (chlorine and caustic soda)', for: 'Process and maintenance engineers', buyer: 'Plant managers',
+    what: 'Equipment health and energy use for chemical plants',
+    industry: 'Chemicals (chlorine and caustic soda)', for: 'Maintenance, reliability and process teams', buyer: 'Plant managers',
     where: 'Middle East · English',
     features: ['Finds the electrolyzer wasting electricity', 'Explains the likely cause', 'Compares when to replace membranes', 'Reads the plant’s own CSV or Excel files'],
     status: 'Offline demo. No plant pilot yet.'
