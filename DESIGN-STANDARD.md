@@ -34,7 +34,7 @@ Avoid motivational slogans, founder manifestos, rhyming sales lines and claims t
 
 ## Portfolio scope and verification (29 December 2026)
 
-The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl and Quote Operations as products, then Dubai Game and Frame as side projects. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
+The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl, Quote Operations and Stackline as products, then Dubai Game and Frame as side projects. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
 
 | Area | Result | Evidence |
 | --- | --- | --- |

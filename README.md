@@ -2,7 +2,7 @@
 
 **[Open the portfolio](https://kbartawi.github.io/)** · [GitHub profile](https://github.com/Kbartawi)
 
-A founder portfolio covering AI products for hospitality, customer support, leasing and equipment quotations, plus two side projects. Each project profile explains the intended users and buyers, what is verified today, what is not there yet and the next milestone. Includes light/dark themes and curated gallery images, maintained from one catalogue.
+A founder portfolio covering AI products for hospitality, customer support, leasing and equipment quotations, an engineering tool for industrial plants, and two side projects. Each project profile explains the intended users and buyers, what is verified today, what is not there yet and the next milestone. Includes light/dark themes and curated gallery images, maintained from one catalogue.
 
 ## What is shown
 
@@ -12,6 +12,7 @@ Products, in homepage order:
 2. [Miara](https://kbartawi.github.io/projects/oris/): AI customer support in Arabic and English. The address keeps the earlier `oris` slug.
 3. [Manzl](https://kbartawi.github.io/projects/manzl/): AI leasing assistant for UAE property teams.
 4. [Quote Operations](https://kbartawi.github.io/projects/quote-operations/): equipment quotations for HVAC sales teams.
+5. [Stackline](https://kbartawi.github.io/projects/stackline/): electricity and membrane decisions for chlor-alkali plants.
 
 Side projects: [Dubai Game](https://kbartawi.github.io/projects/dubai-game/#gallery), a future project in preproduction, and [Frame](https://kbartawi.github.io/projects/frame/), a private personal planner.
 
@@ -81,6 +82,7 @@ Miara, Manzl and Quote Operations were checked against their code and live sites
 - **Miara:** deployed at trymiara.com. Sign-up creates a workspace, a business uploads documents, and the assistant answers from them on WhatsApp and a web widget in Arabic and English. Staff can reply from the dashboard and subscription checkout exists. 274 automated tests pass. It answers questions only: no actions in a customer’s systems yet. No verified paying customers. Live WhatsApp for a customer still needs Meta business verification. Next: actions, test conversations before launch, quality review and a fuller handoff inbox.
 - **Manzl:** hosted website and demo walk at manzl.vercel.app in English and Arabic. Reem qualifies a rental enquiry (budget, area, move-in date, cheques), proposes a viewing slot and writes a handoff summary. In the demo WhatsApp is simulated and data is fictional. API tests and 20 scripted conversation checks pass. No customer pilot yet. Next: a live WhatsApp number, real viewing slots from a customer, and the tenancy pack.
 - **Quote Operations:** public sample at quote-operations.vercel.app with fictional products and prices. It reads English or Arabic request text or a PDF with AI in a team workspace, shows suggested products and price sources, flags missing details and requires a second person to approve before a versioned quotation is produced. Automated tests and browser checks pass. A customer’s own catalogue and prices cannot be loaded yet; that is the next step, then a first pilot. No verified paying customers.
+- **Stackline:** one offline HTML file with a fictional sample plant. All 35 automated tests pass. Its wear forecast was tested on one published nine-year record. Nothing else has been tested on a plant and no chlor-alkali engineer has reviewed it. No customers. Next: one plant engineer’s review, then one plant’s own readings.
 - **Frame:** Frame is a private personal planner: capture → review → plan → complete. Full-PRD readiness remains 75%. Build 42 passed 305 native tests with zero failures, signed and uploaded successfully on 4 October 2026 at 13:04 Dubai, and is verified Testing in the existing private Owner Testing group with one tester and saved instructions. Recorded routine days preserve original activities, dates and timezones using shared checks with correction and Undo; unknown one-off completion dates remain disclosed. Physical installation of build 42, history UI, full accessibility, phone voice/AI/alerts and live Calendar/Reminders still need acceptance. Widgets, sync, contacts and dedicated health/finance modules remain incomplete.
 - **Dubai Game:** a future project in preproduction, paused art review and prototype source; no verified playable consumer release or approved final art.
 

@@ -56,3 +56,7 @@ The portfolio now shows fewer projects, so the sections above describe some file
 | Aqd screens kept in Manzl’s gallery | `aqd-file`, `aqd-cheques` and `aqd-lease`, captured on 17 September 2026 from the separate Aqd demo with fictional data, are renamed `manzl-tenancy-file`, `manzl-tenancy-cheques` and `manzl-tenancy-lease`. They are labelled “Tenancy pack demo · Being merged into Manzl”. `aqd-flat` and `aqd-parties` were removed. |
 | Miara website captures removed | `oris-hero`, `oris-channels` and `oris-workflow` showed the earlier Oris AI website from 17 September 2026, not the current Miara site. The three application screens remain and are described as captured under the Oris AI name. |
 | Preview images regenerated | `media/portfolio-light.webp`, `media/portfolio-dark.webp` and `media/portfolio.png`, captured from the rendered homepage with `scripts/capture-previews.mjs`. |
+
+## Stackline screens, 29 December 2026
+
+`stackline-overview`, `stackline-electrolyzer`, `stackline-actions` and `stackline-load-plan` were captured in Chromium from the offline demo file, version 0.5.0, with its built-in fictional plant. The equipment library screen is not used because it names other manufacturers.

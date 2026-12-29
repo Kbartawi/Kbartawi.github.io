@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "owner": "KB",
   "title": "Khaled / Founder & pilot",
-  "description": "Dubai-based founder and former pilot building AI products for hospitality, customer support, leasing and equipment quotations. See demos and what is verified so far.",
+  "description": "Dubai-based founder and former pilot building AI products for hospitality, customer support, leasing and equipment quotations, plus an engineering tool for industrial plants. See demos and what is verified so far.",
   "featuredProject": "readycheck",
-  "about": "ReadyCheck helps housekeeping teams spot what still needs attention before check-in. Miara answers customer questions in Arabic and English. Manzl is an AI leasing assistant for UAE property teams. Quote Operations prepares equipment quotations for HVAC sales teams. My side projects are Dubai Game, a future project in preproduction, and Frame, a private planner for organising the day and following through.",
+  "about": "ReadyCheck helps housekeeping teams spot what still needs attention before check-in. Miara answers customer questions in Arabic and English. Manzl is an AI leasing assistant for UAE property teams. Quote Operations prepares equipment quotations for HVAC sales teams. Stackline helps chlorine and caustic soda plants find wasted electricity. My side projects are Dubai Game, a future project in preproduction, and Frame, a private planner for organising the day and following through.",
   "projects": [
     {
       "slug": "readycheck",
@@ -741,6 +741,160 @@
       "cardStage": "Public sample · No customer pilot yet"
     },
     {
+      "slug": "stackline",
+      "name": "Stackline",
+      "theme": "plain",
+      "category": "Plant energy",
+      "model": "B2B",
+      "modelDescription": "An offline tool that helps chlorine and caustic soda plants decide when to replace electrolyzer membranes.",
+      "audience": "Chlorine and caustic soda (chlor-alkali) plants",
+      "buyer": "Plant managers and heads of operations",
+      "users": "Process and maintenance engineers",
+      "market": "Middle East",
+      "languages": [
+        "English"
+      ],
+      "stage": "Offline demo · No plant pilot yet",
+      "headline": [
+        "See which electrolyzer",
+        "is wasting electricity."
+      ],
+      "summary": "Shows a chlorine and caustic soda plant which electrolyzer is wasting electricity, why, and the cheapest time to replace its membranes. It runs offline on a sample plant or on the plant’s own readings.",
+      "features": [
+        "See which electrolyzer uses extra electricity, and what that costs.",
+        "Read the likely cause and the tests that would confirm it.",
+        "Compare the cost of replacing membranes now or later.",
+        "Load CSV or Excel readings. They are read on the computer and never uploaded."
+      ],
+      "workflow": [
+        "Load the plant’s readings",
+        "See what needs attention",
+        "An engineer decides"
+      ],
+      "nextFocus": [
+        "Show it to one plant engineer",
+        "Then test it on one plant’s own readings"
+      ],
+      "website": null,
+      "demoUrl": null,
+      "image": "/media/gallery/stackline-overview.webp",
+      "imageAlt": "Stackline overview of a fictional plant with six electrolyzers, extra electricity cost and a ranked list of actions.",
+      "imageLabel": "Fictional sample data",
+      "cover": {
+        "caption": "Demo · Sample plant",
+        "files": [
+          "stackline-overview.webp"
+        ]
+      },
+      "demoNote": "Checked against the code on 29 December 2026. The readings are invented. There is no public demo link yet.",
+      "updatedAt": "2026-12-29",
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Added to the portfolio after a code check. Stackline is one offline file that runs in the browser with no login. All 35 automated tests pass. Its wear forecast was tested on one published nine-year record from a real electrolyzer and missed by less than two simple methods. Nothing else has been tested on a plant, and no chlor-alkali engineer has reviewed it yet."
+        }
+      ],
+      "technicalReadiness": "An offline demo that runs in the browser. All 35 automated tests pass. Only the wear forecast has been tested on real readings, from one electrolyzer.",
+      "commercialReadiness": "No customers and no plant pilot. No plant engineer has reviewed it yet.",
+      "positioning": "Electricity and membrane decisions for chlor-alkali plants, from readings the plant already has.",
+      "outcome": "Every recommendation shows its cost, its evidence and how certain it is. An engineer makes the final decision.",
+      "deliverables": [
+        "A ranked list of actions with the cost of each",
+        "A replacement timing comparison for each electrolyzer",
+        "A load plan for cheaper hours"
+      ],
+      "useCases": [
+        "Find the electrolyzer that adds the most to the electricity bill",
+        "Decide whether to replace membranes now or at the next shutdown",
+        "Plan the same daily output around electricity prices"
+      ],
+      "stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Node.js tests"
+      ],
+      "nextAction": "Show it to one chlor-alkali plant engineer and test it on one plant’s own readings, with permission.",
+      "readinessChecks": [
+        {
+          "label": "Product workflow",
+          "status": "passed",
+          "detail": "The offline demo covers the overview, each electrolyzer, actions, load plan, equipment library, data and method."
+        },
+        {
+          "label": "Verification",
+          "status": "passed",
+          "detail": "All 35 automated tests pass. Checked on 29 December 2026."
+        },
+        {
+          "label": "Real plant data",
+          "status": "open",
+          "detail": "Only the wear forecast has been tested on real readings, from one published record."
+        },
+        {
+          "label": "Engineer review",
+          "status": "open",
+          "detail": "No chlor-alkali engineer has reviewed the rules or the advice."
+        },
+        {
+          "label": "Release gate",
+          "status": "open",
+          "detail": "Show it to one chlor-alkali plant engineer and test it on one plant’s own readings, with permission."
+        }
+      ],
+      "gallery": {
+        "heading": "Stackline screenshots",
+        "description": "Actual interface captures from the offline demo. The plant and its readings are invented.",
+        "items": [
+          {
+            "src": "/media/gallery/stackline-overview.webp",
+            "thumb": "/media/gallery/stackline-overview-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Overview",
+            "caption": "What needs attention, what it costs and where the electricity goes, for a fictional sample plant.",
+            "alt": "Stackline overview of a fictional plant with six electrolyzers, extra electricity cost and a ranked list of actions.",
+            "kind": "Product screenshot · Sample data"
+          },
+          {
+            "src": "/media/gallery/stackline-electrolyzer.webp",
+            "thumb": "/media/gallery/stackline-electrolyzer-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "One electrolyzer",
+            "caption": "Why one unit uses more electricity, what to do and what replacing its membranes is worth. Figures come from sample readings.",
+            "alt": "Stackline page for electrolyzer E-2 with advice, three highlighted cells and the extra cost by month.",
+            "kind": "Product screenshot · Sample data"
+          },
+          {
+            "src": "/media/gallery/stackline-actions.webp",
+            "thumb": "/media/gallery/stackline-actions-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Actions",
+            "caption": "Open work, most urgent first. An engineer records the decision, the owner and the due date.",
+            "alt": "Stackline actions list with a leak check first and fields for the engineer’s decision.",
+            "kind": "Product screenshot · Sample data"
+          },
+          {
+            "src": "/media/gallery/stackline-load-plan.webp",
+            "thumb": "/media/gallery/stackline-load-plan-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Load plan",
+            "caption": "The same daily output, with more of it made in the cheaper hours. Stackline never sends a load change to the plant.",
+            "alt": "Stackline load plan showing the change in power through the day and a suggested load for each unit.",
+            "kind": "Product screenshot · Sample data"
+          }
+        ]
+      },
+      "overview": {
+        "type": "problem",
+        "text": "Electrolyzers use more electricity as their membranes wear. Replacing them too early wastes parts. Replacing them too late wastes power. The readings that show the difference often sit in spreadsheets."
+      },
+      "cardStage": "Offline demo · No plant pilot yet"
+    },
+    {
       "slug": "dubai-game",
       "name": "Dubai Game",
       "theme": "dubai",
@@ -1161,5 +1315,5 @@
     }
   ],
   "github": "https://github.com/Kbartawi",
-  "intro": "I build AI products for hospitality, customer support, leasing and equipment quotations.\nBased in Dubai, with a background in aviation."
+  "intro": "I build AI products for hospitality, customer support, leasing and equipment quotations, and an engineering tool for industrial plants.\nBased in Dubai, with a background in aviation."
 }

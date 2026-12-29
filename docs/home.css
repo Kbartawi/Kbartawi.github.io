@@ -214,6 +214,7 @@ h2 { font-weight: 550; font-size: clamp(40px, 3.65vw, 56px); line-height: 1.05; 
 .quote-operations { --card: #d7e6df; --type: #123e35; }
 .oris { --card: #f9daca; --type: #512615; }
 .manzl { --card: #d6e5ef; --type: #163345; }
+.stackline { --card: #d9dbe6; --type: #1f2438; }
 .readycheck { --card: #cdebdc; --type: #063f34; }
 .frame { --card: #ece3d6; }
 .dubai-game { --card: #273351; --type: white; }

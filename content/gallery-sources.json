@@ -345,6 +345,34 @@
       "source": "ReadyCheck web beta 1.8 /app#camera · Chromium capture on 2026-12-29 with sample data",
       "src": "/media/gallery/readycheck-arabic.webp",
       "thumb": "/media/gallery/readycheck-arabic-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-overview",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-overview.webp",
+      "thumb": "/media/gallery/stackline-overview-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-electrolyzer",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-electrolyzer.webp",
+      "thumb": "/media/gallery/stackline-electrolyzer-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-actions",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-actions.webp",
+      "thumb": "/media/gallery/stackline-actions-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-load-plan",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-load-plan.webp",
+      "thumb": "/media/gallery/stackline-load-plan-thumb.webp"
     }
   ]
 }
