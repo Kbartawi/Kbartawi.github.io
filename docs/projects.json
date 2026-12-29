@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "owner": "KB",
   "title": "Khaled / Founder & pilot",
-  "description": "Dubai-based founder and former pilot building AI tools for hospitality, customer operations and personal workflows. Explore product demos and development progress.",
+  "description": "Dubai-based founder and former pilot building AI products for hospitality, customer support, leasing and equipment quotations. See demos and what is verified so far.",
   "featuredProject": "readycheck",
-  "about": "In hospitality, I’m building ReadyCheck to help housekeeping teams spot what still needs attention before check-in. My other projects cover customer support, equipment quotations, leasing and meeting tools. I also build Frame, a private planner for organising the day and following through.",
+  "about": "ReadyCheck helps housekeeping teams spot what still needs attention before check-in. Miara answers customer questions in Arabic and English. Manzl is an AI leasing assistant for UAE property teams. Quote Operations prepares equipment quotations for HVAC sales teams. My side projects are Dubai Game, a future project in preproduction, and Frame, a private planner for organising the day and following through.",
   "projects": [
     {
       "slug": "readycheck",
@@ -217,7 +217,7 @@
       "technicalReadiness": "Deployed at trymiara.com. Sign-up, document upload, answers on WhatsApp and a web widget, dashboard replies and subscription checkout are built. 274 automated tests pass. Live WhatsApp for a customer still needs Meta business verification.",
       "commercialReadiness": "Subscription checkout exists. No verified paying customers.",
       "cardAudience": "Businesses with Arabic and English customers",
-      "cardStage": "Deployed app",
+      "cardStage": "Deployed app · No verified paying customers",
       "positioning": "AI customer support in Arabic and English. Miara answers customers from the documents a business uploads.",
       "outcome": "Staff can read each conversation in the dashboard and reply themselves. Miara is deployed and has no verified paying customers yet.",
       "deliverables": [
@@ -379,7 +379,7 @@
       "technicalReadiness": "Hosted website and demo walk at manzl.vercel.app, in English and Arabic. API tests and 20 scripted conversation checks pass. WhatsApp is simulated in the demo.",
       "commercialReadiness": "No customer pilot yet.",
       "cardAudience": "UAE leasing teams",
-      "cardStage": "Hosted demo",
+      "cardStage": "Hosted demo · No customer pilot yet",
       "positioning": "An AI leasing assistant for UAE property teams. Reem takes a rental enquiry from first message to viewing handoff.",
       "outcome": "The agent gets a summary with the enquirer’s budget, area, move-in date and cheques, plus a proposed viewing slot.",
       "deliverables": [
@@ -738,7 +738,7 @@
         "type": "problem",
         "text": "A customer asks for a price. Someone still has to read the equipment list, copy the quantities, find the right products and check the selling prices. When details are missing, the quote goes back to a colleague for a decision."
       },
-      "cardStage": "Public sample"
+      "cardStage": "Public sample · No customer pilot yet"
     },
     {
       "slug": "dubai-game",
@@ -755,7 +755,7 @@
         "English",
         "Arabic — planned cultural context"
       ],
-      "stage": "Preproduction · Art review paused",
+      "stage": "Future project · Preproduction, art review paused",
       "headline": [
         "A game world,",
         "set in Dubai."
@@ -792,7 +792,7 @@
       "technicalReadiness": "Research, prototype source and geometry checks; an editor/playable build remains unverified.",
       "commercialReadiness": "Concept stage; no release, traction or monetization validation.",
       "cardAudience": "Players exploring Emirati stories",
-      "cardStage": "Concept · Art review",
+      "cardStage": "Future project · Preproduction",
       "positioning": "A Dubai-set game in preproduction, built around local districts, characters and stories.",
       "outcome": "Current work covers world design and early prototypes, leading toward a small playable scene.",
       "deliverables": [
@@ -1161,5 +1161,5 @@
     }
   ],
   "github": "https://github.com/Kbartawi",
-  "intro": "I build AI tools for hospitality, customer operations and personal workflows.\nBased in Dubai, with a background in aviation."
+  "intro": "I build AI products for hospitality, customer support, leasing and equipment quotations.\nBased in Dubai, with a background in aviation."
 }
