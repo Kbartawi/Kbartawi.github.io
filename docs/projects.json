@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "owner": "KB",
   "title": "Khaled / Founder & pilot",
-  "description": "Dubai-based founder and pilot building AI products for customer operations and personal workflows. Explore prototypes, product progress and validation milestones.",
+  "description": "Dubai-based founder and former pilot building AI tools for hospitality, customer operations and personal workflows. Explore product demos and development progress.",
   "featuredProject": "quote-operations",
-  "about": "My product work focuses on customer support, equipment quotations, leasing, meeting tools and personal workflows. Frame is a private personal productivity workspace for planning the day and following through. Each product has a defined stage and specific next validation milestone.",
+  "about": "In hospitality, I’m building ReadyCheck to help housekeeping teams spot what still needs attention before check-in. My other projects cover customer support, equipment quotations, leasing and meeting tools. I also build Frame, a private planner for organising the day and following through.",
   "projects": [
     {
       "slug": "quote-operations",
@@ -579,6 +579,152 @@
       "overview": {
         "type": "problem",
         "text": "Leasing enquiries arrive while agents are busy with viewings. Budget, area, move date and requirements get scattered across conversations, leaving the next agent to reconstruct the brief."
+      }
+    },
+    {
+      "slug": "readycheck",
+      "name": "ReadyCheck",
+      "theme": "plain",
+      "category": "Room inspections",
+      "model": "B2B",
+      "modelDescription": "A mobile web app for verifying room handovers before guests arrive.",
+      "audience": "Holiday home and hotel housekeeping teams",
+      "buyer": "Operations managers, head housekeepers and cleaning company owners",
+      "users": "Cleaners and supervisors",
+      "market": "Dubai, UAE",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "stage": "Web beta · Pilot preparation",
+      "headline": [
+        "Guest-ready,",
+        "with proof."
+      ],
+      "summary": "Cleaners take guided photos. Supervisors can request a retake for one room and approve the handover before check-in.",
+      "features": [
+        "Start an inspection by typing or speaking the property details.",
+        "Guide each photo with an example in English or Arabic.",
+        "Flag visible issues for a supervisor to review.",
+        "Request a new photo for one room and keep the signed-off report."
+      ],
+      "workflow": [
+        "Describe the stay",
+        "Photograph the rooms",
+        "Review the handover"
+      ],
+      "nextFocus": [
+        "Time comparable handovers with the existing team process and ReadyCheck.",
+        "Check missed issues and return visits after supervisor approval.",
+        "Test alerts on real phones with the app closed and ask the operator for a paid decision."
+      ],
+      "website": "https://readycheck-try-fgahgjbmw.buzydd.chatgpt.site/",
+      "image": "/media/gallery/readycheck-assistant-visit.webp",
+      "imageAlt": "ReadyCheck assistant setting up the fictional Marina 1204 inspection for 3 pm Dubai time.",
+      "demoNote": "The demo uses fictional visits. A person must confirm towel counts, hygiene and final room approval.",
+      "updatedAt": "2026-12-29",
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Published the web beta, sample inspection, Dubai arrival queue and pilot request form."
+        }
+      ],
+      "demoUrl": "https://readycheck-try-fgahgjbmw.buzydd.chatgpt.site/app#demo",
+      "demoLabel": "Try a handover",
+      "technicalReadiness": "The browser app supports guided photos, short English voice notes and encrypted memory on paired devices. Closed-app reminders still need a running schedule and testing on phones.",
+      "commercialReadiness": "Seeking a Dubai team for a measured pilot. The proposed team price is AED 349 a month for up to 200 handovers. Billing is still offline.",
+      "cardAudience": "Holiday home and hotel teams",
+      "cardStage": "Web beta",
+      "positioning": "A cleaner sends the photos. A supervisor sees which room still needs attention before the next guest arrives.",
+      "outcome": "Ask for one retake, check the replacement and keep the approval with the evidence.",
+      "deliverables": [
+        "Give the unit, check-in time and room requirements once. Review the resulting checklist.",
+        "Share a cleaner link. Each room has an example angle, a camera button and a way to ask for help.",
+        "Check the photographs and counts. Request a correction or sign off and save the report."
+      ],
+      "useCases": [
+        "Ask for a new bathroom photo after towels are restocked.",
+        "Hand the next supervisor a list of rooms awaiting review."
+      ],
+      "stack": [
+        "JavaScript",
+        "Web Workers",
+        "SQLite",
+        "ONNX Runtime Web",
+        "Web Crypto"
+      ],
+      "nextAction": "Test ten handovers with one Dubai operator.",
+      "readinessChecks": [
+        {
+          "label": "Cleaner handover",
+          "detail": "Tested submission, a room-specific retake, resubmission and link revocation against the live service.",
+          "status": "passed"
+        },
+        {
+          "label": "Paired memory",
+          "detail": "Two isolated clients exchanged encrypted updates. The service rejected reuse of a pairing code.",
+          "status": "passed"
+        },
+        {
+          "label": "On-device assistance",
+          "detail": "Sample voice and photo inputs ran through the local models. Field accuracy still needs measurement.",
+          "status": "open"
+        },
+        {
+          "label": "Operator pilot",
+          "detail": "Measure time saved and missed issues with a housekeeping team.",
+          "status": "not-checked"
+        }
+      ],
+      "gallery": {
+        "heading": "Inside ReadyCheck",
+        "description": "See how a manager sets up a visit and how a cleaner works through the rooms. These mobile browser captures use fictional data.",
+        "items": [
+          {
+            "src": "/media/gallery/readycheck-assistant-visit.webp",
+            "thumb": "/media/gallery/readycheck-assistant-visit-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Start with one message",
+            "caption": "The manager names the unit, rooms, towel count and arrival time. The assistant asks for the missing count.",
+            "alt": "ReadyCheck assistant setting up the fictional Marina 1204 inspection for 3 pm Dubai time.",
+            "kind": "Product screenshot · Fictional data"
+          },
+          {
+            "src": "/media/gallery/readycheck-queue.webp",
+            "thumb": "/media/gallery/readycheck-queue-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Check the work ahead",
+            "caption": "Supervisors see the next arrival, the number of rooms checked and what needs attention.",
+            "alt": "Inspections queue with one open holiday home, the next arrival and a towel count still due.",
+            "kind": "Product screenshot · Fictional data"
+          },
+          {
+            "src": "/media/gallery/readycheck-camera.webp",
+            "thumb": "/media/gallery/readycheck-camera-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Show the right angle",
+            "caption": "A reference photo shows the cleaner where to stand and what needs to be in the shot.",
+            "alt": "Bedroom camera guide asking for a view of the sheets, pillows and floor.",
+            "kind": "Product screenshot · Fictional data"
+          },
+          {
+            "src": "/media/gallery/readycheck-arabic.webp",
+            "thumb": "/media/gallery/readycheck-arabic-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Switch to Arabic",
+            "caption": "The cleaner can change language during the visit and keep the completed bedroom check.",
+            "alt": "Arabic bathroom guide showing the sink, towels and soap after one completed room.",
+            "kind": "Product screenshot · Fictional data"
+          }
+        ]
+      },
+      "overview": {
+        "type": "problem",
+        "text": "A guest arrives at 3 pm. The bathroom photo shows two towels, but the unit needs four. When dozens of photos arrive in a group chat, the supervisor has to work out what belongs to this stay, who should fix it and whether anyone checked again."
       }
     },
     {
@@ -1861,5 +2007,5 @@
     }
   ],
   "github": "https://github.com/Kbartawi",
-  "intro": "I build AI software for customer operations and personal workflows.\nBased in Dubai, with a background in aviation."
+  "intro": "I build AI tools for hospitality, customer operations and personal workflows.\nBased in Dubai, with a background in aviation."
 }

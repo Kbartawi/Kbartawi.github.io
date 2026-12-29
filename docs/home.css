@@ -220,6 +220,7 @@ h2 { font-weight: 550; font-size: clamp(40px, 3.65vw, 56px); line-height: 1.05; 
 .cadence { --card: #f6d8cb; }
 .apollo { --card: #dae8ed; }
 .sanad { --card: #dbe5d8; }
+.readycheck { --card: #cdebdc; --type: #063f34; }
 .mandoob { --card: #e2def1; --type: #282343; }
 .frame { --card: #ece3d6; }
 .dubai-game { --card: #273351; --type: white; }

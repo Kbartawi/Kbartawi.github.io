@@ -398,6 +398,34 @@
       "source": "Kbartawi/Mandoob: docs/screenshots/question-ar.png",
       "src": "/media/gallery/mandoob-question-ar.webp",
       "thumb": "/media/gallery/mandoob-question-ar-thumb.webp"
+    },
+    {
+      "slug": "readycheck",
+      "id": "readycheck-assistant-visit",
+      "source": "ReadyCheck web beta 1.8 /app · Chromium capture on 2026-12-29 with sample data",
+      "src": "/media/gallery/readycheck-assistant-visit.webp",
+      "thumb": "/media/gallery/readycheck-assistant-visit-thumb.webp"
+    },
+    {
+      "slug": "readycheck",
+      "id": "readycheck-queue",
+      "source": "ReadyCheck web beta 1.8 /app#today · Chromium capture on 2026-12-29 with sample data",
+      "src": "/media/gallery/readycheck-queue.webp",
+      "thumb": "/media/gallery/readycheck-queue-thumb.webp"
+    },
+    {
+      "slug": "readycheck",
+      "id": "readycheck-camera",
+      "source": "ReadyCheck web beta 1.8 /app#camera · Chromium capture on 2026-12-29 with sample data",
+      "src": "/media/gallery/readycheck-camera.webp",
+      "thumb": "/media/gallery/readycheck-camera-thumb.webp"
+    },
+    {
+      "slug": "readycheck",
+      "id": "readycheck-arabic",
+      "source": "ReadyCheck web beta 1.8 /app#camera · Chromium capture on 2026-12-29 with sample data",
+      "src": "/media/gallery/readycheck-arabic.webp",
+      "thumb": "/media/gallery/readycheck-arabic-thumb.webp"
     }
   ]
 }

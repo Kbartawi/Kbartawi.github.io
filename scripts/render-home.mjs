@@ -77,6 +77,7 @@ function toolbar(projects) {
 
 // Match catalogue entries by file, never by their position within a gallery.
 const covers = {
+  readycheck: ['Web beta · Fictional data', 'readycheck-assistant-visit.webp', 'readycheck-camera.webp'],
   'quote-operations': ['Sample data', 'quote-review.webp'],
   oris: ['Local demo · Fictional data', 'oris-product-inbox.webp'],
   manzl: ['Local demo · Seed data', 'manzl-product-pipeline.webp'],
