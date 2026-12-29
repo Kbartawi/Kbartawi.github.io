@@ -3,185 +3,153 @@
   "owner": "KB",
   "title": "Khaled / Founder & pilot",
   "description": "Dubai-based founder and former pilot building AI tools for hospitality, customer operations and personal workflows. Explore product demos and development progress.",
-  "featuredProject": "quote-operations",
+  "featuredProject": "readycheck",
   "about": "In hospitality, I’m building ReadyCheck to help housekeeping teams spot what still needs attention before check-in. My other projects cover customer support, equipment quotations, leasing and meeting tools. I also build Frame, a private planner for organising the day and following through.",
   "projects": [
     {
-      "slug": "quote-operations",
-      "name": "Quote Operations",
-      "theme": "hvac",
-      "category": "HVAC quotations",
+      "slug": "readycheck",
+      "name": "ReadyCheck",
+      "theme": "plain",
+      "category": "Room inspections",
       "model": "B2B",
-      "modelDescription": "AI-assisted equipment quotation preparation for HVAC sales and estimating.",
-      "audience": "HVAC equipment sales and estimating teams",
-      "buyer": "Sales directors and quotation desk managers",
-      "users": "Salespeople, estimators and engineering or commercial reviewers",
-      "market": "UAE",
+      "modelDescription": "A mobile web app for verifying room handovers before guests arrive.",
+      "audience": "Holiday home and hotel housekeeping teams",
+      "buyer": "Operations managers, head housekeepers and cleaning company owners",
+      "users": "Cleaners and supervisors",
+      "market": "Dubai, UAE",
       "languages": [
         "English",
         "Arabic"
       ],
-      "stage": "Working demo · Pilot preparation",
+      "stage": "Web beta · Pilot preparation",
       "headline": [
-        "Equipment quotes,",
-        "ready for review."
+        "Guest-ready,",
+        "with proof."
       ],
-      "summary": "AI-assisted quotation preparation for HVAC sales teams. Match requests to equipment and pricing, with estimator and approver review.",
+      "summary": "Cleaners take guided photos. Supervisors can request a retake for one room and approve the handover before check-in.",
       "features": [
-        "With AI set up, paste an English or Arabic request from email or WhatsApp, or upload one printed PDF equipment list. The app reads the lines and quantities.",
-        "Review suggested products and available prices beside the request. Open a line to check where its product or price came from.",
-        "See missing quantities, uncertain selections and unavailable prices first. Keep technical decisions with your engineer.",
-        "Confirm the products, prices and terms, then get a colleague’s approval and download the quote. Customer changes get a new version; the earlier quote stays saved."
+        "Start an inspection by typing or speaking the property details.",
+        "Guide each photo with an example in English or Arabic.",
+        "Flag visible issues for a supervisor to review.",
+        "Request a new photo for one room and keep the signed-off report."
       ],
       "workflow": [
-        "Add the request",
-        "Check what needs a decision",
-        "Approve and download"
+        "Describe the stay",
+        "Photograph the rooms",
+        "Review the handover"
       ],
       "nextFocus": [
-        "Compare one past request with the team’s approved quotation",
-        "Connect the products, selling prices and approval rules used for that job",
-        "Measure corrections and preparation time, separately from approval waiting time"
+        "Time comparable handovers with the existing team process and ReadyCheck.",
+        "Check missed issues and return visits after supervisor approval.",
+        "Test alerts on real phones with the app closed and ask the operator for a paid decision."
       ],
-      "website": "https://quote-operations.vercel.app/",
-      "image": "/media/quote-review-current.png",
-      "imageAlt": "Quote Operations equipment review showing requested items beside suggested products, quantities and prices. Fictional sample data.",
-      "demoNote": "Watch real app clicks with local AI and fictional data, then try the prepared public sample without an account. Company catalogues, approved prices and team access still need setup. Email and WhatsApp are not connected automatically.",
-      "updatedAt": "2026-09-17",
+      "website": "https://readycheck-try-fgahgjbmw.buzydd.chatgpt.site/",
+      "image": "/media/gallery/readycheck-assistant-visit.webp",
+      "imageAlt": "ReadyCheck assistant setting up the fictional Marina 1204 inspection for 3 pm Dubai time.",
+      "demoNote": "The demo uses fictional visits. A person must confirm towel counts, hygiene and final room approval.",
+      "updatedAt": "2026-12-29",
       "updates": [
         {
-          "date": "2026-09-17",
-          "text": "A prepared equipment quote can be reviewed in the public sample. The next step is a customer pilot with an approved catalogue and real team access."
-        },
-        {
-          "date": "2026-09-09",
-          "text": "Simplified the request list and quotation review, made the website clearer for HVAC sales teams, and focused the demo on preparing the quote and checking the details."
-        },
-        {
-          "date": "2026-09-08",
-          "text": "Opened the public sample without an email, booking or account."
+          "date": "2026-12-29",
+          "text": "Published the web beta, sample inspection, Dubai arrival queue and pilot request form."
         }
       ],
-      "demoUrl": "https://quote-operations.vercel.app/workspace?demo=review",
-      "demoLabel": "Try a sample quote",
-      "technicalReadiness": "Working demo; authenticated customer AI and team acceptance remain pilot work.",
-      "commercialReadiness": "Pilot preparation; customer outcomes and repeat use have not been validated.",
-      "positioning": "AI-assisted equipment quotations, from customer request to reviewed offer.",
-      "outcome": "The draft keeps missing details and price sources visible for the person reviewing it.",
+      "demoUrl": "https://readycheck-try-fgahgjbmw.buzydd.chatgpt.site/app#demo",
+      "demoLabel": "Try a handover",
+      "technicalReadiness": "The browser app supports guided photos, short English voice notes and encrypted memory on paired devices. Closed-app reminders still need a running schedule and testing on phones.",
+      "commercialReadiness": "Seeking a Dubai team for a measured pilot. The proposed team price is AED 349 a month for up to 200 handovers. Billing is still offline.",
+      "cardAudience": "Holiday home and hotel teams",
+      "cardStage": "Web beta",
+      "positioning": "A cleaner sends the photos. A supervisor sees which room still needs attention before the next guest arrives.",
+      "outcome": "Ask for one retake, check the replacement and keep the approval with the evidence.",
       "deliverables": [
-        "An equipment draft with quantities, suggested products and price sources",
-        "A review queue for missing information and technical or commercial decisions",
-        "A versioned quotation ready for approval, PDF export and customer handoff"
+        "Give the unit, check-in time and room requirements once. Review the resulting checklist.",
+        "Share a cleaner link. Each room has an example angle, a camera button and a way to ask for help.",
+        "Check the photographs and counts. Request a correction or sign off and save the report."
       ],
       "useCases": [
-        "Turn an English or Arabic email request into equipment lines for review",
-        "Compare a printed PDF equipment list with an approved product and selling-price catalogue",
-        "Revise a customer offer while preserving the earlier quotation and approval history"
+        "Ask for a new bathroom photo after towels are restocked.",
+        "Hand the next supervisor a list of rooms awaiting review."
       ],
       "stack": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Supabase",
-        "Vitest"
+        "JavaScript",
+        "Web Workers",
+        "SQLite",
+        "ONNX Runtime Web",
+        "Web Crypto"
       ],
-      "nextAction": "Run one representative customer request through separate estimator and approver accounts using reviewed selling prices.",
+      "nextAction": "Test ten handovers with one Dubai operator.",
       "readinessChecks": [
         {
-          "label": "Product workflow",
-          "status": "passed",
-          "detail": "The public sample demonstrates request review, decisions and quotation output using fictional data."
+          "label": "Cleaner handover",
+          "detail": "Tested submission, a room-specific retake, resubmission and link revocation against the live service.",
+          "status": "passed"
         },
         {
-          "label": "Verification",
-          "status": "passed",
-          "detail": "The September release records automated and browser checks; GitHub CI passed on 9 September. This content update did not rerun the suite."
+          "label": "Paired memory",
+          "detail": "Two isolated clients exchanged encrypted updates. The service rejected reuse of a pairing code.",
+          "status": "passed"
         },
         {
-          "label": "Hosting and data",
-          "status": "open",
-          "detail": "Vercel and the Supabase team API are configured. Named customer access, cross-device acceptance and backup recovery still need verification."
+          "label": "On-device assistance",
+          "detail": "Sample voice and photo inputs ran through the local models. Field accuracy still needs measurement.",
+          "status": "open"
         },
         {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No verified paid adoption, repeat customer use or measured time-saving evidence is reported."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Confirm catalogue authority, selling prices, terms and the complete authenticated customer workflow."
+          "label": "Operator pilot",
+          "detail": "Measure time saved and missed issues with a housekeeping team.",
+          "status": "not-checked"
         }
       ],
       "gallery": {
-        "heading": "Quote Operations screenshots",
-        "description": "Actual interface captures from the sample workspace: requests, preparation, review and a quotation document. All customer details, products and prices are fictional.",
+        "heading": "Inside ReadyCheck",
+        "description": "See how a manager sets up a visit and how a cleaner works through the rooms. These mobile browser captures use fictional data.",
         "items": [
           {
-            "src": "/media/gallery/quote-requests.webp",
-            "thumb": "/media/gallery/quote-requests-thumb.webp",
-            "width": 1440,
-            "height": 1000,
-            "title": "Requests",
-            "caption": "The requests workspace shows status and the next action for each sample enquiry.",
-            "alt": "Quote Operations requests screen showing three fictional projects and their next actions.",
-            "kind": "Product screenshot · Sample data"
+            "src": "/media/gallery/readycheck-assistant-visit.webp",
+            "thumb": "/media/gallery/readycheck-assistant-visit-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Start with one message",
+            "caption": "The manager names the unit, rooms, towel count and arrival time. The assistant asks for the missing count.",
+            "alt": "ReadyCheck assistant setting up the fictional Marina 1204 inspection for 3 pm Dubai time.",
+            "kind": "Product screenshot · Fictional data"
           },
           {
-            "src": "/media/gallery/quote-request-source.webp",
-            "thumb": "/media/gallery/quote-request-source-thumb.webp",
-            "width": 1440,
-            "height": 1000,
-            "title": "Customer request",
-            "caption": "The product’s request view keeps the original sample enquiry, customer details and equipment requirements together.",
-            "alt": "Quote Operations product interface showing a fictional equipment request and its source.",
-            "kind": "Product screenshot · Public demo"
+            "src": "/media/gallery/readycheck-queue.webp",
+            "thumb": "/media/gallery/readycheck-queue-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Check the work ahead",
+            "caption": "Supervisors see the next arrival, the number of rooms checked and what needs attention.",
+            "alt": "Inspections queue with one open holiday home, the next arrival and a towel count still due.",
+            "kind": "Product screenshot · Fictional data"
           },
           {
-            "src": "/media/gallery/quote-preparation.webp",
-            "thumb": "/media/gallery/quote-preparation-thumb.webp",
-            "width": 1440,
-            "height": 900,
-            "title": "Draft preparation",
-            "caption": "The preparation screen explains extracted lines, matches and the items still needing a decision.",
-            "alt": "Quote Operations preparation result with equipment checks and a draft ready for review.",
-            "kind": "Product screenshot · Sample data"
+            "src": "/media/gallery/readycheck-camera.webp",
+            "thumb": "/media/gallery/readycheck-camera-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Show the right angle",
+            "caption": "A reference photo shows the cleaner where to stand and what needs to be in the shot.",
+            "alt": "Bedroom camera guide asking for a view of the sheets, pillows and floor.",
+            "kind": "Product screenshot · Fictional data"
           },
           {
-            "src": "/media/gallery/quote-review.webp",
-            "thumb": "/media/gallery/quote-review-thumb.webp",
-            "width": 1440,
-            "height": 1000,
-            "title": "Quotation review",
-            "caption": "The quotation review keeps the draft and its remaining decisions visible to the sales team.",
-            "alt": "Quote Operations quotation review interface with fictional sample equipment and prices.",
-            "kind": "Product screenshot · Sample data"
-          },
-          {
-            "src": "/media/gallery/quote-price-evidence.webp",
-            "thumb": "/media/gallery/quote-price-evidence-thumb.webp",
-            "width": 1440,
-            "height": 1000,
-            "title": "Product and price evidence",
-            "caption": "Expanded match and price evidence makes the sample selection traceable before approval. Products and prices are fictional.",
-            "alt": "Quote Operations quotation screen with expanded sample product-match and price evidence.",
-            "kind": "Product screenshot · Public demo"
-          },
-          {
-            "src": "/media/gallery/quote-document.webp",
-            "thumb": "/media/gallery/quote-document-thumb.webp",
-            "width": 1440,
-            "height": 900,
-            "title": "Quotation document",
-            "caption": "The printable quotation brings the equipment proposal into a clear document. Nothing in this sample is a commercial offer.",
-            "alt": "Quote Operations technical quotation preview marked as a fictional demonstration record.",
-            "kind": "Product screenshot · Sample data"
+            "src": "/media/gallery/readycheck-arabic.webp",
+            "thumb": "/media/gallery/readycheck-arabic-thumb.webp",
+            "width": 390,
+            "height": 844,
+            "title": "Switch to Arabic",
+            "caption": "The cleaner can change language during the visit and keep the completed bedroom check.",
+            "alt": "Arabic bathroom guide showing the sink, towels and soap after one completed room.",
+            "kind": "Product screenshot · Fictional data"
           }
         ]
       },
       "overview": {
         "type": "problem",
-        "text": "A customer asks for a price. Someone still has to read the equipment list, copy the quantities, find the right products and check the selling prices. When details are missing, the quote goes back to a colleague for a decision."
+        "text": "A guest arrives at 3 pm. The bathroom photo shows two towels, but the unit needs four. When dozens of photos arrive in a group chat, the supervisor has to work out what belongs to this stay, who should fix it and whether anyone checked again."
       }
     },
     {
@@ -582,1008 +550,371 @@
       }
     },
     {
-      "slug": "readycheck",
-      "name": "ReadyCheck",
-      "theme": "plain",
-      "category": "Room inspections",
+      "slug": "quote-operations",
+      "name": "Quote Operations",
+      "theme": "hvac",
+      "category": "HVAC quotations",
       "model": "B2B",
-      "modelDescription": "A mobile web app for verifying room handovers before guests arrive.",
-      "audience": "Holiday home and hotel housekeeping teams",
-      "buyer": "Operations managers, head housekeepers and cleaning company owners",
-      "users": "Cleaners and supervisors",
-      "market": "Dubai, UAE",
+      "modelDescription": "AI-assisted equipment quotation preparation for HVAC sales and estimating.",
+      "audience": "HVAC equipment sales and estimating teams",
+      "buyer": "Sales directors and quotation desk managers",
+      "users": "Salespeople, estimators and engineering or commercial reviewers",
+      "market": "UAE",
       "languages": [
         "English",
         "Arabic"
       ],
-      "stage": "Web beta · Pilot preparation",
+      "stage": "Working demo · Pilot preparation",
       "headline": [
-        "Guest-ready,",
-        "with proof."
+        "Equipment quotes,",
+        "ready for review."
       ],
-      "summary": "Cleaners take guided photos. Supervisors can request a retake for one room and approve the handover before check-in.",
+      "summary": "AI-assisted quotation preparation for HVAC sales teams. Match requests to equipment and pricing, with estimator and approver review.",
       "features": [
-        "Start an inspection by typing or speaking the property details.",
-        "Guide each photo with an example in English or Arabic.",
-        "Flag visible issues for a supervisor to review.",
-        "Request a new photo for one room and keep the signed-off report."
+        "With AI set up, paste an English or Arabic request from email or WhatsApp, or upload one printed PDF equipment list. The app reads the lines and quantities.",
+        "Review suggested products and available prices beside the request. Open a line to check where its product or price came from.",
+        "See missing quantities, uncertain selections and unavailable prices first. Keep technical decisions with your engineer.",
+        "Confirm the products, prices and terms, then get a colleague’s approval and download the quote. Customer changes get a new version; the earlier quote stays saved."
       ],
       "workflow": [
-        "Describe the stay",
-        "Photograph the rooms",
-        "Review the handover"
+        "Add the request",
+        "Check what needs a decision",
+        "Approve and download"
       ],
       "nextFocus": [
-        "Time comparable handovers with the existing team process and ReadyCheck.",
-        "Check missed issues and return visits after supervisor approval.",
-        "Test alerts on real phones with the app closed and ask the operator for a paid decision."
+        "Compare one past request with the team’s approved quotation",
+        "Connect the products, selling prices and approval rules used for that job",
+        "Measure corrections and preparation time, separately from approval waiting time"
       ],
-      "website": "https://readycheck-try-fgahgjbmw.buzydd.chatgpt.site/",
-      "image": "/media/gallery/readycheck-assistant-visit.webp",
-      "imageAlt": "ReadyCheck assistant setting up the fictional Marina 1204 inspection for 3 pm Dubai time.",
-      "demoNote": "The demo uses fictional visits. A person must confirm towel counts, hygiene and final room approval.",
-      "updatedAt": "2026-12-29",
-      "updates": [
-        {
-          "date": "2026-12-29",
-          "text": "Published the web beta, sample inspection, Dubai arrival queue and pilot request form."
-        }
-      ],
-      "demoUrl": "https://readycheck-try-fgahgjbmw.buzydd.chatgpt.site/app#demo",
-      "demoLabel": "Try a handover",
-      "technicalReadiness": "The browser app supports guided photos, short English voice notes and encrypted memory on paired devices. Closed-app reminders still need a running schedule and testing on phones.",
-      "commercialReadiness": "Seeking a Dubai team for a measured pilot. The proposed team price is AED 349 a month for up to 200 handovers. Billing is still offline.",
-      "cardAudience": "Holiday home and hotel teams",
-      "cardStage": "Web beta",
-      "positioning": "A cleaner sends the photos. A supervisor sees which room still needs attention before the next guest arrives.",
-      "outcome": "Ask for one retake, check the replacement and keep the approval with the evidence.",
-      "deliverables": [
-        "Give the unit, check-in time and room requirements once. Review the resulting checklist.",
-        "Share a cleaner link. Each room has an example angle, a camera button and a way to ask for help.",
-        "Check the photographs and counts. Request a correction or sign off and save the report."
-      ],
-      "useCases": [
-        "Ask for a new bathroom photo after towels are restocked.",
-        "Hand the next supervisor a list of rooms awaiting review."
-      ],
-      "stack": [
-        "JavaScript",
-        "Web Workers",
-        "SQLite",
-        "ONNX Runtime Web",
-        "Web Crypto"
-      ],
-      "nextAction": "Test ten handovers with one Dubai operator.",
-      "readinessChecks": [
-        {
-          "label": "Cleaner handover",
-          "detail": "Tested submission, a room-specific retake, resubmission and link revocation against the live service.",
-          "status": "passed"
-        },
-        {
-          "label": "Paired memory",
-          "detail": "Two isolated clients exchanged encrypted updates. The service rejected reuse of a pairing code.",
-          "status": "passed"
-        },
-        {
-          "label": "On-device assistance",
-          "detail": "Sample voice and photo inputs ran through the local models. Field accuracy still needs measurement.",
-          "status": "open"
-        },
-        {
-          "label": "Operator pilot",
-          "detail": "Measure time saved and missed issues with a housekeeping team.",
-          "status": "not-checked"
-        }
-      ],
-      "gallery": {
-        "heading": "Inside ReadyCheck",
-        "description": "See how a manager sets up a visit and how a cleaner works through the rooms. These mobile browser captures use fictional data.",
-        "items": [
-          {
-            "src": "/media/gallery/readycheck-assistant-visit.webp",
-            "thumb": "/media/gallery/readycheck-assistant-visit-thumb.webp",
-            "width": 390,
-            "height": 844,
-            "title": "Start with one message",
-            "caption": "The manager names the unit, rooms, towel count and arrival time. The assistant asks for the missing count.",
-            "alt": "ReadyCheck assistant setting up the fictional Marina 1204 inspection for 3 pm Dubai time.",
-            "kind": "Product screenshot · Fictional data"
-          },
-          {
-            "src": "/media/gallery/readycheck-queue.webp",
-            "thumb": "/media/gallery/readycheck-queue-thumb.webp",
-            "width": 390,
-            "height": 844,
-            "title": "Check the work ahead",
-            "caption": "Supervisors see the next arrival, the number of rooms checked and what needs attention.",
-            "alt": "Inspections queue with one open holiday home, the next arrival and a towel count still due.",
-            "kind": "Product screenshot · Fictional data"
-          },
-          {
-            "src": "/media/gallery/readycheck-camera.webp",
-            "thumb": "/media/gallery/readycheck-camera-thumb.webp",
-            "width": 390,
-            "height": 844,
-            "title": "Show the right angle",
-            "caption": "A reference photo shows the cleaner where to stand and what needs to be in the shot.",
-            "alt": "Bedroom camera guide asking for a view of the sheets, pillows and floor.",
-            "kind": "Product screenshot · Fictional data"
-          },
-          {
-            "src": "/media/gallery/readycheck-arabic.webp",
-            "thumb": "/media/gallery/readycheck-arabic-thumb.webp",
-            "width": 390,
-            "height": 844,
-            "title": "Switch to Arabic",
-            "caption": "The cleaner can change language during the visit and keep the completed bedroom check.",
-            "alt": "Arabic bathroom guide showing the sink, towels and soap after one completed room.",
-            "kind": "Product screenshot · Fictional data"
-          }
-        ]
-      },
-      "overview": {
-        "type": "problem",
-        "text": "A guest arrives at 3 pm. The bathroom photo shows two towels, but the unit needs four. When dozens of photos arrive in a group chat, the supervisor has to work out what belongs to this stay, who should fix it and whether anyone checked again."
-      }
-    },
-    {
-      "slug": "aqd",
-      "name": "Aqd",
-      "theme": "aqd",
-      "category": "Tenancy preparation",
-      "model": "B2B",
-      "modelDescription": "Team software for the week between a tenant saying yes and registration.",
-      "audience": "Dubai leasing teams and brokerages",
-      "buyer": "Heads of leasing and brokerage operations",
-      "users": "Leasing teams working with landlords and tenants",
-      "market": "Dubai",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "stage": "Hosted demo · Browser-only data",
-      "headline": [
-        "Tenancy paperwork,",
-        "all in one place."
-      ],
-      "summary": "A tenancy preparation workflow for Dubai leasing teams: documents, rent schedules and handoff details in one pack.",
-      "features": [
-        "Prepare a tenancy pack through a guided workflow.",
-        "See readiness gaps, add suggested owners and prepare a clear handoff brief.",
-        "Plan an annual rent schedule with cheque counts and month-end dates.",
-        "Preview the pack through a PDF and print workflow."
-      ],
-      "workflow": [
-        "Collect the tenancy details",
-        "Resolve the open items",
-        "Prepare the close pack"
-      ],
-      "nextFocus": [
-        "Secure team sharing",
-        "Shared document workflow",
-        "Feedback from a leasing team pilot"
-      ],
-      "website": "https://aqd-gray.vercel.app",
-      "image": null,
-      "imageAlt": "",
-      "demoNote": "Public preparation demo using browser storage and share hashes. Use fictional data. No production cloud document storage, identity verification, government registration or payment collection.",
+      "website": "https://quote-operations.vercel.app/",
+      "image": "/media/quote-review-current.png",
+      "imageAlt": "Quote Operations equipment review showing requested items beside suggested products, quantities and prices. Fictional sample data.",
+      "demoNote": "Watch real app clicks with local AI and fictional data, then try the prepared public sample without an account. Company catalogues, approved prices and team access still need setup. Email and WhatsApp are not connected automatically.",
       "updatedAt": "2026-09-17",
       "updates": [
         {
           "date": "2026-09-17",
-          "text": "The tenancy preparation demo now has one canonical address. It keeps example packs in the browser; shared private team data is a future step."
+          "text": "A prepared equipment quote can be reviewed in the public sample. The next step is a customer pilot with an approved catalogue and real team access."
         },
         {
-          "date": "2026-09-04",
-          "text": "Added a readiness desk, suggested owners and a rent schedule planner."
+          "date": "2026-09-09",
+          "text": "Simplified the request list and quotation review, made the website clearer for HVAC sales teams, and focused the demo on preparing the quote and checking the details."
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Opened the public sample without an email, booking or account."
         }
       ],
-      "demoUrl": "https://aqd-gray.vercel.app/demo",
-      "technicalReadiness": "Interactive tenancy-pack demo; private accounts, shared storage and team sync are not implemented.",
-      "commercialReadiness": "Team offer proposed; no checkout or validated customer outcomes.",
-      "cardAudience": "Dubai leasing teams",
-      "cardStage": "Browser-based demo",
-      "positioning": "A preparation pack for the paperwork after a tenant says yes.",
-      "outcome": "Review the missing details, then download the pack for the leasing team.",
+      "demoUrl": "https://quote-operations.vercel.app/workspace?demo=review",
+      "demoLabel": "Try a sample quote",
+      "technicalReadiness": "Working demo; authenticated customer AI and team acceptance remain pilot work.",
+      "commercialReadiness": "Pilot preparation; customer outcomes and repeat use have not been validated.",
+      "positioning": "AI-assisted equipment quotations, from customer request to reviewed offer.",
+      "outcome": "The draft keeps missing details and price sources visible for the person reviewing it.",
       "deliverables": [
-        "A tenancy pack containing the property and rental details",
-        "A checklist of missing documents and unresolved items",
-        "A cheque schedule and a printable PDF for review"
+        "An equipment draft with quantities, suggested products and price sources",
+        "A review queue for missing information and technical or commercial decisions",
+        "A versioned quotation ready for approval, PDF export and customer handoff"
       ],
       "useCases": [
-        "Prepare the close pack after a tenant agrees to rent a property",
-        "Check which identity and tenancy details are still missing before handoff",
-        "Review an annual rent schedule and share an example pack with a colleague"
+        "Turn an English or Arabic email request into equipment lines for review",
+        "Compare a printed PDF equipment list with an approved product and selling-price catalogue",
+        "Revise a customer offer while preserving the earlier quotation and approval history"
       ],
       "stack": [
         "Next.js",
         "React",
         "TypeScript",
-        "Tailwind CSS",
-        "jsPDF",
-        "Browser storage"
+        "Supabase",
+        "Vitest"
       ],
-      "nextAction": "Review the tenancy-pack workflow with one leasing team, then define secure access and document storage for a pilot.",
+      "nextAction": "Run one representative customer request through separate estimator and approver accounts using reviewed selling prices.",
       "readinessChecks": [
         {
           "label": "Product workflow",
           "status": "passed",
-          "detail": "The interactive demo supports an editable pack, readiness gaps, rent planning and PDF output."
+          "detail": "The public sample demonstrates request review, decisions and quotation output using fictional data."
         },
         {
           "label": "Verification",
-          "status": "open",
-          "detail": "Build and lint commands exist, but no automated test suite was found. Record the complete browser acceptance walk before a pilot."
+          "status": "passed",
+          "detail": "The September release records automated and browser checks; GitHub CI passed on 9 September. This content update did not rerun the suite."
         },
         {
           "label": "Hosting and data",
           "status": "open",
-          "detail": "The Vercel demo uses browser storage and share hashes. Private cloud documents, team accounts and synchronized data are not implemented."
+          "detail": "Vercel and the Supabase team API are configured. Named customer access, cross-device acceptance and backup recovery still need verification."
         },
         {
           "label": "Customer validation",
           "status": "not-checked",
-          "detail": "A team subscription offer is proposed; there is no checkout or verified paid customer evidence."
+          "detail": "No verified paid adoption, repeat customer use or measured time-saving evidence is reported."
         },
         {
           "label": "Release gate",
           "status": "open",
-          "detail": "Establish safe document storage, authorized sharing and a tested team workflow before using real tenancy files."
+          "detail": "Confirm catalogue authority, selling prices, terms and the complete authenticated customer workflow."
         }
       ],
       "gallery": {
-        "heading": "Aqd screenshots",
-        "description": "Five actual demo screens show the preparation flow: property, people, lease numbers, cheques and the file. All sample data stays in the browser.",
+        "heading": "Quote Operations screenshots",
+        "description": "Actual interface captures from the sample workspace: requests, preparation, review and a quotation document. All customer details, products and prices are fictional.",
         "items": [
           {
-            "src": "/media/gallery/aqd-flat.webp",
-            "thumb": "/media/gallery/aqd-flat-thumb.webp",
+            "src": "/media/gallery/quote-requests.webp",
+            "thumb": "/media/gallery/quote-requests-thumb.webp",
             "width": 1440,
             "height": 1000,
-            "title": "Property details",
-            "caption": "The sample pack keeps property and broker details together before the next handoff.",
-            "alt": "Aqd public demo showing fictional Marina Gate property and broker details.",
+            "title": "Requests",
+            "caption": "The requests workspace shows status and the next action for each sample enquiry.",
+            "alt": "Quote Operations requests screen showing three fictional projects and their next actions.",
             "kind": "Product screenshot · Sample data"
           },
           {
-            "src": "/media/gallery/aqd-parties.webp",
-            "thumb": "/media/gallery/aqd-parties-thumb.webp",
+            "src": "/media/gallery/quote-request-source.webp",
+            "thumb": "/media/gallery/quote-request-source-thumb.webp",
             "width": 1440,
             "height": 1000,
-            "title": "Tenant and landlord",
-            "caption": "The sample pack brings the tenant, landlord and identity details into the same workflow.",
-            "alt": "Aqd product demo displaying fictional tenant and landlord information.",
+            "title": "Customer request",
+            "caption": "The product’s request view keeps the original sample enquiry, customer details and equipment requirements together.",
+            "alt": "Quote Operations product interface showing a fictional equipment request and its source.",
             "kind": "Product screenshot · Public demo"
           },
           {
-            "src": "/media/gallery/aqd-lease.webp",
-            "thumb": "/media/gallery/aqd-lease-thumb.webp",
+            "src": "/media/gallery/quote-preparation.webp",
+            "thumb": "/media/gallery/quote-preparation-thumb.webp",
             "width": 1440,
-            "height": 1000,
-            "title": "Lease numbers",
-            "caption": "Rent, term and deposit are recorded together in the actual preparation interface. All values belong to the fictional demo.",
-            "alt": "Aqd demo showing sample rent, lease term and deposit fields.",
-            "kind": "Product screenshot · Public demo"
-          },
-          {
-            "src": "/media/gallery/aqd-cheques.webp",
-            "thumb": "/media/gallery/aqd-cheques-thumb.webp",
-            "width": 1440,
-            "height": 1000,
-            "title": "Cheque schedule",
-            "caption": "Four sample rent cheques sit alongside the annual total in one readable schedule.",
-            "alt": "Aqd demo screen displaying four fictional rent cheques and the annual total.",
+            "height": 900,
+            "title": "Draft preparation",
+            "caption": "The preparation screen explains extracted lines, matches and the items still needing a decision.",
+            "alt": "Quote Operations preparation result with equipment checks and a draft ready for review.",
             "kind": "Product screenshot · Sample data"
           },
           {
-            "src": "/media/gallery/aqd-file.webp",
-            "thumb": "/media/gallery/aqd-file-thumb.webp",
+            "src": "/media/gallery/quote-review.webp",
+            "thumb": "/media/gallery/quote-review-thumb.webp",
             "width": 1440,
             "height": 1000,
-            "title": "Preparation file",
-            "caption": "The preparation preview distinguishes ready items, missing documents and notes needing attention.",
-            "alt": "Aqd sample preparation file showing completed items, a missing Emirates ID and follow-up notes.",
+            "title": "Quotation review",
+            "caption": "The quotation review keeps the draft and its remaining decisions visible to the sales team.",
+            "alt": "Quote Operations quotation review interface with fictional sample equipment and prices.",
+            "kind": "Product screenshot · Sample data"
+          },
+          {
+            "src": "/media/gallery/quote-price-evidence.webp",
+            "thumb": "/media/gallery/quote-price-evidence-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Product and price evidence",
+            "caption": "Expanded match and price evidence makes the sample selection traceable before approval. Products and prices are fictional.",
+            "alt": "Quote Operations quotation screen with expanded sample product-match and price evidence.",
+            "kind": "Product screenshot · Public demo"
+          },
+          {
+            "src": "/media/gallery/quote-document.webp",
+            "thumb": "/media/gallery/quote-document-thumb.webp",
+            "width": 1440,
+            "height": 900,
+            "title": "Quotation document",
+            "caption": "The printable quotation brings the equipment proposal into a clear document. Nothing in this sample is a commercial offer.",
+            "alt": "Quote Operations technical quotation preview marked as a fictional demonstration record.",
             "kind": "Product screenshot · Sample data"
           }
         ]
       },
-      "demoLabel": "Explore product demo",
       "overview": {
         "type": "problem",
-        "text": "After a tenant says yes, leasing teams still need to assemble documents, confirm details and agree the payment schedule. Those open items often remain scattered across WhatsApp threads."
+        "text": "A customer asks for a price. Someone still has to read the equipment list, copy the quantities, find the right products and check the selling prices. When details are missing, the quote goes back to a colleague for a decision."
       }
     },
     {
-      "theme": "plain",
-      "model": "B2B",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "market": "UAE",
-      "image": null,
-      "imageAlt": "",
-      "website": "https://github.com/Kbartawi/scribe-ai",
-      "demoUrl": null,
-      "gallery": {
-        "heading": "Scribe screens",
-        "description": "Verified product screens will be added when available. Until then the card uses an illustrative panel, not a screenshot.",
-        "items": []
-      },
-      "updatedAt": "2026-10-13",
-      "updates": [
-        {
-          "date": "2026-10-13",
-          "text": "Added to the portfolio in the existing project-card format."
-        }
-      ],
-      "slug": "scribe",
-      "name": "Scribe",
-      "category": "Meeting notes",
-      "modelDescription": "Private meeting-notes product branded Mahdar.",
-      "audience": "Teams that need private meeting minutes",
-      "buyer": "Operations and office leads",
-      "users": "Meeting hosts and note-takers",
-      "stage": "Private prototype",
-      "cardStage": "Private prototype",
-      "headline": [
-        "Private meeting notes,",
-        "written for you."
-      ],
-      "summary": "Private meeting-notes app branded Mahdar. Drafts minutes in Arabic and English, with attendees told at the start.",
-      "features": [
-        "Record or capture a meeting with every attendee told at the start.",
-        "Draft meeting minutes in Arabic and English for review.",
-        "Keep notes in a private workspace rather than a public demo."
-      ],
-      "workflow": [
-        "Capture the meeting",
-        "Draft the minutes",
-        "Review and share"
-      ],
-      "deliverables": [
-        "A private meeting record for the team",
-        "Draft minutes in Arabic and English",
-        "A reviewed note ready to share with attendees"
-      ],
-      "nextFocus": [
-        "Confirm attendee notice wording in Arabic and English",
-        "Review a full private meeting end to end",
-        "Decide hosting and retention rules for a first team pilot"
-      ],
-      "nextAction": "Complete a private end-to-end meeting capture and review the drafted minutes with one trusted team.",
-      "demoNote": "Private product. No public live demo is linked here. Repository: github.com/Kbartawi/scribe-ai.",
-      "technicalReadiness": "Private prototype in development; public acceptance evidence is not published here.",
-      "commercialReadiness": "Not offered as a public product yet; no customer outcome claims.",
-      "positioning": "Private meeting minutes for teams that need Arabic and English notes kept under their control.",
-      "outcome": "A reviewed set of minutes the team can share after the meeting.",
-      "useCases": [
-        "Capture a private internal meeting and draft the minutes",
-        "Produce Arabic and English notes from the same session",
-        "Review the draft before sharing it with attendees"
-      ],
-      "stack": [
-        "TypeScript",
-        "AI transcription and drafting"
-      ],
-      "overview": {
-        "type": "problem",
-        "text": "Teams still rewrite meeting notes by hand after calls. Scribe, branded Mahdar, drafts private minutes while keeping attendees informed that notes are being taken."
-      },
-      "readinessChecks": [
-        {
-          "label": "Product workflow",
-          "status": "open",
-          "detail": "Private prototype exists; a published end-to-end acceptance walk is not included in this portfolio yet."
-        },
-        {
-          "label": "Verification",
-          "status": "not-checked",
-          "detail": "Automated checks and public demo evidence are not published here."
-        },
-        {
-          "label": "Hosting and data",
-          "status": "open",
-          "detail": "Hosting and retention rules for a first team pilot still need confirmation."
-        },
-        {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No customer outcome evidence is claimed on this page."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Confirm attendee notice, private storage and review flow before wider use."
-        }
-      ],
-      "cardAudience": "Teams that need private meeting minutes"
-    },
-    {
-      "theme": "plain",
-      "model": "B2B",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "market": "UAE",
-      "image": null,
-      "imageAlt": "",
-      "website": "https://github.com/Kbartawi/clarity-live",
-      "demoUrl": null,
-      "gallery": {
-        "heading": "Clarity screens",
-        "description": "Verified product screens will be added when available. Until then the card uses an illustrative panel, not a screenshot.",
-        "items": []
-      },
-      "updatedAt": "2026-10-13",
-      "updates": [
-        {
-          "date": "2026-10-13",
-          "text": "Added to the portfolio in the existing project-card format."
-        }
-      ],
-      "slug": "clarity",
-      "name": "Clarity",
-      "category": "Live meetings",
-      "modelDescription": "Live meeting overlay and assistant branded Lamha.",
-      "audience": "People who take live customer or service calls",
-      "buyer": "Support and success managers",
-      "users": "Agents and specialists on live calls",
-      "stage": "Working prototype",
-      "cardStage": "Working prototype",
-      "headline": [
-        "Answers on screen,",
-        "while you talk."
-      ],
-      "summary": "Live meeting overlay branded Lamha. Shows facts and suggested answers on screen during a call, with a visible notice to everyone present.",
-      "features": [
-        "Show suggested answers and facts on screen during a live conversation.",
-        "Keep a visible sign on, and tell every person on the call at the start.",
-        "Support Arabic and English prompts for the person speaking."
-      ],
-      "workflow": [
-        "Start the call with notice",
-        "See prompts on screen",
-        "Continue or hand off"
-      ],
-      "deliverables": [
-        "A visible on-call assistant panel",
-        "Suggested answers grounded in prepared facts",
-        "A clear notice that assistance is active"
-      ],
-      "nextFocus": [
-        "Confirm the visible notice in Arabic and English",
-        "Review prompt quality on a real practice call",
-        "Decide when the assistant should stay silent"
-      ],
-      "nextAction": "Run a practice call with the visible notice on and review whether the prompts help without interrupting the conversation.",
-      "demoNote": "Working prototype. No public live demo is linked here. Repository: github.com/Kbartawi/clarity-live.",
-      "technicalReadiness": "Working prototype; live call acceptance on production systems is not claimed here.",
-      "commercialReadiness": "Not offered as a public product yet; no customer outcome claims.",
-      "positioning": "A visible live-meeting assistant that keeps every participant informed.",
-      "outcome": "Suggested answers appear on screen without hiding the assistant from the call.",
-      "useCases": [
-        "Take a customer call with facts visible on screen",
-        "Tell every participant that assistance is active",
-        "Use Arabic or English prompts during the conversation"
-      ],
-      "stack": [
-        "TypeScript",
-        "Live assistant overlay"
-      ],
-      "overview": {
-        "type": "problem",
-        "text": "During live calls, people need facts quickly without hiding assistance from the other participants. Clarity, branded Lamha, keeps prompts on screen and tells everyone at the start."
-      },
-      "readinessChecks": [
-        {
-          "label": "Product workflow",
-          "status": "open",
-          "detail": "Working prototype exists; published live-call acceptance evidence is not included here."
-        },
-        {
-          "label": "Verification",
-          "status": "not-checked",
-          "detail": "Automated checks and public demo evidence are not published here."
-        },
-        {
-          "label": "Hosting and data",
-          "status": "open",
-          "detail": "Call audio handling and retention rules still need confirmation for wider use."
-        },
-        {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No customer outcome evidence is claimed on this page."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Confirm visible notice behaviour and prompt quality before production calls."
-        }
-      ],
-      "cardAudience": "People who take live customer or service calls"
-    },
-    {
-      "theme": "plain",
-      "model": "B2B",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "market": "UAE",
-      "image": null,
-      "imageAlt": "",
-      "website": "https://github.com/Kbartawi/cadence",
-      "demoUrl": null,
-      "gallery": {
-        "heading": "Cadence screens",
-        "description": "Verified product screens will be added when available. Until then the card uses an illustrative panel, not a screenshot.",
-        "items": []
-      },
-      "updatedAt": "2026-10-13",
-      "updates": [
-        {
-          "date": "2026-10-13",
-          "text": "Added to the portfolio in the existing project-card format."
-        }
-      ],
-      "slug": "cadence",
-      "name": "Cadence",
-      "category": "Calendar booking",
-      "modelDescription": "Calendar booking app for appointments in Arabic and English.",
-      "audience": "Teams that take appointments",
-      "buyer": "Operations managers",
-      "users": "Schedulers and front-desk staff",
-      "stage": "Working prototype",
-      "cardStage": "Working prototype",
-      "headline": [
-        "Appointments,",
-        "booked and confirmed."
-      ],
-      "summary": "Calendar booking app for appointments in Arabic and English, with confirmations and reminders.",
-      "features": [
-        "Take appointment requests in Arabic and English.",
-        "Place bookings on a shared calendar.",
-        "Send confirmations and reminders to the person who booked."
-      ],
-      "workflow": [
-        "Receive the request",
-        "Book the slot",
-        "Confirm and remind"
-      ],
-      "deliverables": [
-        "A booked calendar slot",
-        "A confirmation for the attendee",
-        "A reminder before the appointment"
-      ],
-      "nextFocus": [
-        "Connect a real calendar for one team",
-        "Review confirmation wording in Arabic and English",
-        "Measure missed appointments against a simple baseline"
-      ],
-      "nextAction": "Connect one team calendar and complete a booking-to-reminder walk with fictional data.",
-      "demoNote": "Working prototype. No public live demo is linked here. Repository: github.com/Kbartawi/cadence.",
-      "technicalReadiness": "Working prototype; production calendar integrations are not claimed as complete here.",
-      "commercialReadiness": "Not offered as a public product yet; no customer outcome claims.",
-      "positioning": "Appointment booking with confirmations and reminders in Arabic and English.",
-      "outcome": "A confirmed appointment the attendee can rely on.",
-      "useCases": [
-        "Book a public or team appointment from a chat request",
-        "Send a confirmation in Arabic or English",
-        "Remind the attendee before the visit"
-      ],
-      "stack": [
-        "TypeScript",
-        "Calendar booking"
-      ],
-      "overview": {
-        "type": "problem",
-        "text": "Appointment requests arrive in chat and email, then get lost before a confirmation goes out. Cadence books the slot and sends confirmations and reminders."
-      },
-      "readinessChecks": [
-        {
-          "label": "Product workflow",
-          "status": "open",
-          "detail": "Working prototype exists; a published booking acceptance walk is not included here."
-        },
-        {
-          "label": "Verification",
-          "status": "not-checked",
-          "detail": "Automated checks and public demo evidence are not published here."
-        },
-        {
-          "label": "Hosting and data",
-          "status": "open",
-          "detail": "Calendar connection and reminder delivery still need confirmation for a pilot."
-        },
-        {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No customer outcome evidence is claimed on this page."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Confirm calendar write access, confirmations and reminders before live bookings."
-        }
-      ],
-      "cardAudience": "Teams that take appointments"
-    },
-    {
-      "theme": "plain",
-      "model": "B2B",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "market": "UAE",
-      "image": null,
-      "imageAlt": "",
-      "website": null,
-      "demoUrl": null,
-      "gallery": {
-        "heading": "Apollo screens",
-        "description": "Verified product screens will be added when available. Until then the card uses an illustrative panel, not a screenshot.",
-        "items": []
-      },
-      "updatedAt": "2026-10-13",
-      "updates": [
-        {
-          "date": "2026-10-13",
-          "text": "Added to the portfolio in the existing project-card format."
-        }
-      ],
-      "slug": "apollo",
-      "name": "Apollo",
-      "category": "Lead tracking",
-      "modelDescription": "Lead and contact tracker for follow-ups and case notes.",
-      "audience": "Sales and account teams",
-      "buyer": "Sales managers",
-      "users": "Salespeople and account owners",
-      "stage": "Working prototype",
-      "cardStage": "Working prototype",
-      "headline": [
-        "Leads and contacts,",
-        "kept in one place."
-      ],
-      "summary": "Lead and contact tracker that keeps cases and follow-ups together, and drafts the next message in Arabic or English for review.",
-      "features": [
-        "Keep contacts, cases and follow-ups in one place.",
-        "Draft the next message in Arabic or English for a person to approve.",
-        "See which follow-ups are still open."
-      ],
-      "workflow": [
-        "Capture the lead",
-        "Track the case",
-        "Draft the next follow-up"
-      ],
-      "deliverables": [
-        "A contact and case record",
-        "An open follow-up list",
-        "A draft message ready for approval"
-      ],
-      "nextFocus": [
-        "Import a small set of fictional contacts",
-        "Review draft-message quality before sending",
-        "Define the first team pilot checklist"
-      ],
-      "nextAction": "Walk one fictional lead from capture to an approved follow-up draft.",
-      "demoNote": "Working prototype. No public live demo or verified public repository link is published on this card yet.",
-      "technicalReadiness": "Working prototype; production CRM replacement claims are not made here.",
-      "commercialReadiness": "Not offered as a public product yet; no customer outcome claims.",
-      "positioning": "A lead and contact tracker with drafted follow-ups waiting for human approval.",
-      "outcome": "An open case with a drafted next message ready to review.",
-      "useCases": [
-        "Log a new lead and the first conversation notes",
-        "See which follow-ups are still open",
-        "Draft the next Arabic or English message for approval"
-      ],
-      "stack": [
-        "TypeScript",
-        "Lead and contact tracking"
-      ],
-      "overview": {
-        "type": "problem",
-        "text": "Leads and follow-ups often live in inboxes and chat threads. Apollo keeps contacts and cases together and drafts the next message for a person to approve."
-      },
-      "readinessChecks": [
-        {
-          "label": "Product workflow",
-          "status": "open",
-          "detail": "Working prototype exists; a published lead-to-follow-up acceptance walk is not included here."
-        },
-        {
-          "label": "Verification",
-          "status": "not-checked",
-          "detail": "Automated checks and public demo evidence are not published here."
-        },
-        {
-          "label": "Hosting and data",
-          "status": "open",
-          "detail": "Contact storage and access control still need confirmation for a pilot."
-        },
-        {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No customer outcome evidence is claimed on this page."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Confirm data ownership and approval of drafted messages before live outreach."
-        }
-      ],
-      "cardAudience": "Sales and account teams"
-    },
-    {
-      "theme": "plain",
-      "model": "B2B",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "market": "UAE",
-      "image": null,
-      "imageAlt": "",
-      "website": null,
-      "demoUrl": null,
-      "gallery": {
-        "heading": "Sanad screens",
-        "description": "Verified product screens will be added when available. Until then the card uses an illustrative panel, not a screenshot.",
-        "items": []
-      },
-      "updatedAt": "2026-10-13",
-      "updates": [
-        {
-          "date": "2026-10-13",
-          "text": "Added to the portfolio in the existing project-card format."
-        }
-      ],
-      "slug": "sanad",
-      "name": "Sanad",
-      "category": "Customer support",
-      "modelDescription": "Enterprise AI customer support agents grounded in company knowledge.",
-      "audience": "Enterprise support and service teams",
-      "buyer": "Heads of customer support and operations",
-      "users": "Support agents and supervisors",
-      "stage": "Working prototype",
-      "cardStage": "Working prototype",
-      "headline": [
-        "Customer support,",
-        "handled by AI agents."
-      ],
-      "summary": "Enterprise AI customer support agents. They resolve conversations across chat, WhatsApp, the web and email, grounded in company knowledge, and hand off to people when needed.",
-      "features": [
-        "Answer customers across chat, WhatsApp, the web and email.",
-        "Ground answers in the company’s own knowledge.",
-        "Hand the conversation to a human agent when a person is needed."
-      ],
-      "workflow": [
-        "Receive the conversation",
-        "Resolve from knowledge",
-        "Hand off when needed"
-      ],
-      "deliverables": [
-        "A supported customer conversation",
-        "Answers grounded in company knowledge",
-        "A clear handoff to a human agent when required"
-      ],
-      "nextFocus": [
-        "Load a controlled knowledge set for one support queue",
-        "Review handoff quality with a support supervisor",
-        "Confirm channel coverage for the first pilot"
-      ],
-      "nextAction": "Run a supervised pilot on one support queue with a controlled knowledge set and clear human handoff rules.",
-      "demoNote": "Khaled’s enterprise customer-support product. No public live demo link is published on this card yet.",
-      "technicalReadiness": "Working prototype; production deployment claims for named customers are not made here.",
-      "commercialReadiness": "Product in development; no revenue or customer-count claims are made here.",
-      "positioning": "Enterprise AI support agents that stay inside company knowledge and hand off to people when needed.",
-      "outcome": "A resolved customer conversation, or a clean handoff to a human agent.",
-      "useCases": [
-        "Answer a routine support question from company knowledge",
-        "Continue a WhatsApp or web conversation in Arabic or English",
-        "Hand a sensitive case to a human agent with context preserved"
-      ],
-      "stack": [
-        "TypeScript",
-        "AI support agents",
-        "Company knowledge retrieval"
-      ],
-      "overview": {
-        "type": "problem",
-        "text": "Enterprise support teams need consistent answers across channels without losing the option of a human handoff. Sanad runs AI support agents on company knowledge and passes the conversation to staff when a person is needed."
-      },
-      "readinessChecks": [
-        {
-          "label": "Product workflow",
-          "status": "open",
-          "detail": "Working prototype exists; a published multi-channel acceptance walk is not included here."
-        },
-        {
-          "label": "Verification",
-          "status": "not-checked",
-          "detail": "Automated checks and public demo evidence are not published here."
-        },
-        {
-          "label": "Hosting and data",
-          "status": "open",
-          "detail": "Knowledge hosting and channel credentials still need confirmation for each pilot."
-        },
-        {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No customer outcome evidence is claimed on this page."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Confirm knowledge coverage, handoff rules and channel monitoring before live traffic."
-        }
-      ],
-      "cardAudience": "Enterprise support and service teams"
-    },
-    {
-      "slug": "mandoob",
-      "name": "Mandoob",
-      "theme": "plain",
-      "category": "Government paperwork",
+      "slug": "dubai-game",
+      "name": "Dubai Game",
+      "theme": "dubai",
+      "category": "Game-world exploration",
       "model": "B2C",
-      "modelDescription": "AI-assisted government paperwork preparation for UAE residents.",
-      "audience": "UAE residents handling visa and residency paperwork",
-      "buyer": "Residents and families",
-      "users": "Dubai residents preparing their own or their family’s applications",
-      "market": "Dubai first, with federal ICP residency renewal preparation",
+      "modelDescription": "Game concept and preproduction; no commercial release.",
+      "audience": "Players interested in Dubai and Emirati-led fictional worlds",
+      "buyer": "Potential players; commercial model not validated",
+      "users": "Players — intended audience for a future playable build",
+      "market": "Dubai-inspired world; intended audience under development",
       "languages": [
         "English",
-        "Arabic"
+        "Arabic — planned cultural context"
       ],
-      "stage": "Working test version · Private TestFlight",
+      "stage": "Preproduction · Art review paused",
       "headline": [
-        "Government paperwork,",
-        "ready for review."
+        "A game world,",
+        "set in Dubai."
       ],
-      "summary": "A bilingual assistant that helps UAE residents find the right authority, check their documents and prepare an application.",
+      "summary": "A Dubai-set game in preproduction, with concept art, district studies and prototype systems. The next milestone is a playable scene.",
       "features": [
-        "Start with a request in English or Arabic and answer one question at a time.",
-        "Prepare Dubai Golden Visa, family visa and residence renewal paperwork.",
-        "Review document gaps and confirm the details before heading to the official service.",
-        "Track submitted cases when an official reference is available."
+        "Research the locations, cultural details and everyday stories that give Dubai its character.",
+        "Develop a coherent cinematic world through environment and character direction.",
+        "Prototype movement, missions, landmark photography and small encounters in Unreal.",
+        "Review environments for cultural authenticity, visual quality and the experience of playing them."
       ],
       "workflow": [
-        "Describe the request",
-        "Review the application pack",
-        "Submit on the official channel"
+        "Research the world",
+        "Prototype its systems",
+        "Review culture, quality and playability"
       ],
       "nextFocus": [
-        "Confirm requirements with a qualified reviewer.",
-        "Test the full journey with residents on a real iPhone."
+        "Resolve the art direction before resuming production",
+        "Verify an Unreal build and actual gameplay",
+        "Review the first complete scene with intended players"
       ],
-      "website": "https://mandoob-one.vercel.app/en/welcome",
-      "image": "/media/gallery/mandoob-home-thumb.webp",
-      "imageAlt": "Mandoob home screen with a text box and four sample government services.",
-      "demoNote": "The walkthrough uses sample documents and a simulated DEWA portal. Residents handle UAE PASS sign-in, payment and final submission.",
-      "updatedAt": "2026-11-12",
+      "website": null,
+      "image": "/media/dubai-downtown.webp",
+      "imageAlt": "Existing Dubai Game concept art: a blue-hour Downtown waterfront with the Burj Khalifa, people and cafe; AI-generated, not gameplay.",
+      "demoNote": "Preproduction research and source prototype. No verified playable consumer build or user-approved final art. The image sprint is paused for quality review.",
+      "updatedAt": "2026-09-17",
       "updates": [
         {
-          "date": "2026-11-12",
-          "text": "Added Golden Visa and new family visa preparation to the test version."
+          "date": "2026-09-17",
+          "text": "Exploring a Dubai game world from an Emirati perspective. Art production is paused while visual direction is reviewed; a playable slice comes next."
         }
       ],
       "demoUrl": null,
-      "technicalReadiness": "Hosted test version with English and Arabic intake, document checks and case tracking. An iPhone build is available through private TestFlight.",
-      "commercialReadiness": "The first resident pilot is in preparation. Real applications and paid use are unverified.",
-      "cardAudience": "UAE residents and families",
-      "cardStage": "TestFlight beta",
-      "positioning": "An AI assistant for preparing government paperwork in the UAE, starting with visa and residency services.",
-      "outcome": "Get a clear list of what you need, review the prepared details and submit through the official channel.",
+      "technicalReadiness": "Research, prototype source and geometry checks; an editor/playable build remains unverified.",
+      "commercialReadiness": "Concept stage; no release, traction or monetization validation.",
+      "cardAudience": "Players exploring Emirati stories",
+      "cardStage": "Concept · Art review",
+      "positioning": "A Dubai-set game in preproduction, built around local districts, characters and stories.",
+      "outcome": "Current work covers world design and early prototypes, leading toward a small playable scene.",
       "deliverables": [
-        "A case routed to the relevant authority",
-        "A reviewed set of answers and document requirements",
-        "An official reference for tracking when available"
+        "A researched world direction with location and cultural references",
+        "A reviewed collection of cinematic environment concepts",
+        "A prototype mission and environment kit for developing the first playable scene"
       ],
       "useCases": [
-        "Check the documents needed for a Dubai Golden Visa",
-        "Prepare a Dubai residence visa for a family member",
-        "Find the right route for a residence renewal"
+        "Explore a neighbourhood through a short character-led mission",
+        "Discover landmarks through a walking and photography objective",
+        "Test how local places, movement and encounters fit together in a playable city scene"
       ],
       "stack": [
-        "Next.js",
-        "TypeScript",
-        "Claude",
-        "Capacitor"
+        "Unreal Engine",
+        "C++",
+        "Blender",
+        "Python"
       ],
-      "nextAction": "Verify one full visa preparation journey with a resident.",
+      "nextAction": "Agree the visual direction, then compile and playtest one complete Unreal scene before expanding production.",
       "readinessChecks": [
         {
-          "label": "Product demo",
-          "status": "passed",
-          "detail": "The test version demonstrates bilingual intake, document checks and case tracking with sample data."
-        },
-        {
-          "label": "iPhone beta",
-          "status": "passed",
-          "detail": "A build is available to internal testers through TestFlight."
-        },
-        {
-          "label": "Real applications",
-          "status": "not-checked",
-          "detail": "A live government submission has yet to be verified."
-        },
-        {
-          "label": "Resident pilot",
+          "label": "Product workflow",
           "status": "open",
-          "detail": "Confirm service requirements before testing with the first resident cohort."
+          "detail": "World research, concept art, mission source and environment experiments exist. They do not yet form a verified playable build."
+        },
+        {
+          "label": "Verification",
+          "status": "passed",
+          "detail": "Engine-independent mission tests and geometry/export checks are recorded; Unreal compilation and editor playtesting remain unverified."
+        },
+        {
+          "label": "Hosting and data",
+          "status": "not-checked",
+          "detail": "A local Unreal/Blender project needs no web database at this stage. Distribution and large-asset storage are not yet selected."
+        },
+        {
+          "label": "Customer validation",
+          "status": "not-checked",
+          "detail": "No consumer release, player traction or monetization evidence is reported."
+        },
+        {
+          "label": "Release gate",
+          "status": "open",
+          "detail": "Resolve the paused art review and validate an enjoyable playable slice with intended players."
         }
       ],
       "gallery": {
-        "heading": "Mandoob screenshots",
-        "description": "Five screens from the test app show how a resident starts a request, reviews details and prepares documents in English or Arabic.",
+        "heading": "Dubai Game artwork",
+        "description": "Eight existing visual-development studies from the project, from Downtown and Marina to sunlit courtyards and canals. Concept artwork, not gameplay.",
         "items": [
           {
-            "src": "/media/gallery/mandoob-home.webp",
-            "thumb": "/media/gallery/mandoob-home-thumb.webp",
-            "width": 585,
-            "height": 1266,
-            "title": "Start a request",
-            "caption": "Residents can describe what they need or choose a common service.",
-            "alt": "Mandoob home screen with a text box and four sample government services.",
-            "kind": "Product screenshot · Fictional data"
+            "src": "/media/dubai-downtown.webp",
+            "thumb": "/media/gallery/dubai-downtown-thumb.webp",
+            "width": 1600,
+            "height": 905,
+            "title": "Downtown at dusk",
+            "caption": "The original Downtown study brings the full Burj silhouette, waterfront life and evening reflections together.",
+            "alt": "Dubai Game concept art of Downtown at blue hour with the complete Burj Khalifa silhouette.",
+            "kind": "AI visual development"
           },
           {
-            "src": "/media/gallery/mandoob-question.webp",
-            "thumb": "/media/gallery/mandoob-question-thumb.webp",
-            "width": 585,
-            "height": 1266,
-            "title": "One question at a time",
-            "caption": "The Golden Visa flow asks for the resident’s occupational level.",
-            "alt": "Sample Golden Visa intake with three occupational levels and an option for unsure residents.",
-            "kind": "Product screenshot · Fictional data"
+            "src": "/media/dubai-marina.webp",
+            "thumb": "/media/gallery/dubai-marina-thumb.webp",
+            "width": 1600,
+            "height": 900,
+            "title": "Dubai Marina",
+            "caption": "The original Marina study: towers, yachts and people sharing a warm, open waterfront.",
+            "alt": "Dubai Game concept art of Marina towers, yachts and people along a sunlit waterfront.",
+            "kind": "AI visual development"
           },
           {
-            "src": "/media/gallery/mandoob-read-back.webp",
-            "thumb": "/media/gallery/mandoob-read-back-thumb.webp",
-            "width": 585,
-            "height": 1266,
-            "title": "Review the answers",
-            "caption": "The resident can correct their answers before moving on to documents.",
-            "alt": "Review screen showing fictional answers, edit controls and the Continue button.",
-            "kind": "Product screenshot · Fictional data"
+            "src": "/media/gallery/dubai-marina-cafe.webp",
+            "thumb": "/media/gallery/dubai-marina-cafe-thumb.webp",
+            "width": 1920,
+            "height": 1080,
+            "title": "Marina café",
+            "caption": "A second Marina perspective trades the wide promenade for café tables and the glow of dusk.",
+            "alt": "Dubai Marina concept study with outdoor café tables, pedestrians and warmly lit towers.",
+            "kind": "AI visual development"
           },
           {
-            "src": "/media/gallery/mandoob-documents.webp",
-            "thumb": "/media/gallery/mandoob-documents-thumb.webp",
-            "width": 585,
-            "height": 1266,
-            "title": "Prepare the documents",
-            "caption": "The app shows the next document to add and which items are already ready.",
-            "alt": "Sample Golden Visa document checklist with an Emirates ID upload prompt.",
-            "kind": "Product screenshot · Fictional data"
+            "src": "/media/gallery/dubai-downtown-evening.webp",
+            "thumb": "/media/gallery/dubai-downtown-evening-thumb.webp",
+            "width": 1920,
+            "height": 1086,
+            "title": "Downtown promenade",
+            "caption": "An alternate Downtown study explores a brighter promenade, café lighting and reflections.",
+            "alt": "Alternate Downtown Dubai concept with Burj Khalifa, café lighting and waterfront reflections.",
+            "kind": "AI visual development"
           },
           {
-            "src": "/media/gallery/mandoob-question-ar.webp",
-            "thumb": "/media/gallery/mandoob-question-ar-thumb.webp",
-            "width": 585,
-            "height": 1266,
-            "title": "Arabic intake",
-            "caption": "The same guided flow runs in a right-to-left Arabic interface.",
-            "alt": "Arabic Golden Visa request with a right-to-left layout and an occupational-level question.",
-            "kind": "Product screenshot · Fictional data"
+            "src": "/media/gallery/dubai-madinat.webp",
+            "thumb": "/media/gallery/dubai-madinat-thumb.webp",
+            "width": 1920,
+            "height": 1080,
+            "title": "Madinat canal",
+            "caption": "A Madinat-inspired study of water, wind towers, boats and places to pause.",
+            "alt": "Madinat-inspired Dubai Game concept with a canal, boat, palms and wind-tower architecture.",
+            "kind": "AI visual development"
+          },
+          {
+            "src": "/media/gallery/dubai-al-seef.webp",
+            "thumb": "/media/gallery/dubai-al-seef-thumb.webp",
+            "width": 1920,
+            "height": 1080,
+            "title": "Al Seef waterfront",
+            "caption": "Al Seef-inspired textures, shaded façades and café life bring the city down to a human scale.",
+            "alt": "Al Seef-inspired waterfront concept with textured heritage façades, a wind tower and café promenade.",
+            "kind": "AI visual development"
+          },
+          {
+            "src": "/media/gallery/dubai-atlantis.webp",
+            "thumb": "/media/gallery/dubai-atlantis-thumb.webp",
+            "width": 1920,
+            "height": 1080,
+            "title": "Atlantis at sunset",
+            "caption": "An Atlantis-inspired view studies warm light, the hotel silhouette and a quiet foreground.",
+            "alt": "Atlantis-inspired pink hotel silhouette across water at golden hour, with two foreground figures.",
+            "kind": "AI visual development"
+          },
+          {
+            "src": "/media/gallery/dubai-al-fahidi.webp",
+            "thumb": "/media/gallery/dubai-al-fahidi-thumb.webp",
+            "width": 1920,
+            "height": 1080,
+            "title": "Al Fahidi alley",
+            "caption": "An Al Fahidi-inspired alley completes the collection with sunlit walls, shade and a full wind tower.",
+            "alt": "Al Fahidi-inspired concept of a sunlit ochre alley, courtyard and complete wind tower.",
+            "kind": "AI visual development"
           }
         ]
       },
       "overview": {
-        "type": "problem",
-        "text": "Residents preparing visa paperwork have to work out which authority handles it, gather the right documents and spot mistakes before they pay. Mandoob guides them through those steps in one conversation."
-      },
-      "demoVideo": {
-        "src": "/media/mandoob/demo.mp4",
-        "poster": "/media/mandoob/demo-poster.jpg",
-        "title": "Watch the Mandoob demo",
-        "caption": "A 37-second walkthrough of request routing, document checks and case tracking. The DEWA form fill runs on a simulated portal. The resident signs in, pays and submits.",
-        "note": "Product walkthrough · Fictional data"
+        "type": "concept",
+        "text": "A game world rooted in Dubai’s districts, landmarks and local stories. The current work explores visual direction and early gameplay systems, with a small playable scene planned as the first development milestone."
       }
     },
     {
@@ -1813,196 +1144,6 @@
       "overview": {
         "type": "problem",
         "text": "The day is split across calendars, task lists, notes and reminders. Frame brings the next realistic action and its supporting information into one private iPhone workspace. It is being built for personal use, with manual planning available while AI and device integrations are validated."
-      }
-    },
-    {
-      "slug": "dubai-game",
-      "name": "Dubai Game",
-      "theme": "dubai",
-      "category": "Game-world exploration",
-      "model": "B2C",
-      "modelDescription": "Game concept and preproduction; no commercial release.",
-      "audience": "Players interested in Dubai and Emirati-led fictional worlds",
-      "buyer": "Potential players; commercial model not validated",
-      "users": "Players — intended audience for a future playable build",
-      "market": "Dubai-inspired world; intended audience under development",
-      "languages": [
-        "English",
-        "Arabic — planned cultural context"
-      ],
-      "stage": "Preproduction · Art review paused",
-      "headline": [
-        "A game world,",
-        "set in Dubai."
-      ],
-      "summary": "A Dubai-set game in preproduction, with concept art, district studies and prototype systems. The next milestone is a playable scene.",
-      "features": [
-        "Research the locations, cultural details and everyday stories that give Dubai its character.",
-        "Develop a coherent cinematic world through environment and character direction.",
-        "Prototype movement, missions, landmark photography and small encounters in Unreal.",
-        "Review environments for cultural authenticity, visual quality and the experience of playing them."
-      ],
-      "workflow": [
-        "Research the world",
-        "Prototype its systems",
-        "Review culture, quality and playability"
-      ],
-      "nextFocus": [
-        "Resolve the art direction before resuming production",
-        "Verify an Unreal build and actual gameplay",
-        "Review the first complete scene with intended players"
-      ],
-      "website": null,
-      "image": "/media/dubai-downtown.webp",
-      "imageAlt": "Existing Dubai Game concept art: a blue-hour Downtown waterfront with the Burj Khalifa, people and cafe; AI-generated, not gameplay.",
-      "demoNote": "Preproduction research and source prototype. No verified playable consumer build or user-approved final art. The image sprint is paused for quality review.",
-      "updatedAt": "2026-09-17",
-      "updates": [
-        {
-          "date": "2026-09-17",
-          "text": "Exploring a Dubai game world from an Emirati perspective. Art production is paused while visual direction is reviewed; a playable slice comes next."
-        }
-      ],
-      "demoUrl": null,
-      "technicalReadiness": "Research, prototype source and geometry checks; an editor/playable build remains unverified.",
-      "commercialReadiness": "Concept stage; no release, traction or monetization validation.",
-      "cardAudience": "Players exploring Emirati stories",
-      "cardStage": "Concept · Art review",
-      "positioning": "A Dubai-set game in preproduction, built around local districts, characters and stories.",
-      "outcome": "Current work covers world design and early prototypes, leading toward a small playable scene.",
-      "deliverables": [
-        "A researched world direction with location and cultural references",
-        "A reviewed collection of cinematic environment concepts",
-        "A prototype mission and environment kit for developing the first playable scene"
-      ],
-      "useCases": [
-        "Explore a neighbourhood through a short character-led mission",
-        "Discover landmarks through a walking and photography objective",
-        "Test how local places, movement and encounters fit together in a playable city scene"
-      ],
-      "stack": [
-        "Unreal Engine",
-        "C++",
-        "Blender",
-        "Python"
-      ],
-      "nextAction": "Agree the visual direction, then compile and playtest one complete Unreal scene before expanding production.",
-      "readinessChecks": [
-        {
-          "label": "Product workflow",
-          "status": "open",
-          "detail": "World research, concept art, mission source and environment experiments exist. They do not yet form a verified playable build."
-        },
-        {
-          "label": "Verification",
-          "status": "passed",
-          "detail": "Engine-independent mission tests and geometry/export checks are recorded; Unreal compilation and editor playtesting remain unverified."
-        },
-        {
-          "label": "Hosting and data",
-          "status": "not-checked",
-          "detail": "A local Unreal/Blender project needs no web database at this stage. Distribution and large-asset storage are not yet selected."
-        },
-        {
-          "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No consumer release, player traction or monetization evidence is reported."
-        },
-        {
-          "label": "Release gate",
-          "status": "open",
-          "detail": "Resolve the paused art review and validate an enjoyable playable slice with intended players."
-        }
-      ],
-      "gallery": {
-        "heading": "Dubai Game artwork",
-        "description": "Eight existing visual-development studies from the project, from Downtown and Marina to sunlit courtyards and canals. Concept artwork, not gameplay.",
-        "items": [
-          {
-            "src": "/media/dubai-downtown.webp",
-            "thumb": "/media/gallery/dubai-downtown-thumb.webp",
-            "width": 1600,
-            "height": 905,
-            "title": "Downtown at dusk",
-            "caption": "The original Downtown study brings the full Burj silhouette, waterfront life and evening reflections together.",
-            "alt": "Dubai Game concept art of Downtown at blue hour with the complete Burj Khalifa silhouette.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/dubai-marina.webp",
-            "thumb": "/media/gallery/dubai-marina-thumb.webp",
-            "width": 1600,
-            "height": 900,
-            "title": "Dubai Marina",
-            "caption": "The original Marina study: towers, yachts and people sharing a warm, open waterfront.",
-            "alt": "Dubai Game concept art of Marina towers, yachts and people along a sunlit waterfront.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/gallery/dubai-marina-cafe.webp",
-            "thumb": "/media/gallery/dubai-marina-cafe-thumb.webp",
-            "width": 1920,
-            "height": 1080,
-            "title": "Marina café",
-            "caption": "A second Marina perspective trades the wide promenade for café tables and the glow of dusk.",
-            "alt": "Dubai Marina concept study with outdoor café tables, pedestrians and warmly lit towers.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/gallery/dubai-downtown-evening.webp",
-            "thumb": "/media/gallery/dubai-downtown-evening-thumb.webp",
-            "width": 1920,
-            "height": 1086,
-            "title": "Downtown promenade",
-            "caption": "An alternate Downtown study explores a brighter promenade, café lighting and reflections.",
-            "alt": "Alternate Downtown Dubai concept with Burj Khalifa, café lighting and waterfront reflections.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/gallery/dubai-madinat.webp",
-            "thumb": "/media/gallery/dubai-madinat-thumb.webp",
-            "width": 1920,
-            "height": 1080,
-            "title": "Madinat canal",
-            "caption": "A Madinat-inspired study of water, wind towers, boats and places to pause.",
-            "alt": "Madinat-inspired Dubai Game concept with a canal, boat, palms and wind-tower architecture.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/gallery/dubai-al-seef.webp",
-            "thumb": "/media/gallery/dubai-al-seef-thumb.webp",
-            "width": 1920,
-            "height": 1080,
-            "title": "Al Seef waterfront",
-            "caption": "Al Seef-inspired textures, shaded façades and café life bring the city down to a human scale.",
-            "alt": "Al Seef-inspired waterfront concept with textured heritage façades, a wind tower and café promenade.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/gallery/dubai-atlantis.webp",
-            "thumb": "/media/gallery/dubai-atlantis-thumb.webp",
-            "width": 1920,
-            "height": 1080,
-            "title": "Atlantis at sunset",
-            "caption": "An Atlantis-inspired view studies warm light, the hotel silhouette and a quiet foreground.",
-            "alt": "Atlantis-inspired pink hotel silhouette across water at golden hour, with two foreground figures.",
-            "kind": "AI visual development"
-          },
-          {
-            "src": "/media/gallery/dubai-al-fahidi.webp",
-            "thumb": "/media/gallery/dubai-al-fahidi-thumb.webp",
-            "width": 1920,
-            "height": 1080,
-            "title": "Al Fahidi alley",
-            "caption": "An Al Fahidi-inspired alley completes the collection with sunlit walls, shade and a full wind tower.",
-            "alt": "Al Fahidi-inspired concept of a sunlit ochre alley, courtyard and complete wind tower.",
-            "kind": "AI visual development"
-          }
-        ]
-      },
-      "overview": {
-        "type": "concept",
-        "text": "A game world rooted in Dubai’s districts, landmarks and local stories. The current work explores visual direction and early gameplay systems, with a small playable scene planned as the first development milestone."
       }
     }
   ],

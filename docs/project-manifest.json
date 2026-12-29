@@ -2,18 +2,11 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-29",
   "slugs": [
-    "quote-operations",
+    "readycheck",
     "oris",
     "manzl",
-    "readycheck",
-    "aqd",
-    "scribe",
-    "clarity",
-    "cadence",
-    "apollo",
-    "sanad",
-    "mandoob",
-    "frame",
-    "dubai-game"
+    "quote-operations",
+    "dubai-game",
+    "frame"
   ]
 }
