@@ -135,33 +135,6 @@
       "thumb": "/media/gallery/quote-document-thumb.webp"
     },
     {
-      "slug": "oris",
-      "id": "oris-hero",
-      "source": "https://getoris.ai/",
-      "capturedAt": "2026-09-17",
-      "classification": "public website",
-      "src": "/media/gallery/oris-hero.webp",
-      "thumb": "/media/gallery/oris-hero-thumb.webp"
-    },
-    {
-      "slug": "oris",
-      "id": "oris-channels",
-      "source": "https://getoris.ai/",
-      "capturedAt": "2026-09-17",
-      "classification": "public website / illustrated sample",
-      "src": "/media/gallery/oris-channels.webp",
-      "thumb": "/media/gallery/oris-channels-thumb.webp"
-    },
-    {
-      "slug": "oris",
-      "id": "oris-workflow",
-      "source": "https://getoris.ai/",
-      "capturedAt": "2026-09-17",
-      "classification": "public website / illustrated workflow",
-      "src": "/media/gallery/oris-workflow.webp",
-      "thumb": "/media/gallery/oris-workflow-thumb.webp"
-    },
-    {
       "slug": "manzl",
       "id": "manzl-hero",
       "source": "https://manzl.vercel.app/en",
@@ -189,31 +162,22 @@
       "thumb": "/media/gallery/manzl-walkthrough-thumb.webp"
     },
     {
-      "slug": "aqd",
-      "id": "aqd-flat",
+      "slug": "manzl",
+      "id": "manzl-tenancy-cheques",
       "source": "https://aqd-gray.vercel.app/demo",
       "capturedAt": "2026-09-17",
-      "classification": "actual app screenshot / fictional demo data",
-      "src": "/media/gallery/aqd-flat.webp",
-      "thumb": "/media/gallery/aqd-flat-thumb.webp"
+      "classification": "actual screenshot of the separate Aqd tenancy pack demo / fictional data / being merged into Manzl",
+      "src": "/media/gallery/manzl-tenancy-cheques.webp",
+      "thumb": "/media/gallery/manzl-tenancy-cheques-thumb.webp"
     },
     {
-      "slug": "aqd",
-      "id": "aqd-cheques",
+      "slug": "manzl",
+      "id": "manzl-tenancy-file",
       "source": "https://aqd-gray.vercel.app/demo",
       "capturedAt": "2026-09-17",
-      "classification": "actual app screenshot / fictional demo data",
-      "src": "/media/gallery/aqd-cheques.webp",
-      "thumb": "/media/gallery/aqd-cheques-thumb.webp"
-    },
-    {
-      "slug": "aqd",
-      "id": "aqd-file",
-      "source": "https://aqd-gray.vercel.app/demo",
-      "capturedAt": "2026-09-17",
-      "classification": "actual app screenshot / fictional demo data",
-      "src": "/media/gallery/aqd-file.webp",
-      "thumb": "/media/gallery/aqd-file-thumb.webp"
+      "classification": "actual screenshot of the separate Aqd tenancy pack demo / fictional data / being merged into Manzl",
+      "src": "/media/gallery/manzl-tenancy-file.webp",
+      "thumb": "/media/gallery/manzl-tenancy-file-thumb.webp"
     },
     {
       "slug": "oris",
@@ -338,24 +302,14 @@
       "thumb": "/media/gallery/quote-price-evidence-thumb.webp"
     },
     {
-      "slug": "aqd",
-      "id": "aqd-parties",
+      "slug": "manzl",
+      "id": "manzl-tenancy-lease",
       "source": "https://aqd-gray.vercel.app/demo",
       "capturedAt": "2026-09-17",
-      "classification": "Product screenshot · Public demo",
+      "classification": "actual screenshot of the separate Aqd tenancy pack demo / fictional data / being merged into Manzl",
       "sample": "Public browser-only demonstration with fictional data.",
-      "src": "/media/gallery/aqd-parties.webp",
-      "thumb": "/media/gallery/aqd-parties-thumb.webp"
-    },
-    {
-      "slug": "aqd",
-      "id": "aqd-lease",
-      "source": "https://aqd-gray.vercel.app/demo",
-      "capturedAt": "2026-09-17",
-      "classification": "Product screenshot · Public demo",
-      "sample": "Public browser-only demonstration with fictional data.",
-      "src": "/media/gallery/aqd-lease.webp",
-      "thumb": "/media/gallery/aqd-lease-thumb.webp"
+      "src": "/media/gallery/manzl-tenancy-lease.webp",
+      "thumb": "/media/gallery/manzl-tenancy-lease-thumb.webp"
     },
     {
       "slug": "frame",
@@ -363,41 +317,6 @@
       "source": "Actual Frame build 33 simulator screenshot, synthetic development workspace, captured 3 October 2026; reviewed before publishing 4 October 2026.",
       "src": "/media/frame/actual/planner33/Frame33-Today.png",
       "thumb": "/media/frame/actual/planner33/Frame33-Today.png"
-    },
-    {
-      "slug": "mandoob",
-      "id": "mandoob-home",
-      "source": "Kbartawi/Mandoob: docs/screenshots/home.png",
-      "src": "/media/gallery/mandoob-home.webp",
-      "thumb": "/media/gallery/mandoob-home-thumb.webp"
-    },
-    {
-      "slug": "mandoob",
-      "id": "mandoob-question",
-      "source": "Kbartawi/Mandoob: docs/screenshots/question.png",
-      "src": "/media/gallery/mandoob-question.webp",
-      "thumb": "/media/gallery/mandoob-question-thumb.webp"
-    },
-    {
-      "slug": "mandoob",
-      "id": "mandoob-read-back",
-      "source": "Kbartawi/Mandoob: docs/screenshots/read-back.png",
-      "src": "/media/gallery/mandoob-read-back.webp",
-      "thumb": "/media/gallery/mandoob-read-back-thumb.webp"
-    },
-    {
-      "slug": "mandoob",
-      "id": "mandoob-documents",
-      "source": "Kbartawi/Mandoob: docs/screenshots/documents.png",
-      "src": "/media/gallery/mandoob-documents.webp",
-      "thumb": "/media/gallery/mandoob-documents-thumb.webp"
-    },
-    {
-      "slug": "mandoob",
-      "id": "mandoob-question-ar",
-      "source": "Kbartawi/Mandoob: docs/screenshots/question-ar.png",
-      "src": "/media/gallery/mandoob-question-ar.webp",
-      "thumb": "/media/gallery/mandoob-question-ar-thumb.webp"
     },
     {
       "slug": "readycheck",
@@ -426,6 +345,34 @@
       "source": "ReadyCheck web beta 1.8 /app#camera · Chromium capture on 2026-12-29 with sample data",
       "src": "/media/gallery/readycheck-arabic.webp",
       "thumb": "/media/gallery/readycheck-arabic-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-overview",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-overview.webp",
+      "thumb": "/media/gallery/stackline-overview-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-electrolyzer",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-electrolyzer.webp",
+      "thumb": "/media/gallery/stackline-electrolyzer-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-actions",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-actions.webp",
+      "thumb": "/media/gallery/stackline-actions-thumb.webp"
+    },
+    {
+      "slug": "stackline",
+      "id": "stackline-load-plan",
+      "source": "Stackline 0.5.0 stackline-demo.html · Chromium capture on 2026-12-29 with the built-in sample plant",
+      "src": "/media/gallery/stackline-load-plan.webp",
+      "thumb": "/media/gallery/stackline-load-plan-thumb.webp"
     }
   ]
 }

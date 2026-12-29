@@ -11,7 +11,7 @@ const data = JSON.parse(await readFile(resolve(root, 'content/projects.json'), '
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date = value => new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(value + 'T12:00:00Z'));
 const words = ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'];
-const themes = new Set(['hvac', 'oris', 'manzl', 'aqd', 'plain', 'frame', 'dubai']);
+const themes = new Set(['hvac', 'oris', 'manzl', 'plain', 'frame', 'dubai']);
 const models = new Set(['B2B', 'B2C', 'B2B2C']);
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const isDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
@@ -84,6 +84,15 @@ for (const p of data.projects) {
 }
 const featured = data.projects.find(p => p.slug === data.featuredProject);
 if (!featured) throw new Error('Featured project does not exist.');
+// Former project addresses that now forward to the product they were merged into.
+const redirects = [
+  { from: 'aqd', to: 'manzl', note: 'Aqd is no longer listed on its own. Its tenancy pack is being merged into Manzl.' },
+  { from: 'sanad', to: 'oris', note: 'Sanad is no longer listed on its own. Its planned features are being built into Miara.' }
+];
+for (const r of redirects) {
+  if (!slugPattern.test(r.from) || ids.has(r.from) || !ids.has(r.to)) throw new Error('Invalid redirect: ' + r.from);
+  requireText(r.note, 'redirect.' + r.from);
+}
 const latestDate = data.projects.map(p => p.updatedAt).sort().at(-1);
 // A portfolio published on a separate branch must not point to the host app's production domain.
 const deploymentHost = process.env.VERCEL_ENV === 'production'
@@ -101,7 +110,7 @@ if (origin) {
 const arrow = '<span aria-hidden="true">↗</span>';
 const profileUrl = p => '/projects/' + p.slug + '/';
 const tag = (text, cls = '') => `<span class="tag ${cls}">${escape(text)}</span>`;
-const mark = p => `<span class="brand brand-${escape(p.theme)}">${escape(p.name.toLowerCase())}${p.theme === 'oris' ? '<span>✳</span>' : p.theme === 'aqd' ? '<span lang="ar">عقد</span>' : '<span>.</span>'}</span>`;
+const mark = p => `<span class="brand brand-${escape(p.theme)}">${escape(p.name.toLowerCase())}${p.theme === 'oris' ? '<span>✳</span>' : '<span>.</span>'}</span>`;
 const icon = name => name === 'sun' ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg>';
 function header() {
   return `<header class="site-header"><a class="monogram" href="/" aria-label="Khaled portfolio home">kb<span>/</span></a><nav aria-label="Main navigation"><a href="/#projects">Work</a><a href="/#about">About</a><a href="${escape(data.github)}" target="_blank" rel="noopener noreferrer">GitHub ${arrow}</a></nav><div class="theme-control" role="group" aria-label="Color theme"><button type="button" data-theme-choice="light" aria-label="Use light theme" aria-pressed="false">${icon('sun')}</button><button type="button" data-theme-choice="dark" aria-label="Use dark theme" aria-pressed="false">${icon('moon')}</button></div></header>`;
@@ -118,18 +127,15 @@ function visual(p) {
    const pair = [p.gallery.items[0], p.gallery.items[2]];
    return `<div class="project-art art-mandoob" style="background:linear-gradient(145deg,#166954,#062e25)">${pair.map(shot=>`<img src="${escape(shot.src)}" alt="${escape(shot.alt)}" width="${shot.width}" height="${shot.height}" loading="lazy">`).join('')}</div>`;
  }
- if(p.slug==='mandoob') return `<div class="project-art art-mandoob"><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy" width="320" height="693"><img src="${escape(p.gallery.items.at(-1).thumb)}" alt="${escape(p.gallery.items.at(-1).alt)}" loading="lazy" width="320" height="693"></div>`;
  if(p.slug==='frame') return `<div class="project-art art-frame" role="img" aria-label="Illustration of the Frame workflow: capture a thought, review a realistic plan, then check off the next step. Not an app screenshot."><div class="studio-top"><span class="studio-wordmark">frame<span>●</span></span><span>WORKFLOW ILLUSTRATION</span></div><svg viewBox="0 0 520 260" width="100%" style="display:block;flex:1;min-height:0" aria-hidden="true"><path d="M76 64V202" fill="none" stroke="#536A5B" stroke-width="2"/><g fill="#C5F26A"><circle cx="76" cy="56" r="21"/><circle cx="76" cy="132" r="21"/><circle cx="76" cy="208" r="21"/></g><g fill="#182820" font-size="15" font-family="system-ui,sans-serif" text-anchor="middle"><text x="76" y="62">01</text><text x="76" y="138">02</text><text x="76" y="214">03</text></g><g fill="#F4F7F1" font-size="23" font-family="system-ui,sans-serif"><text x="119" y="51">Capture your next step</text><text x="119" y="127">Plan a realistic day</text><text x="119" y="203">Check it off</text></g><g fill="#BAC7BE" font-size="14" font-family="system-ui,sans-serif"><text x="119" y="75">Type a thought and review it</text><text x="119" y="151">Tasks, prayers and routines together</text><text x="119" y="227">One next action, with Undo</text></g></svg><div class="studio-steps"><span>Capture</span><b>→</b><span>Plan</span><b>→</b><strong>Complete</strong></div></div>`;
  if(p.slug==='dubai-game') return `<div class="project-art art-dubai"><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"><div class="world-caption"><span>WORLD IN DEVELOPMENT</span><strong>Downtown Dubai.</strong><span>Original project concept art · Not gameplay</span></div></div>`;
  if(p.slug==='oris') return `<div class="project-art art-oris" role="img" aria-label="Illustrative Miara conversation in Arabic with business context and a human handoff"><div class="support-ui"><div class="support-header"><span class="support-avatar">o✳</span><div><strong>Customer<br>conversation</strong></div><span class="online-dot"></span></div><div class="support-message customer" lang="ar" dir="rtl">هل التوصيل متاح إلى الشارقة؟</div><div class="support-message agent">Yes — we deliver to Sharjah.<br><strong>Let me check the details for you.</strong></div><div class="support-source"><span>✳</span><div>Business policies and context<br><strong>Hand over to the support team</strong></div></div></div><span class="art-label">ILLUSTRATIVE CONVERSATION</span></div>`;
- if(p.slug==='aqd') return `<div class="project-art art-aqd" role="img" aria-label="Illustrative Aqd tenancy preparation pack with property details, cheque schedule and documents"><div class="aqd-paper"><div class="paper-top"><span>aqd <i lang="ar">عقد</i></span><span>TENANCY PACK / 01</span></div><h3>Tenancy<br>preparation</h3><div class="paper-row"><span>✓</span>Property & agreement</div><div class="paper-row"><span>✓</span>Rent & cheque schedule</div><div class="paper-row"><span>○</span>Documents to complete</div><div class="paper-foot">Property · Rent · Documents</div></div><span class="art-label">ILLUSTRATIVE PREPARATION PACK</span></div>`;
  if(p.slug==='manzl') return `<div class="project-art art-manzl"><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"><div class="viewing-card"><span class="viewing-avatar">R</span><div><strong>Meet Reem.</strong><span>Enquiry → Qualification → Viewing</span></div><span>↗</span></div><span class="art-label">ILLUSTRATIVE PROPERTY</span></div>`;
- if(p.slug==='scribe') return `<div class="project-art art-aqd" role="img" aria-label="Illustrative Scribe meeting-notes pack branded Mahdar. Not a product screenshot."><div class="aqd-paper"><div class="paper-top"><span>scribe <i lang="ar">محضر</i></span><span>MAHDAR / NOTES</span></div><h3>Meeting<br>minutes</h3><div class="paper-row"><span>✓</span>Attendees told at the start</div><div class="paper-row"><span>✓</span>Arabic and English draft</div><div class="paper-row"><span>○</span>Private review before share</div><div class="paper-foot">Capture · Draft · Review</div></div><span class="art-label">ILLUSTRATIVE NOTES PACK</span></div>`;
- if(p.slug==='clarity') return `<div class="project-art art-oris" role="img" aria-label="Illustrative Clarity live-meeting overlay branded Lamha. Not a product screenshot."><div class="support-ui"><div class="support-header"><span class="support-avatar">ل</span><div><strong>Live meeting<br>assistant</strong></div><span class="online-dot"></span></div><div class="support-message agent">Visible notice is on.<br><strong>Suggested answer ready for review.</strong></div><div class="support-message customer">Can you confirm the next available slot?</div><div class="support-source"><span>●</span><div>Lamha overlay<br><strong>Facts stay on screen during the call</strong></div></div></div><span class="art-label">ILLUSTRATIVE LIVE OVERLAY</span></div>`;
- if(p.slug==='cadence') return `<div class="project-art art-aqd" role="img" aria-label="Illustrative Cadence appointment booking card. Not a product screenshot."><div class="aqd-paper"><div class="paper-top"><span>cadence</span><span>BOOKING / 01</span></div><h3>Calendar<br>booking</h3><div class="paper-row"><span>✓</span>Request in Arabic or English</div><div class="paper-row"><span>✓</span>Slot placed on the calendar</div><div class="paper-row"><span>○</span>Confirmation and reminder</div><div class="paper-foot">Request · Book · Remind</div></div><span class="art-label">ILLUSTRATIVE BOOKING CARD</span></div>`;
- if(p.slug==='apollo') return `<div class="project-art art-oris" role="img" aria-label="Illustrative Apollo lead and contact tracker. Not a product screenshot."><div class="support-ui"><div class="support-header"><span class="support-avatar">A</span><div><strong>Lead and<br>contact tracker</strong></div><span class="online-dot"></span></div><div class="support-message agent">Open follow-up<br><strong>Draft the next message for approval.</strong></div><div class="support-message customer">Contact saved · Case open</div><div class="support-source"><span>●</span><div>Contacts and cases<br><strong>Human approval before send</strong></div></div></div><span class="art-label">ILLUSTRATIVE LEAD DESK</span></div>`;
- if(p.slug==='sanad') return `<div class="project-art art-oris" role="img" aria-label="Illustrative Sanad enterprise support conversation with human handoff. Not a product screenshot."><div class="support-ui"><div class="support-header"><span class="support-avatar">س</span><div><strong>Support<br>conversation</strong></div><span class="online-dot"></span></div><div class="support-message customer" lang="ar" dir="rtl">أحتاج مساعدة في طلبي</div><div class="support-message agent">I can help with that from your knowledge base.<br><strong>Handing over to your support team.</strong></div><div class="support-source"><span>●</span><div>Company knowledge<br><strong>Human handoff when needed</strong></div></div></div><span class="art-label">ILLUSTRATIVE SUPPORT AGENT</span></div>`;
- return `<div class="project-art art-quote"><div class="quote-window"><div class="quote-toolbar"><span>quote operations<span>.</span></span><span>SAMPLE QUOTATION</span></div><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"></div><div class="quote-chip">Review the quotation ${arrow}</div><span class="art-label">FICTIONAL SAMPLE DATA</span></div>`;
+ if(p.slug==='quote-operations') return `<div class="project-art art-quote"><div class="quote-window"><div class="quote-toolbar"><span>quote operations<span>.</span></span><span>SAMPLE QUOTATION</span></div><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"></div><div class="quote-chip">Review the quotation ${arrow}</div><span class="art-label">FICTIONAL SAMPLE DATA</span></div>`;
+ // Any other project shows its own screenshot in the same window, with a label that says what the image is.
+ if(!p.image) throw new Error('Add an image, or a showcase of its own in visual(), for ' + p.slug);
+ requireText(p.imageLabel, p.slug + '.imageLabel');
+ return `<div class="project-art art-quote"><div class="quote-window"><div class="quote-toolbar"><span>${escape(p.name.toLowerCase())}<span>.</span></span><span>${escape(p.category.toUpperCase())}</span></div><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"></div><span class="art-label">${escape(p.imageLabel.toUpperCase())}</span></div>`;
 }
 function profile(p,index){
  const next=data.projects[(index+1)%data.projects.length];
@@ -170,6 +176,13 @@ await mkdir(resolve(out, 'projects'), { recursive: true });
 const previousManifest = await readFile(resolve(out, 'project-manifest.json'), 'utf8').then(JSON.parse).catch(() => ({slugs: []}));
 for (const slug of previousManifest.slugs || []) if (slugPattern.test(slug) && !ids.has(slug)) await rm(resolve(out, 'projects', slug), {recursive: true, force: true});
 for (const [i, p] of data.projects.entries()) {await mkdir(resolve(out, 'projects', p.slug), { recursive: true });await writeFile(resolve(out, 'projects', p.slug, 'index.html'), profile(p, i));}
+for (const r of redirects) {
+  const target = data.projects.find(p => p.slug === r.to);
+  const path = profileUrl(target);
+  await mkdir(resolve(out, 'projects', r.from), { recursive: true });
+  await writeFile(resolve(out, 'projects', r.from, 'index.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moved to ${escape(target.name)} / Khaled</title><meta name="robots" content="noindex"><link rel="canonical" href="${origin}${path}"><meta http-equiv="refresh" content="0; url=${path}"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head><body><p>${escape(r.note)}</p><p><a href="${path}">Continue to ${escape(target.name)}</a></p></body></html>
+`);
+}
 const frameInfoPages = [
   {
     "slug": "privacy",

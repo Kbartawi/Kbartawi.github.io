@@ -214,14 +214,8 @@ h2 { font-weight: 550; font-size: clamp(40px, 3.65vw, 56px); line-height: 1.05; 
 .quote-operations { --card: #d7e6df; --type: #123e35; }
 .oris { --card: #f9daca; --type: #512615; }
 .manzl { --card: #d6e5ef; --type: #163345; }
-.aqd { --card: #e9e1d2; --type: #45332a; }
-.scribe { --card: #eee1cc; }
-.clarity { --card: #d9dff5; }
-.cadence { --card: #f6d8cb; }
-.apollo { --card: #dae8ed; }
-.sanad { --card: #dbe5d8; }
+.stackline { --card: #d9dbe6; --type: #1f2438; }
 .readycheck { --card: #cdebdc; --type: #063f34; }
-.mandoob { --card: #e2def1; --type: #282343; }
 .frame { --card: #ece3d6; }
 .dubai-game { --card: #273351; --type: white; }
 .projects {
@@ -287,7 +281,6 @@ h3 {
   color: #344050;
   box-shadow: 0 1px 6px #17233116;
 }
-.object .art img { height: 100%; object-fit: contain; }
 .phones .art { display: flex; align-items: start; gap: 4%; justify-content: center; padding: 1.4% 0 0; }
 .phones img { width: 31%; border-radius: 4cqw; box-shadow: 0 0 0 4px #20282d,0 12px 24px #18223432; }
 .phones img + img { margin-top: 6%; }

@@ -53,10 +53,10 @@ function hero(intro) {
   </section>`;
 }
 
-const filters = { all: 'All work', business: 'Business', personal: 'Personal tools', creative: 'Creative' };
+// Business products are sold to companies; everything else is a side project.
+const filters = { all: 'All work', business: 'Business', side: 'Side projects' };
 function category(project) {
-  if (['mandoob', 'frame'].includes(project.slug)) return 'personal';
-  return project.model === 'B2B' ? 'business' : 'creative';
+  return project.model === 'B2B' ? 'business' : 'side';
 }
 
 function toolbar(projects) {
@@ -81,25 +81,25 @@ const covers = {
   'quote-operations': ['Sample data', 'quote-review.webp'],
   oris: ['Local demo · Fictional data', 'oris-product-inbox.webp'],
   manzl: ['Local demo · Seed data', 'manzl-product-pipeline.webp'],
-  aqd: ['Demo · Sample data', 'aqd-flat.webp'],
-  mandoob: ['Test version · Fictional data', 'mandoob-home.webp', 'mandoob-question-ar.webp'],
   frame: ['Simulator · Build 33', 'Frame33-Today.png', 'Frame33-Search.png'],
   'dubai-game': ['Concept art · Not gameplay', 'dubai-downtown.webp']
 };
 
 function cover(p, index) {
-  const [caption, ...files] = covers[p.slug] || ['Illustration'];
-  const kind = files.length === 0 ? 'object' : files.length === 2 ? 'phones' : p.slug === 'dubai-game' ? 'world' : 'desktop';
+  // A catalogue entry may name its own cover: { "caption": "...", "files": ["one.webp"] } (two files show as phones).
+  const chosen = p.cover ? [p.cover.caption, ...(p.cover.files || [])] : covers[p.slug];
+  if (!chosen || typeof chosen[0] !== 'string' || !chosen[0].trim() || chosen.length < 2 || chosen.length > 3) throw new Error('Choose a cover caption and one or two gallery images for ' + p.slug);
+  const [caption, ...files] = chosen;
+  const kind = files.length === 2 ? 'phones' : p.slug === 'dubai-game' ? 'world' : 'desktop';
   const loading = index < 2 ? 'eager' : 'lazy';
   const images = files.map(file => {
     const shot = p.gallery.items.find(item => item.src.endsWith('/' + file));
     if (!shot) throw new Error('Missing gallery image for ' + p.slug + ': ' + file);
     return `<img src="${escape(shot.src)}" alt="${escape(shot.alt)}" width="${shot.width}" height="${shot.height}" loading="${loading}">`;
   });
-  if (!files.length) images.push(`<img src="/media/objects/${escape(p.slug)}.svg" alt="" width="480" height="280" loading="lazy">`);
   return `<div class="cover ${kind}">
           <div class="art">${images.join('')}</div>
-          <span class="caption">${caption}</span>
+          <span class="caption">${escape(caption)}</span>
         </div>`;
 }
 
