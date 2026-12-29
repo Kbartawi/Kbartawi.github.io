@@ -53,6 +53,6 @@ The portfolio now shows fewer projects, so the sections above describe some file
 | Change | Files |
 | --- | --- |
 | Removed with their entries | The five Mandoob screenshots and thumbnails, `media/mandoob/demo.mp4` and its poster, and the five illustrations in `media/objects/` (Scribe, Clarity, Cadence, Apollo, Sanad). |
-| Aqd screens kept in Manzl’s gallery | `aqd-file`, `aqd-cheques` and `aqd-lease`, captured on 17 September 2026 from the separate Aqd demo with fictional data. They are labelled “Tenancy pack demo · Being merged into Manzl”. `aqd-flat` and `aqd-parties` were removed. |
+| Aqd screens kept in Manzl’s gallery | `aqd-file`, `aqd-cheques` and `aqd-lease`, captured on 17 September 2026 from the separate Aqd demo with fictional data, are renamed `manzl-tenancy-file`, `manzl-tenancy-cheques` and `manzl-tenancy-lease`. They are labelled “Tenancy pack demo · Being merged into Manzl”. `aqd-flat` and `aqd-parties` were removed. |
 | Miara website captures removed | `oris-hero`, `oris-channels` and `oris-workflow` showed the earlier Oris AI website from 17 September 2026, not the current Miara site. The three application screens remain and are described as captured under the Oris AI name. |
 | Preview images regenerated | `media/portfolio-light.webp`, `media/portfolio-dark.webp` and `media/portfolio.png`, captured from the rendered homepage with `scripts/capture-previews.mjs`. |

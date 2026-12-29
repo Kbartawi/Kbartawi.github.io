@@ -499,8 +499,8 @@
             "group": "website"
           },
           {
-            "src": "/media/gallery/aqd-file.webp",
-            "thumb": "/media/gallery/aqd-file-thumb.webp",
+            "src": "/media/gallery/manzl-tenancy-file.webp",
+            "thumb": "/media/gallery/manzl-tenancy-file-thumb.webp",
             "width": 1440,
             "height": 1000,
             "title": "Documents checklist",
@@ -510,8 +510,8 @@
             "group": "tenancy"
           },
           {
-            "src": "/media/gallery/aqd-cheques.webp",
-            "thumb": "/media/gallery/aqd-cheques-thumb.webp",
+            "src": "/media/gallery/manzl-tenancy-cheques.webp",
+            "thumb": "/media/gallery/manzl-tenancy-cheques-thumb.webp",
             "width": 1440,
             "height": 1000,
             "title": "Cheque schedule",
@@ -521,8 +521,8 @@
             "group": "tenancy"
           },
           {
-            "src": "/media/gallery/aqd-lease.webp",
-            "thumb": "/media/gallery/aqd-lease-thumb.webp",
+            "src": "/media/gallery/manzl-tenancy-lease.webp",
+            "thumb": "/media/gallery/manzl-tenancy-lease-thumb.webp",
             "width": 1440,
             "height": 1000,
             "title": "Lease numbers",
