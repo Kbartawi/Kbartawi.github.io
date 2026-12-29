@@ -205,3 +205,5 @@ h2 { font-weight: 550; letter-spacing: -.05em; }
   .studio-top { gap: 10px; }
   .paper-top { flex-wrap: wrap; }
 }
+
+.at-a-glance{display:grid;grid-template-columns:1.25fr 1fr;gap:24px clamp(32px,6vw,96px);padding:32px 0 44px;border-top:1px solid var(--rule)}.at-a-glance h2{font-size:clamp(24px,2.4vw,34px);line-height:1.2;letter-spacing:-.03em;font-weight:560;margin:0 0 18px}.at-a-glance h3{font-size:16px;font-weight:600;margin:8px 0 12px}.at-a-glance dl{margin:0;font-size:16px;line-height:1.5}.at-a-glance dl div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--rule)}.at-a-glance dt{color:var(--muted)}.at-a-glance dd{margin:0;font-weight:520}.at-a-glance ul{margin:0;padding:0;list-style:none;font-size:16px;line-height:1.5}.at-a-glance li{padding:10px 0;border-top:1px solid var(--rule)}@media(max-width:760px){.at-a-glance{grid-template-columns:1fr}.at-a-glance dl div{grid-template-columns:100px 1fr}}

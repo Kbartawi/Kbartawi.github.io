@@ -54,6 +54,10 @@ Requires Node.js 20 or newer; build and static checks have no package dependenci
 
 The build writes the homepage, one profile per catalogue entry, the two forwarding pages, sitemap, metadata and 404 page. Counts on the page (filter totals, card numbers, sitemap) come from the catalogue; nothing in the scripts fixes the number of entries. Shared fonts, CSS and selected visual assets remain in `docs/`. `docs/.nojekyll` allows GitHub Pages to serve the files directly. Use `PORTFOLIO_SITE_URL` only when intentionally moving the site origin.
 
+## Card facts
+
+Industry, users, buyer, market, features and status on each card, and in the summary near the top of each project page, come from `scripts/glance.mjs`. Keep each line short and true today.
+
 ## Add or remove a project
 
 To add one, append an entry to `projects` in `content/projects.json` at the position it should take on the homepage. The build stops with a message naming any missing field. An entry needs:

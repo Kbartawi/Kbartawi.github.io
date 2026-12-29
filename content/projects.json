@@ -375,7 +375,7 @@
           "text": "Added a leasing qualification workspace with missing details and copyable handoff briefs."
         }
       ],
-      "demoUrl": null,
+      "demoUrl": "https://manzl.vercel.app/en/demo",
       "technicalReadiness": "Hosted website and demo walk at manzl.vercel.app, in English and Arabic. API tests and 20 scripted conversation checks pass. WhatsApp is simulated in the demo.",
       "commercialReadiness": "No customer pilot yet.",
       "cardAudience": "UAE leasing teams",
@@ -556,7 +556,8 @@
       "overview": {
         "type": "problem",
         "text": "Rental enquiries arrive while agents are out at viewings. Budget, area, move-in date and cheques get scattered across the chat, and the next agent has to piece the brief together."
-      }
+      },
+      "demoLabel": "Try the demo"
     },
     {
       "slug": "quote-operations",
