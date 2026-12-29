@@ -158,43 +158,48 @@
       "theme": "oris",
       "category": "Customer support",
       "model": "B2B",
-      "modelDescription": "A customer experience platform for business teams. Miara is a product of Oris AI.",
-      "audience": "E-commerce brands and customer support teams",
-      "buyer": "Customer experience and support leaders",
-      "users": "Support agents and the customers they help",
+      "modelDescription": "AI customer support for businesses, in Arabic and English. Miara is a product of Oris AI.",
+      "audience": "Businesses that support customers in Arabic and English",
+      "buyer": "Customer support and operations leads",
+      "users": "Support staff and the customers they help",
       "market": "Arabic-speaking markets",
       "languages": [
         "English",
         "Arabic"
       ],
-      "stage": "Deployed app · Pilot validation",
+      "stage": "Deployed app · No verified paying customers",
       "headline": [
         "Customer support",
         "in Arabic and English."
       ],
-      "summary": "Arabic and English customer support grounded in a company’s knowledge base, with conversation history and human handoff.",
+      "summary": "AI customer support in Arabic and English. The assistant answers customers on WhatsApp and a web widget from the documents a business uploads, and staff can reply from the dashboard.",
       "features": [
-        "Connect policies, FAQs and product knowledge to customer conversations.",
-        "Support Arabic and English with dialect-aware response planning.",
-        "Manage messaging and web-chat conversations through a shared support workspace.",
-        "Escalate questions that need human judgment and carry the context into the handoff."
+        "Sign-up creates a workspace. The business uploads the documents the assistant should answer from.",
+        "The assistant answers customer questions from those documents, on WhatsApp and a web widget, in Arabic and English.",
+        "Staff can read a conversation in the dashboard and reply themselves.",
+        "Miara answers questions only today. It does not yet take actions in a customer’s systems."
       ],
       "workflow": [
-        "Add your business information",
+        "Upload your documents",
         "Answer customer questions",
-        "Hand over to the support team"
+        "Reply from the dashboard"
       ],
       "nextFocus": [
-        "Voice quality and transfer",
-        "Broader channel coverage",
-        "Evidence from customer pilots"
+        "Actions in a customer’s systems",
+        "Test conversations before launch",
+        "Quality review of the assistant’s answers",
+        "A fuller handoff inbox for staff"
       ],
       "website": "https://trymiara.com",
       "image": null,
       "imageAlt": "",
-      "demoNote": "Visit the public product website for the current product offering.",
-      "updatedAt": "2026-11-13",
+      "demoNote": "Checked against the code and the live site on 29 December 2026. The gallery screens come from a local demo with fictional data, captured in September 2026 when the app still carried the Oris AI name.",
+      "updatedAt": "2026-12-29",
       "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Code and live-site audit. Miara is deployed at trymiara.com with sign-up, document upload, answers on WhatsApp and a web widget in Arabic and English, dashboard replies and subscription checkout. 274 automated tests pass. It answers questions only, with no actions in a customer’s systems yet. No verified paying customers. Next: actions, test conversations before launch, quality review and a fuller handoff inbox."
+        },
         {
           "date": "2026-11-13",
           "text": "The product is now called Miara, a product of Oris AI. The public site is trymiara.com. getoris.ai is reserved for the Oris company site."
@@ -209,21 +214,21 @@
         }
       ],
       "demoUrl": null,
-      "technicalReadiness": "Deployed application; tenant-specific messaging, voice and full acceptance need verification.",
-      "commercialReadiness": "Subscription offer published; paying-customer outcomes are not reported here.",
-      "cardAudience": "E-commerce and support teams",
-      "cardStage": "Pilot validation",
-      "positioning": "Miara, a product of Oris AI: AI customer support in Arabic and English, using your business’s policies and information.",
-      "outcome": "The support team can read the conversation, check the context and take over when needed.",
+      "technicalReadiness": "Deployed at trymiara.com. Sign-up, document upload, answers on WhatsApp and a web widget, dashboard replies and subscription checkout are built. 274 automated tests pass. Live WhatsApp for a customer still needs Meta business verification.",
+      "commercialReadiness": "Subscription checkout exists. No verified paying customers.",
+      "cardAudience": "Businesses with Arabic and English customers",
+      "cardStage": "Deployed app",
+      "positioning": "AI customer support in Arabic and English. Miara answers customers from the documents a business uploads.",
+      "outcome": "Staff can read each conversation in the dashboard and reply themselves. Miara is deployed and has no verified paying customers yet.",
       "deliverables": [
-        "Customer replies informed by the business knowledge base",
-        "A conversation record with context for the support team",
-        "An escalation and handoff path when a conversation needs a person"
+        "A workspace with the documents the assistant answers from",
+        "Answers on WhatsApp and a web widget, in Arabic and English",
+        "A dashboard where staff read conversations and reply"
       ],
       "useCases": [
-        "Answer recurring delivery, returns and product-policy questions for an e-commerce brand",
-        "Support conversations that move between Arabic and English",
-        "Hand a difficult request to a human agent with the previous conversation and business context"
+        "Answer a returns or delivery question on WhatsApp from an uploaded policy document",
+        "Answer one customer in Arabic and the next in English from the same documents",
+        "Have a staff member reply from the dashboard when a customer needs a person"
       ],
       "stack": [
         "Next.js",
@@ -234,37 +239,37 @@
         "Cohere",
         "Twilio"
       ],
-      "nextAction": "Verify one tenant’s live support conversation from incoming message through answer and human handoff.",
+      "nextAction": "Let the assistant take actions in a customer’s systems, and test conversations before launch.",
       "readinessChecks": [
         {
           "label": "Product workflow",
           "status": "passed",
-          "detail": "The application contains business-knowledge retrieval, conversation management, channel integrations and handoff functionality."
+          "detail": "Sign-up creates a workspace. A business uploads documents, the assistant answers from them on WhatsApp and a web widget in Arabic and English, and staff can reply from the dashboard."
         },
         {
           "label": "Verification",
           "status": "passed",
-          "detail": "GitHub CI passed on 4 September. Current dialect quality, live channel delivery and voice acceptance were not retested in this review."
+          "detail": "274 automated tests pass. Code and live site audited on 29 December 2026."
         },
         {
           "label": "Hosting and data",
           "status": "open",
-          "detail": "The app is deployed on Vercel with Supabase and Clerk. Verify the intended tenant configuration and recovery before customer operation."
+          "detail": "Deployed at trymiara.com. Live WhatsApp for a customer still needs Meta business verification."
         },
         {
           "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "Subscription pricing is published; paying-customer results and measured service improvements are not verified here."
+          "status": "open",
+          "detail": "Subscription checkout exists. No verified paying customers."
         },
         {
           "label": "Release gate",
           "status": "open",
-          "detail": "Complete live tenant onboarding, channel acceptance and a documented pilot outcome."
+          "detail": "Miara answers questions only. Actions in a customer’s systems, test conversations before launch, quality review and a fuller handoff inbox come next."
         }
       ],
       "gallery": {
         "heading": "Miara screenshots",
-        "description": "See the actual inbox, an Arabic conversation and the knowledge base, followed by the public website.",
+        "description": "Three application screens from a local demo with fictional data: the inbox, an Arabic conversation and the document upload page.",
         "items": [
           {
             "src": "/media/gallery/oris-product-inbox.webp",
@@ -298,39 +303,6 @@
             "alt": "Actual Miara knowledge-base product screen with upload controls and fictional document records.",
             "kind": "Product UI · Local demo",
             "group": "product"
-          },
-          {
-            "src": "/media/gallery/oris-hero.webp",
-            "thumb": "/media/gallery/oris-hero-thumb.webp",
-            "width": 1440,
-            "height": 800,
-            "title": "Website homepage",
-            "caption": "The landing page introduces support that moves naturally between Arabic and English.",
-            "alt": "Miara public website introducing Arabic and English customer support.",
-            "kind": "Public website screenshot",
-            "group": "website"
-          },
-          {
-            "src": "/media/gallery/oris-channels.webp",
-            "thumb": "/media/gallery/oris-channels-thumb.webp",
-            "width": 1440,
-            "height": 1000,
-            "title": "Website conversation example",
-            "caption": "An illustrated WhatsApp exchange shows the intended feel of a helpful, contextual reply.",
-            "alt": "Miara website sample WhatsApp conversation in Arabic.",
-            "kind": "Public website screenshot",
-            "group": "website"
-          },
-          {
-            "src": "/media/gallery/oris-workflow.webp",
-            "thumb": "/media/gallery/oris-workflow-thumb.webp",
-            "width": 1440,
-            "height": 900,
-            "title": "Website setup guide",
-            "caption": "The public workflow explains channels, agent procedures and replies through sample interface illustrations.",
-            "alt": "Miara website illustrations of channel setup, procedures and an Arabic reply.",
-            "kind": "Public website screenshot",
-            "group": "website"
           }
         ],
         "groups": [
@@ -338,28 +310,22 @@
             "id": "product",
             "title": "Inside the product",
             "layout": "product",
-            "description": "Actual application screens rendered locally with fictional conversations and document records."
-          },
-          {
-            "id": "website",
-            "title": "The public website",
-            "layout": "product",
-            "description": "Website and sample walkthrough captures introduce the product to prospective users."
+            "description": "Actual application screens rendered locally with fictional conversations and document records. Captured in September 2026, when the app still carried the Oris AI name."
           }
         ]
       },
       "overview": {
         "type": "problem",
-        "text": "Customers switch languages and channels. Support teams need the business context and conversation history in one place so the next person can help without starting again."
+        "text": "Customers ask the same questions in Arabic and in English, on WhatsApp and on the website. The answers already sit in the business’s own documents, but a small support team cannot reply to everyone quickly."
       }
     },
     {
       "slug": "manzl",
       "name": "Manzl",
       "theme": "manzl",
-      "category": "Leasing enquiries",
+      "category": "Leasing assistant",
       "model": "B2B",
-      "modelDescription": "Leasing assistance for brokerages and property managers.",
+      "modelDescription": "An AI leasing assistant for UAE brokerages and property managers.",
       "audience": "UAE brokerages and property management teams",
       "buyer": "Heads of property management and leasing directors",
       "users": "Leasing coordinators, agents and prospective tenants",
@@ -368,34 +334,38 @@
         "English",
         "Arabic"
       ],
-      "stage": "Hosted demo · Seed-data prototype",
+      "stage": "Hosted demo · No customer pilot yet",
       "headline": [
-        "AI assistance",
-        "for leasing teams."
+        "AI leasing assistant",
+        "for UAE property teams."
       ],
-      "summary": "Reem qualifies leasing enquiries, captures tenant requirements and prepares viewing handoffs for UAE property teams.",
+      "summary": "Reem, Manzl’s AI assistant, qualifies a rental enquiry, proposes a viewing slot and writes a handoff summary for the agent. The hosted demo uses simulated WhatsApp and fictional data.",
       "features": [
-        "Guide Arabic and English enquiries through the leasing qualification flow.",
-        "Bring budget, location, move date, bedrooms and cheque preferences together.",
-        "Keep missing details and the recorded next action visible beside the conversation.",
-        "Prepare a concise internal handoff and continue into the original lead record."
+        "Reem qualifies a rental enquiry by asking for budget, area, move-in date and number of cheques.",
+        "Reem proposes a viewing slot to the enquirer.",
+        "Reem writes a handoff summary so the agent can pick up the lead.",
+        "The website and the demo walk are in English and Arabic. In the demo, WhatsApp is simulated and the data is fictional."
       ],
       "workflow": [
-        "Receive an enquiry",
-        "Qualify and propose a viewing",
-        "Prepare the agent handoff"
+        "Qualify the enquiry",
+        "Propose a viewing slot",
+        "Hand off to the agent"
       ],
       "nextFocus": [
-        "One leasing desk pilot",
-        "Configured channel and calendar connections",
-        "Operational feedback from agents"
+        "A live WhatsApp number",
+        "Real viewing slots from a customer",
+        "The tenancy pack: a documents checklist and a cheque schedule"
       ],
       "website": "https://manzl.vercel.app",
       "image": "/media/manzl-apartment.webp",
       "imageAlt": "Illustrative apartment with warm natural materials",
-      "demoNote": "Public website demo with seeded examples. A production WhatsApp account, calendar, hosted API, access controls and customer acceptance are not established by this sample.",
-      "updatedAt": "2026-09-17",
+      "demoNote": "Checked against the code and the live site on 29 December 2026. In the hosted demo, WhatsApp is simulated and all data is fictional. The tenancy pack screens come from a separate demo that is being merged into Manzl.",
+      "updatedAt": "2026-12-29",
       "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Code and live-site audit. The website and demo walk are hosted at manzl.vercel.app in English and Arabic. Reem qualifies a rental enquiry, proposes a viewing slot and writes a handoff summary. In the demo, WhatsApp is simulated and data is fictional. API tests and 20 scripted conversation checks pass. No customer pilot yet. Next: a live WhatsApp number, real viewing slots from a customer, and the tenancy pack, which is being merged in from the Aqd demo."
+        },
         {
           "date": "2026-09-17",
           "text": "The leasing demo is available online. The next milestone is a real enquiry flowing through a verified API, viewing request and agent handoff."
@@ -406,21 +376,21 @@
         }
       ],
       "demoUrl": null,
-      "technicalReadiness": "Bilingual seeded-data prototype; production access and channel acceptance remain open.",
-      "commercialReadiness": "Pilot offer proposed; no validated customer outcomes reported.",
+      "technicalReadiness": "Hosted website and demo walk at manzl.vercel.app, in English and Arabic. API tests and 20 scripted conversation checks pass. WhatsApp is simulated in the demo.",
+      "commercialReadiness": "No customer pilot yet.",
       "cardAudience": "UAE leasing teams",
-      "cardStage": "Working prototype",
-      "positioning": "A leasing assistant that takes an enquiry from first reply to viewing handoff.",
-      "outcome": "The agent gets the conversation and requirements together, so they can continue from where Reem left off.",
+      "cardStage": "Hosted demo",
+      "positioning": "An AI leasing assistant for UAE property teams. Reem takes a rental enquiry from first message to viewing handoff.",
+      "outcome": "The agent gets a summary with the enquirer’s budget, area, move-in date and cheques, plus a proposed viewing slot.",
       "deliverables": [
-        "A structured tenant brief with budget, area and move-in needs",
-        "A proposed viewing slot linked to the conversation",
-        "An agent handoff summary with the qualification and next action"
+        "Budget, area, move-in date and cheques, collected in the conversation",
+        "A proposed viewing slot",
+        "A handoff summary for the leasing agent"
       ],
       "useCases": [
-        "Qualify a new rental enquiry while a leasing agent is out at viewings",
-        "Clarify budget and location preferences in an Arabic or English conversation",
-        "Pass a viewing-ready lead to the leasing desk without reconstructing the chat"
+        "Qualify a new rental enquiry: budget, area, move-in date and cheques",
+        "Propose a viewing slot once the enquiry is qualified",
+        "Give the agent a handoff summary instead of the whole chat"
       ],
       "stack": [
         "Next.js",
@@ -430,37 +400,37 @@
         "Drizzle",
         "Vitest"
       ],
-      "nextAction": "Validate one real enquiry-to-viewing workflow with a leasing team before committing to a live pilot.",
+      "nextAction": "Connect a live WhatsApp number and a customer’s real viewing slots, then add the tenancy pack.",
       "readinessChecks": [
         {
           "label": "Product workflow",
           "status": "passed",
-          "detail": "A seeded demonstration covers bilingual qualification, proposed viewing slots and agent handoff."
+          "detail": "In the hosted demo, Reem qualifies a rental enquiry, proposes a viewing slot and writes a handoff summary. WhatsApp is simulated and the data is fictional."
         },
         {
           "label": "Verification",
-          "status": "open",
-          "detail": "Scripted conversation evaluations and API tests are present. Rerun the full verification suite before a pilot; a design workflow is not full-stack acceptance."
+          "status": "passed",
+          "detail": "API tests and 20 scripted conversation checks pass. Code and live site audited on 29 December 2026."
         },
         {
           "label": "Hosting and data",
           "status": "open",
-          "detail": "The public website and sample walkthrough load. The dashboard returned a server error during the 17 September screenshot review. Hosted API, access controls and live channel configuration remain unverified."
+          "detail": "The website and demo walk are hosted at manzl.vercel.app in English and Arabic. No live WhatsApp number is connected yet."
         },
         {
           "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "A team pilot offer is proposed. No verified signed or paid pilot and no customer conversion results are reported."
+          "status": "open",
+          "detail": "No customer pilot yet."
         },
         {
           "label": "Release gate",
           "status": "open",
-          "detail": "Verify the WhatsApp account, calendar, hosted data and agent handoff with the intended leasing desk."
+          "detail": "A live WhatsApp number, real viewing slots from a customer, and the tenancy pack."
         }
       ],
       "gallery": {
         "heading": "Manzl screenshots",
-        "description": "Explore the real product interface for leads, conversations and viewings, followed by the public website.",
+        "description": "The leasing dashboard, a qualification conversation and the viewing calendar from a local demo, then the public website, then a tenancy pack demo that is being merged into Manzl. All data shown is fictional.",
         "items": [
           {
             "src": "/media/gallery/manzl-product-pipeline.webp",
@@ -527,6 +497,39 @@
             "alt": "Manzl public demo walkthrough with the fictional Daniel Carter lead summary and next action.",
             "kind": "Demo walkthrough · Sample data",
             "group": "website"
+          },
+          {
+            "src": "/media/gallery/aqd-file.webp",
+            "thumb": "/media/gallery/aqd-file-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Documents checklist",
+            "caption": "The demo file lists what is ready and what is still missing, here the tenant’s Emirates ID. Tenancy pack demo with fictional data, being merged into Manzl.",
+            "alt": "Tenancy pack demo from Aqd, being merged into Manzl: a checklist of ready items, one missing Emirates ID and follow-up notes. Fictional data.",
+            "kind": "Tenancy pack demo · Being merged into Manzl",
+            "group": "tenancy"
+          },
+          {
+            "src": "/media/gallery/aqd-cheques.webp",
+            "thumb": "/media/gallery/aqd-cheques-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Cheque schedule",
+            "caption": "Four sample rent cheques add up to the annual rent. Tenancy pack demo with fictional data, being merged into Manzl.",
+            "alt": "Tenancy pack demo from Aqd, being merged into Manzl: four fictional rent cheques with due dates and the annual total.",
+            "kind": "Tenancy pack demo · Being merged into Manzl",
+            "group": "tenancy"
+          },
+          {
+            "src": "/media/gallery/aqd-lease.webp",
+            "thumb": "/media/gallery/aqd-lease-thumb.webp",
+            "width": 1440,
+            "height": 1000,
+            "title": "Lease numbers",
+            "caption": "Rent, term and start date are entered once and feed the cheque schedule. Tenancy pack demo with fictional data, being merged into Manzl.",
+            "alt": "Tenancy pack demo from Aqd, being merged into Manzl: fictional annual rent, start date, term and deposit fields.",
+            "kind": "Tenancy pack demo · Being merged into Manzl",
+            "group": "tenancy"
           }
         ],
         "groups": [
@@ -540,13 +543,19 @@
             "id": "website",
             "title": "The public website",
             "layout": "product",
-            "description": "Website and sample walkthrough captures introduce the product to prospective users."
+            "description": "Captures of the public website and its demo walk from September 2026. The conversations and leads shown are fictional."
+          },
+          {
+            "id": "tenancy",
+            "title": "Tenancy pack demo, being merged into Manzl",
+            "layout": "product",
+            "description": "Three screens from Aqd, a separate browser-only demo, captured on 17 September 2026 with fictional data. The tenancy pack is being merged into Manzl and is not part of the Manzl demo yet."
           }
         ]
       },
       "overview": {
         "type": "problem",
-        "text": "Leasing enquiries arrive while agents are busy with viewings. Budget, area, move date and requirements get scattered across conversations, leaving the next agent to reconstruct the brief."
+        "text": "Rental enquiries arrive while agents are out at viewings. Budget, area, move-in date and cheques get scattered across the chat, and the next agent has to piece the brief together."
       }
     },
     {
@@ -555,7 +564,7 @@
       "theme": "hvac",
       "category": "HVAC quotations",
       "model": "B2B",
-      "modelDescription": "AI-assisted equipment quotation preparation for HVAC sales and estimating.",
+      "modelDescription": "Equipment quotations for HVAC sales teams, prepared with AI and approved by a second person.",
       "audience": "HVAC equipment sales and estimating teams",
       "buyer": "Sales directors and quotation desk managers",
       "users": "Salespeople, estimators and engineering or commercial reviewers",
@@ -564,34 +573,37 @@
         "English",
         "Arabic"
       ],
-      "stage": "Working demo · Pilot preparation",
+      "stage": "Public sample · No customer pilot yet",
       "headline": [
         "Equipment quotes,",
         "ready for review."
       ],
-      "summary": "AI-assisted quotation preparation for HVAC sales teams. Match requests to equipment and pricing, with estimator and approver review.",
+      "summary": "Equipment quotations for HVAC sales teams. AI reads a request in English or Arabic, suggests products with price sources and flags missing details. A second person approves before the quotation is produced.",
       "features": [
-        "With AI set up, paste an English or Arabic request from email or WhatsApp, or upload one printed PDF equipment list. The app reads the lines and quantities.",
-        "Review suggested products and available prices beside the request. Open a line to check where its product or price came from.",
-        "See missing quantities, uncertain selections and unavailable prices first. Keep technical decisions with your engineer.",
-        "Confirm the products, prices and terms, then get a colleague’s approval and download the quote. Customer changes get a new version; the earlier quote stays saved."
+        "In a team workspace, paste a request in English or Arabic, or upload a PDF. AI reads it.",
+        "See suggested products beside the request, with the source of each price.",
+        "Missing details are flagged for a decision.",
+        "A second person must approve before a versioned quotation is produced."
       ],
       "workflow": [
         "Add the request",
         "Check what needs a decision",
-        "Approve and download"
+        "Approve the quotation"
       ],
       "nextFocus": [
-        "Compare one past request with the team’s approved quotation",
-        "Connect the products, selling prices and approval rules used for that job",
-        "Measure corrections and preparation time, separately from approval waiting time"
+        "Load a customer’s own catalogue and prices",
+        "Then run a first pilot"
       ],
       "website": "https://quote-operations.vercel.app/",
       "image": "/media/quote-review-current.png",
       "imageAlt": "Quote Operations equipment review showing requested items beside suggested products, quantities and prices. Fictional sample data.",
-      "demoNote": "Watch real app clicks with local AI and fictional data, then try the prepared public sample without an account. Company catalogues, approved prices and team access still need setup. Email and WhatsApp are not connected automatically.",
-      "updatedAt": "2026-09-17",
+      "demoNote": "Checked against the code and the live site on 29 December 2026. The public sample uses fictional products and prices. A customer’s own catalogue and prices cannot be loaded yet.",
+      "updatedAt": "2026-12-29",
       "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Code and live-site audit. The public sample at quote-operations.vercel.app uses fictional products and prices. It reads English or Arabic request text or a PDF with AI in a team workspace, shows suggested products and price sources, flags missing details, and requires a second person to approve before a versioned quotation is produced. Automated tests and browser checks pass. A customer’s own catalogue and prices cannot be loaded yet. That is the next step, then a first pilot. No verified paying customers."
+        },
         {
           "date": "2026-09-17",
           "text": "A prepared equipment quote can be reviewed in the public sample. The next step is a customer pilot with an approved catalogue and real team access."
@@ -607,19 +619,19 @@
       ],
       "demoUrl": "https://quote-operations.vercel.app/workspace?demo=review",
       "demoLabel": "Try a sample quote",
-      "technicalReadiness": "Working demo; authenticated customer AI and team acceptance remain pilot work.",
-      "commercialReadiness": "Pilot preparation; customer outcomes and repeat use have not been validated.",
-      "positioning": "AI-assisted equipment quotations, from customer request to reviewed offer.",
+      "technicalReadiness": "Public sample at quote-operations.vercel.app with fictional products and prices. Automated tests and browser checks pass. A customer’s own catalogue and prices cannot be loaded yet.",
+      "commercialReadiness": "No verified paying customers. A first pilot comes after catalogue loading.",
+      "positioning": "Equipment quotations for HVAC sales teams, from customer request to approved quotation.",
       "outcome": "The draft keeps missing details and price sources visible for the person reviewing it.",
       "deliverables": [
-        "An equipment draft with quantities, suggested products and price sources",
-        "A review queue for missing information and technical or commercial decisions",
-        "A versioned quotation ready for approval, PDF export and customer handoff"
+        "Suggested products with a source for each price",
+        "A list of missing details to resolve",
+        "A versioned quotation, produced after a second person approves"
       ],
       "useCases": [
-        "Turn an English or Arabic email request into equipment lines for review",
-        "Compare a printed PDF equipment list with an approved product and selling-price catalogue",
-        "Revise a customer offer while preserving the earlier quotation and approval history"
+        "Turn an English or Arabic request into suggested equipment lines",
+        "Read a PDF request and flag the details that are missing",
+        "Get a second person’s approval before a versioned quotation is produced"
       ],
       "stack": [
         "Next.js",
@@ -628,32 +640,32 @@
         "Supabase",
         "Vitest"
       ],
-      "nextAction": "Run one representative customer request through separate estimator and approver accounts using reviewed selling prices.",
+      "nextAction": "Load one customer’s own catalogue and prices, then run a first pilot.",
       "readinessChecks": [
         {
           "label": "Product workflow",
           "status": "passed",
-          "detail": "The public sample demonstrates request review, decisions and quotation output using fictional data."
+          "detail": "The public sample covers the request, suggested products with price sources, missing details, second-person approval and a versioned quotation, using fictional data."
         },
         {
           "label": "Verification",
           "status": "passed",
-          "detail": "The September release records automated and browser checks; GitHub CI passed on 9 September. This content update did not rerun the suite."
+          "detail": "Automated tests and browser checks pass. Code and live site audited on 29 December 2026."
         },
         {
           "label": "Hosting and data",
           "status": "open",
-          "detail": "Vercel and the Supabase team API are configured. Named customer access, cross-device acceptance and backup recovery still need verification."
+          "detail": "The sample is hosted at quote-operations.vercel.app. A customer’s own catalogue and prices cannot be loaded yet."
         },
         {
           "label": "Customer validation",
-          "status": "not-checked",
-          "detail": "No verified paid adoption, repeat customer use or measured time-saving evidence is reported."
+          "status": "open",
+          "detail": "No verified paying customers and no pilot yet."
         },
         {
           "label": "Release gate",
           "status": "open",
-          "detail": "Confirm catalogue authority, selling prices, terms and the complete authenticated customer workflow."
+          "detail": "Load one customer’s own catalogue and prices, then run a first pilot."
         }
       ],
       "gallery": {
@@ -725,7 +737,8 @@
       "overview": {
         "type": "problem",
         "text": "A customer asks for a price. Someone still has to read the equipment list, copy the quantities, find the right products and check the selling prices. When details are missing, the quote goes back to a colleague for a decision."
-      }
+      },
+      "cardStage": "Public sample"
     },
     {
       "slug": "dubai-game",

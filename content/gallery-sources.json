@@ -135,33 +135,6 @@
       "thumb": "/media/gallery/quote-document-thumb.webp"
     },
     {
-      "slug": "oris",
-      "id": "oris-hero",
-      "source": "https://getoris.ai/",
-      "capturedAt": "2026-09-17",
-      "classification": "public website",
-      "src": "/media/gallery/oris-hero.webp",
-      "thumb": "/media/gallery/oris-hero-thumb.webp"
-    },
-    {
-      "slug": "oris",
-      "id": "oris-channels",
-      "source": "https://getoris.ai/",
-      "capturedAt": "2026-09-17",
-      "classification": "public website / illustrated sample",
-      "src": "/media/gallery/oris-channels.webp",
-      "thumb": "/media/gallery/oris-channels-thumb.webp"
-    },
-    {
-      "slug": "oris",
-      "id": "oris-workflow",
-      "source": "https://getoris.ai/",
-      "capturedAt": "2026-09-17",
-      "classification": "public website / illustrated workflow",
-      "src": "/media/gallery/oris-workflow.webp",
-      "thumb": "/media/gallery/oris-workflow-thumb.webp"
-    },
-    {
       "slug": "manzl",
       "id": "manzl-hero",
       "source": "https://manzl.vercel.app/en",
@@ -189,20 +162,20 @@
       "thumb": "/media/gallery/manzl-walkthrough-thumb.webp"
     },
     {
-      "slug": "aqd",
+      "slug": "manzl",
       "id": "aqd-cheques",
       "source": "https://aqd-gray.vercel.app/demo",
       "capturedAt": "2026-09-17",
-      "classification": "actual app screenshot / fictional demo data",
+      "classification": "actual screenshot of the separate Aqd tenancy pack demo / fictional data / being merged into Manzl",
       "src": "/media/gallery/aqd-cheques.webp",
       "thumb": "/media/gallery/aqd-cheques-thumb.webp"
     },
     {
-      "slug": "aqd",
+      "slug": "manzl",
       "id": "aqd-file",
       "source": "https://aqd-gray.vercel.app/demo",
       "capturedAt": "2026-09-17",
-      "classification": "actual app screenshot / fictional demo data",
+      "classification": "actual screenshot of the separate Aqd tenancy pack demo / fictional data / being merged into Manzl",
       "src": "/media/gallery/aqd-file.webp",
       "thumb": "/media/gallery/aqd-file-thumb.webp"
     },
@@ -329,11 +302,11 @@
       "thumb": "/media/gallery/quote-price-evidence-thumb.webp"
     },
     {
-      "slug": "aqd",
+      "slug": "manzl",
       "id": "aqd-lease",
       "source": "https://aqd-gray.vercel.app/demo",
       "capturedAt": "2026-09-17",
-      "classification": "Product screenshot · Public demo",
+      "classification": "actual screenshot of the separate Aqd tenancy pack demo / fictional data / being merged into Manzl",
       "sample": "Public browser-only demonstration with fictional data.",
       "src": "/media/gallery/aqd-lease.webp",
       "thumb": "/media/gallery/aqd-lease-thumb.webp"
