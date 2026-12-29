@@ -36,6 +36,21 @@ Avoid motivational slogans, founder manifestos, rhyming sales lines and claims t
 
 The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl and Quote Operations as products, then Dubai Game and Frame as side projects. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
 
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Build and static links | Passed | `npm run build` and `npm run check` |
+| Page/layout coverage | Passed | 7 pages × 3 widths (375/768/1440) × 2 themes = 42 browser cases; no horizontal overflow, broken images, browser errors or failed local requests |
+| Filters | Passed | Real clicks at 375 and 1440 show 6 / 4 / 2 cards for All work / Business / Side projects, with matching pressed state and live-region text |
+| Theme | Passed | Dark chosen on the homepage persists through a reload and all six project pages; light chosen on a project page carries back to the homepage |
+| Gallery viewer | Passed | All six galleries at 375 and 1440: opens, arrow key advances, Escape closes, focus returns; all 33 full-size images decode; image links open with JavaScript disabled |
+| Forwarding pages | Passed | `/projects/aqd/` reaches Manzl and `/projects/sanad/` reaches Miara, each with a canonical link and a plain link |
+| Removed entries | Passed | The seven removed slugs are absent from the sitemap, catalogue and manifest; the five without a forwarding page return 404 locally |
+| Preview images | Passed by reviewer | Light and dark previews regenerated from the full page; all six cards complete in both |
+| Visual inspection | Passed by reviewer | Homepage in both themes at 375 and 1440; Miara, Manzl and Quote Operations pages; Manzl tenancy pack image in the viewer |
+| Public deployment | Not checked | Verified against a local server only |
+| Full accessibility audit | Not checked | Not part of this change |
+| Linked product sites | Not checked here | The product facts come from a separate code and live-site audit on the same day |
+
 ## Verification — 17 September 2026
 
 | Area | Result | Evidence |
