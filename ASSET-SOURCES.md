@@ -45,3 +45,14 @@ No product layout or styling was invented for these screenshots. Captures were i
 ## Mandoob — 12 November 2026
 
 The five images come from the Mandoob test app’s screenshot set. They show sample accounts and fictional answers. Full-size WebP files and resized thumbnails retain the original portrait proportions. The embedded video is a web encode of the owner-provided Mandoob demo, including its simulated DEWA portal.
+
+## Reduced portfolio — 29 December 2026
+
+The portfolio now shows fewer projects, so the sections above describe some files that are no longer here. They remain in Git history.
+
+| Change | Files |
+| --- | --- |
+| Removed with their entries | The five Mandoob screenshots and thumbnails, `media/mandoob/demo.mp4` and its poster, and the five illustrations in `media/objects/` (Scribe, Clarity, Cadence, Apollo, Sanad). |
+| Aqd screens kept in Manzl’s gallery | `aqd-file`, `aqd-cheques` and `aqd-lease`, captured on 17 September 2026 from the separate Aqd demo with fictional data. They are labelled “Tenancy pack demo · Being merged into Manzl”. `aqd-flat` and `aqd-parties` were removed. |
+| Miara website captures removed | `oris-hero`, `oris-channels` and `oris-workflow` showed the earlier Oris AI website from 17 September 2026, not the current Miara site. The three application screens remain and are described as captured under the Oris AI name. |
+| Preview images regenerated | `media/portfolio-light.webp`, `media/portfolio-dark.webp` and `media/portfolio.png`, captured from the rendered homepage with `scripts/capture-previews.mjs`. |

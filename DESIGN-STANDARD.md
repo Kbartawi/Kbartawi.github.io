@@ -27,10 +27,14 @@ Avoid motivational slogans, founder manifestos, rhyming sales lines and claims t
 - [ ] Each project has a curated gallery. Match approved visual references; preserve complete images and landmarks. Clearly distinguish real product screens, public website captures, sample data and generated concept artwork.
 - [ ] Gallery images use optimized thumbnails and open into a full-size viewer. Verify phone layout, next/previous controls, keyboard arrows, Escape, focus return and ordinary image links without JavaScript.
 - [ ] Theme follows system preference initially; explicit user choice persists across pages and reloads. Both modes must be visually reviewed.
-- [ ] All work / Business / Creative filters expose pressed state and announce results without hiding keyboard focus unexpectedly.
+- [ ] All work / Business / Side projects filters expose pressed state and announce results without hiding keyboard focus unexpectedly. Their counts come from the catalogue.
 - [ ] Mobile controls are usable; project and section links work; focus is visible; reduced-motion preference is respected.
 - [ ] Run build and check. Review generated content, phone layouts, public deployment and source-of-truth asset captions.
-- [ ] GitHub light/dark portfolio previews must include all six complete cards. Capture the full rendered page before cropping to the project section; a viewport-only screenshot silently truncates the lower rows. Check image dimensions and visually inspect the final Frame/Dubai row, then refresh the profile image URLs when publishing.
+- [ ] GitHub light/dark portfolio previews must include every project card, complete. Capture the full rendered page before cropping to the project section; a viewport-only screenshot silently truncates the lower rows. `node scripts/capture-previews.mjs` does this and prints the card count. Check image dimensions and visually inspect the last row, then refresh the profile image URLs when publishing.
+
+## Portfolio scope — 29 December 2026
+
+The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl and Quote Operations as products, then Dubai Game and Frame as side projects. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
 
 ## Verification — 17 September 2026
 
