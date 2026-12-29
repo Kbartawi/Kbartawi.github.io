@@ -291,6 +291,14 @@ h3 {
 .title { margin: 10px 0; font-size: clamp(23px,4.55cqw,30px); line-height: 1.18; font-weight: 540; letter-spacing: -.037em; text-wrap: balance; }
 .summary, .audience, .about p:not(.eyebrow), .note { color: var(--muted); letter-spacing: -.017em; text-wrap: pretty; }
 .summary { font-size: 16px; max-width: 58ch; line-height: 1.58; margin-bottom: 20px; }
+.facts { margin: 4px 0 20px; font-size: 15px; line-height: 1.5; letter-spacing: -.015em; }
+.facts div { display: grid; grid-template-columns: 104px 1fr; gap: 14px; padding: 9px 0; border-top: 1px solid var(--rule); }
+.facts dt { color: var(--subtle); }
+.facts dd { margin: 0; color: var(--ink); font-weight: 520; }
+.does { font-size: 15px; font-weight: 600; letter-spacing: -.015em; }
+.points { margin: 8px 0 18px; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; color: var(--muted); letter-spacing: -.015em; }
+.points li { position: relative; padding: 3px 0 3px 18px; }
+.points li::before { content: ''; position: absolute; left: 1px; top: .85em; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); }
 .audience { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; margin-top: auto; }
 .audience .icon { width: 16px; height: 16px; margin-top: 2px; }
 .stage { font-size: 14px; font-weight: 520; letter-spacing: -.02em; margin: 8px 3px 0; }
@@ -311,7 +319,7 @@ h3 {
 [data-layout="list"] .card-head { display: contents; color: var(--ink); }
 [data-layout="list"] h3 { font-size: clamp(23px,2vw,30px); }
 [data-layout="list"] .card-arrow { grid-area: 1/4; background: var(--soft); color: var(--ink); width: 40px; }
-[data-layout="list"] .cover, [data-layout="list"] .summary, [data-layout="list"] .audience { display: none; }
+[data-layout="list"] .cover, [data-layout="list"] .facts, [data-layout="list"] .does, [data-layout="list"] .points { display: none; }
 [data-layout="list"] .details { padding: 0; }
 [data-layout="list"] .title { font-size: 18px; font-weight: 480; margin: 5px 0 0; letter-spacing: -.03em; }
 [data-layout="list"] .stage { margin: 0; }

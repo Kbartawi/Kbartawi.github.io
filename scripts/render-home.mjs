@@ -1,3 +1,4 @@
+import { glanceFor, factRows } from './glance.mjs';
 // The homepage is independent of the project-page templates and their shared styles.
 const escape = value => String(value).replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -106,7 +107,7 @@ function cover(p, index) {
 function card(p, index) {
   const id = escape(p.slug);
   const number = String(index + 1).padStart(2, '0');
-  const stage = p.cardStage || p.stage;
+  const g = glanceFor(p);
   return `<article class="project-card ${id}" data-category="${category(p)}">
       <a class="card-link" href="/projects/${id}/" aria-labelledby="name-${id} title-${id}" aria-describedby="stage-${id}">
         <div class="card-head">
@@ -116,11 +117,12 @@ function card(p, index) {
         ${cover(p, index)}
         <div class="details">
           <div class="meta"><span class="category">${number} / ${escape(p.category)}</span><span class="model">${escape(p.model)}</span></div>
-          <p class="title" id="title-${id}">${escape(p.headline.join(' '))}</p>
-          <p class="summary">${escape(p.summary)}</p>
-          <p class="audience">${icon('audience')}<span><span class="sr-only">Audience </span>${escape(p.cardAudience || p.audience)}</span></p>
+          <p class="title" id="title-${id}">${escape(g.what)}</p>
+          <dl class="facts">${factRows(g).map(([k, v]) => `<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')}</dl>
+          <p class="does">${escape(g.featuresLabel || 'What it does')}</p>
+          <ul class="points">${g.features.map(x => `<li>${escape(x)}</li>`).join('')}</ul>
         </div>
-        <p class="stage" id="stage-${id}">${escape(stage)}</p>
+        <p class="stage" id="stage-${id}">${escape(g.status)}</p>
       </a>
     </article>`;
 }

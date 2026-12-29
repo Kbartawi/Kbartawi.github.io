@@ -1,4 +1,5 @@
 import { renderHome } from './render-home.mjs';
+import { glanceFor, factRows } from './glance.mjs';
 import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir, access, rm } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
@@ -137,6 +138,10 @@ function visual(p) {
  requireText(p.imageLabel, p.slug + '.imageLabel');
  return `<div class="project-art art-quote"><div class="quote-window"><div class="quote-toolbar"><span>${escape(p.name.toLowerCase())}<span>.</span></span><span>${escape(p.category.toUpperCase())}</span></div><img src="${escape(p.image)}" alt="${escape(p.imageAlt)}" loading="lazy"></div><span class="art-label">${escape(p.imageLabel.toUpperCase())}</span></div>`;
 }
+function glanceStrip(p){
+ const g=glanceFor(p);
+ return `<section class="at-a-glance" aria-label="At a glance"><div><h2>${escape(g.what)}</h2><dl>${[...factRows(g),['Status',g.status]].map(([k,v])=>`<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')}</dl></div><div><h3>${escape(g.featuresLabel||'What it does')}</h3><ul>${g.features.map(x=>`<li>${escape(x)}</li>`).join('')}</ul></div></section>\n `;
+}
 function profile(p,index){
  const next=data.projects[(index+1)%data.projects.length];
  const deliverables=p.deliverables||p.features.slice(0,3);const cases=p.useCases||[p.audience];
@@ -145,7 +150,7 @@ function profile(p,index){
  const facts=[['Users',p.audience],['Buyer',p.buyer],['Market',p.market],['Stage',p.stage]];
  const websiteLabel = p.website && /github\.com\//i.test(p.website) ? 'GitHub repository' : 'Product website';
  return document(p.name+' / Khaled',p.summary,profileUrl(p),`<div class="breadcrumb"><a href="/#projects">← All work</a><span>${escape(p.name)}</span></div><section class="project-hero"><div class="project-heading">${mark(p)}<div class="project-badges">${tag(p.category)}${tag(p.cardStage||p.stage,'stage')}</div></div><div class="project-intro"><h1>${escape(p.headline[0])}<br><em>${escape(p.headline[1])}</em></h1><div><p class="lead">${escape(p.positioning||p.summary)}</p><p>${escape(p.outcome||p.summary)}</p><div class="project-actions">${p.demoUrl?`<a class="button-primary" href="${escape(p.demoUrl)}" target="_blank" rel="noopener noreferrer">${escape(p.demoLabel||'Explore demo')} ${arrow}</a>`:''}${p.website?`<a class="${p.demoUrl?'text-action':'button-primary'}" href="${escape(p.website)}" target="_blank" rel="noopener noreferrer">${websiteLabel} ${arrow}</a>`:''}${!p.website&&!p.demoUrl?'<a class="text-action" href="#readiness">See current progress ↓</a>':''}</div></div></div></section>
- <section class="project-showcase" aria-label="${escape(p.name)} visual overview">${visual(p)}</section>
+ ${p.slug === 'frame' ? '' : glanceStrip(p)}<section class="project-showcase" aria-label="${escape(p.name)} visual overview">${visual(p)}</section>
  <nav class="page-sections" aria-label="Project sections">${p.demoVideo ? `<a href="#demo">${p.slug === 'frame' ? 'Historical demo' : 'Actual demo'}</a>` : ''}${p.gallery.items.length ? `<a href="#gallery">Gallery <span>${p.gallery.items.length}</span></a>` : ''}<a href="#overview">Overview</a><a href="#workflow">Workflow</a><a href="#readiness">Readiness</a><a href="#next">What’s next</a></nav>
 ${p.permissionDemo ? `<section class="story-section" id="permission-demo"><div><h2>${escape(p.permissionDemo.title)}</h2><p class="body-copy">${escape(p.permissionDemo.caption)}</p><a class="text-action" href="${escape(p.permissionDemo.src)}">Open permission-test video directly ↗</a></div><div><video controls playsinline preload="metadata" poster="${escape(p.permissionDemo.poster)}" aria-label="${escape(p.permissionDemo.title)}" style="display:block;width:100%;max-width:420px;height:auto;margin:auto;border-radius:18px"><source src="${escape(p.permissionDemo.src)}" type="video/mp4">Use the direct video link.</video><p class="body-copy">Silent video · Actual simulator · Development evidence</p></div></section>` : ''}
 ${p.demoVideo ? `<section class="story-section" id="demo"><div><h2>${escape(p.demoVideo.title)}</h2><p class="body-copy">${escape(p.demoVideo.caption)}</p><a class="text-action" href="${escape(p.demoVideo.src)}">Open video directly ↗</a></div><div><video controls playsinline preload="metadata" poster="${escape(p.demoVideo.poster)}" aria-label="${escape(p.demoVideo.title)}" style="display:block;width:100%;max-width:420px;height:auto;margin:auto;border-radius:18px"><source src="${escape(p.demoVideo.src)}" type="video/mp4">Your browser does not support inline video. Use the direct link.</video><p class="body-copy">${escape(p.demoVideo.note || 'Silent video · Actual simulator · Fictional data')}</p>${p.demoVideo.previousSrc ? `<p class="body-copy"><a href="${escape(p.demoVideo.previousSrc)}">${escape(p.demoVideo.previousLabel)}</a></p>` : ''}</div></section>` : ''}${gallery(p) ? " " + gallery(p) + "\n" : ""}${p.slug === 'frame' ? '<p class="body-copy"><a href="/projects/frame/privacy/">Privacy and data</a> · <a href="/projects/frame/support/">Beta support</a></p>\n' : ''}
