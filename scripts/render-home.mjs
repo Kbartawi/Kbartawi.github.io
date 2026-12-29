@@ -86,8 +86,10 @@ const covers = {
 };
 
 function cover(p, index) {
-  if (!covers[p.slug]) throw new Error('Choose a cover image for ' + p.slug);
-  const [caption, ...files] = covers[p.slug];
+  // A catalogue entry may name its own cover: { "caption": "...", "files": ["one.webp"] } (two files show as phones).
+  const chosen = p.cover ? [p.cover.caption, ...(p.cover.files || [])] : covers[p.slug];
+  if (!chosen || typeof chosen[0] !== 'string' || !chosen[0].trim() || chosen.length < 2 || chosen.length > 3) throw new Error('Choose a cover caption and one or two gallery images for ' + p.slug);
+  const [caption, ...files] = chosen;
   const kind = files.length === 2 ? 'phones' : p.slug === 'dubai-game' ? 'world' : 'desktop';
   const loading = index < 2 ? 'eager' : 'lazy';
   const images = files.map(file => {
@@ -97,7 +99,7 @@ function cover(p, index) {
   });
   return `<div class="cover ${kind}">
           <div class="art">${images.join('')}</div>
-          <span class="caption">${caption}</span>
+          <span class="caption">${escape(caption)}</span>
         </div>`;
 }
 
