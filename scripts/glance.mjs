@@ -9,32 +9,32 @@ export const glance = {
     status: 'Web beta you can try. Preparing a first pilot.'
   },
   oris: {
-    what: 'AI customer service agent for WhatsApp and web chat',
+    what: 'AI customer service agent in Arabic and English',
     industry: 'Retail, travel and hospitality, technology, telecoms', for: 'Customer service teams', buyer: 'Heads of customer service and operations',
     where: 'Arabic-speaking markets · Arabic and English',
-    features: ['Answers from documents the business uploads', 'Works on WhatsApp and a website chat', 'Replies in Arabic and English', 'Staff can read every chat and reply'],
-    status: 'Live app. No verified paying customers yet.'
+    features: ['Answers from documents the business uploads', 'Works in a chat on the business’s website', 'Replies in Arabic and English', 'Staff can read every chat and reply'],
+    status: 'Live on web chat. WhatsApp is switched off. No verified paying customers yet.'
   },
   manzl: {
     what: 'AI leasing assistant for residential property',
     industry: 'Residential property', for: 'Leasing teams', buyer: 'Property owners, operators and managers',
     where: 'UAE · English and Arabic',
-    features: ['Asks for budget, area, move-in date and cheques', 'Proposes a viewing slot', 'Writes a summary for the agent'],
-    status: 'Online demo with simulated WhatsApp. No pilot yet.'
+    features: ['Demo asks for budget, area, move-in date and cheques', 'Proposes a viewing slot', 'Writes a summary for the agent'],
+    status: 'Guided demo with simulated WhatsApp. Team product not released. No customers.'
   },
   'quote-operations': {
     what: 'AI quoting for equipment distributors',
     industry: 'Distribution, starting with HVAC', for: 'Inside sales and quotation teams', buyer: 'Distributors and equipment suppliers',
-    where: 'UAE · Reads English and Arabic requests',
-    features: ['Reads a request from text or PDF', 'Suggests products and shows each price source', 'Flags missing details', 'A second person approves every quotation'],
-    status: 'Online sample you can try. No pilot yet.'
+    where: 'UAE',
+    features: ['Shows a prepared sample request', 'Suggests products and shows each price source', 'Flags missing details', 'A second person approves every quotation'],
+    status: 'Online sample you can try. Team product not released. No verified customers.'
   },
   stackline: {
     what: 'Equipment health and energy use for chemical plants',
     industry: 'Chemicals (chlorine and caustic soda)', for: 'Maintenance, reliability and process teams', buyer: 'Plant managers',
     where: 'Middle East · English',
-    features: ['Finds the electrolyzer wasting electricity', 'Explains the likely cause', 'Compares when to replace membranes', 'Reads the plant’s own CSV or Excel files'],
-    status: 'Offline demo. No plant pilot yet.'
+    features: ['Finds the electrolyzer wasting electricity', 'Explains the likely cause', 'Compares when to replace membranes', 'Opens CSV or Excel readings, for testing only'],
+    status: 'Offline demo with invented data. Not released. Not for plant decisions.'
   },
   frame: {
     what: 'A private daily planner for iPhone',
