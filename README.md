@@ -2,7 +2,7 @@
 
 **[Open the portfolio](https://kbartawi.github.io/)** · [GitHub profile](https://github.com/Kbartawi)
 
-A founder portfolio covering AI products for hospitality, customer support, leasing and equipment quotations, an engineering tool for industrial plants, and two side projects. Each project profile explains the intended users and buyers, what is verified today, what is not there yet and the next milestone. Includes light/dark themes and curated gallery images, maintained from one catalogue.
+A founder portfolio covering AI products for hospitality, customer support, leasing and equipment quotations, an engineering tool for industrial plants, and one personal project. Each project profile explains the intended users and buyers, what is verified today, what is not there yet and the next milestone. Includes light/dark themes and curated gallery images, maintained from one catalogue.
 
 ## What is shown
 
@@ -14,11 +14,11 @@ Products, in homepage order:
 4. [Quote Operations](https://kbartawi.github.io/projects/quote-operations/): equipment quotations for HVAC sales teams.
 5. [Stackline](https://kbartawi.github.io/projects/stackline/): electricity and membrane decisions for chlor-alkali plants.
 
-Side projects: [Dubai Game](https://kbartawi.github.io/projects/dubai-game/#gallery), a future project in preproduction, and [Frame](https://kbartawi.github.io/projects/frame/), a private personal planner.
+Personal project: [Frame](https://kbartawi.github.io/projects/frame/), a private personal planner.
 
 On 29 December 2026 the portfolio was reduced from thirteen entries. Aqd, Sanad, Scribe, Clarity, Cadence, Apollo and Mandoob are no longer presented. Aqd’s tenancy pack is being merged into Manzl and Sanad’s planned features into Miara, so `/projects/aqd/` forwards to Manzl and `/projects/sanad/` forwards to Miara.
 
-Product screenshots use fictional data. Quote Operations was captured in its hosted sample. Miara and Manzl were captured from real application components in isolated local demos; the Miara screens date from September 2026 and still carry the earlier Oris AI name. Manzl’s gallery also holds three screens from the separate Aqd demo, labelled as a tenancy pack demo that is being merged into Manzl. Frame presents actual personal-planner screenshots only; phone acceptance is pending. Dubai Game shows concept art, not gameplay. The screenshots demonstrate interfaces, not live customer activity or production backend acceptance.
+Product screenshots use fictional data. Quote Operations was captured in its hosted sample. Miara and Manzl were captured from real application components in isolated local demos; the Miara screens date from September 2026 and still carry the earlier Oris AI name. Manzl’s gallery also holds three screens from the separate Aqd demo, labelled as a tenancy pack demo that is being merged into Manzl. Frame presents actual personal-planner screenshots only; phone acceptance is pending. The screenshots demonstrate interfaces, not live customer activity or production backend acceptance.
 
 ## Product notes
 
@@ -62,7 +62,7 @@ Industry, users, buyer, market, features and status on each card, and in the sum
 
 To add one, append an entry to `projects` in `content/projects.json` at the position it should take on the homepage. The build stops with a message naming any missing field. An entry needs:
 
-- `slug`, `name`, `theme` (`plain` unless it has its own wordmark style), `category`, `model` (`B2B` puts it under Business; anything else under Side projects), `modelDescription`, `audience`, `buyer`, `users`, `market`, `languages`, `stage`, optional `cardStage` and `cardAudience`.
+- `slug`, `name`, `theme` (`plain` unless it has its own wordmark style), `category`, `model` (`B2B` puts it under Business; anything else under Personal), `modelDescription`, `audience`, `buyer`, `users`, `market`, `languages`, `stage`, optional `cardStage` and `cardAudience`.
 - `headline` (two lines), `summary`, `positioning`, `outcome`, `overview` (`type` and `text`), `features`, `useCases`, `workflow` (three steps), `deliverables`, `stack`.
 - `technicalReadiness`, `commercialReadiness`, `readinessChecks` (at least three, each `passed`, `open` or `not-checked`), `demoNote`, `nextAction`, `nextFocus`, `updatedAt` and dated `updates`.
 - `website` and `demoUrl` (HTTPS or `null`), optional `demoLabel`.
@@ -88,7 +88,6 @@ Miara, Manzl and Quote Operations were checked against their code and live sites
 - **Quote Operations:** public sample at quote-operations.vercel.app with fictional products and prices. It reads English or Arabic request text or a PDF with AI in a team workspace, shows suggested products and price sources, flags missing details and requires a second person to approve before a versioned quotation is produced. Automated tests and browser checks pass. A customer’s own catalogue and prices cannot be loaded yet; that is the next step, then a first pilot. No verified paying customers.
 - **Stackline:** one offline HTML file with a fictional sample plant. All 35 automated tests pass. Its wear forecast was tested on one published nine-year record. Nothing else has been tested on a plant and no chlor-alkali engineer has reviewed it. No customers. Next: one plant engineer’s review, then one plant’s own readings.
 - **Frame:** Frame is a private personal planner: capture → review → plan → complete. Full-PRD readiness remains 75%. Build 42 passed 305 native tests with zero failures, signed and uploaded successfully on 4 October 2026 at 13:04 Dubai, and is verified Testing in the existing private Owner Testing group with one tester and saved instructions. Recorded routine days preserve original activities, dates and timezones using shared checks with correction and Undo; unknown one-off completion dates remain disclosed. Physical installation of build 42, history UI, full accessibility, phone voice/AI/alerts and live Calendar/Reminders still need acceptance. Widgets, sync, contacts and dedicated health/finance modules remain incomplete.
-- **Dubai Game:** a future project in preproduction, paused art review and prototype source; no verified playable consumer release or approved final art.
 
 Public samples use fictional data. Source code for the products is private. Never publish credentials, private customer records or unsupported revenue/traction claims in this repository.
 

@@ -36,14 +36,6 @@ export const glance = {
     features: ['Finds the electrolyzer wasting electricity', 'Explains the likely cause', 'Compares when to replace membranes', 'Reads the plant’s own CSV or Excel files'],
     status: 'Offline demo. No plant pilot yet.'
   },
-  'dubai-game': {
-    what: 'A game world set in Dubai',
-    industry: 'Games', for: 'Players interested in Emirati stories',
-    where: 'Set in Dubai',
-    features: ['Downtown and Marina concept art', 'Early movement and photography prototypes'],
-    featuresLabel: 'So far',
-    status: 'Future project. Nothing to play yet.'
-  },
   frame: {
     what: 'A private daily planner for iPhone',
     industry: 'Personal productivity', for: 'The owner and close friends',
