@@ -51,62 +51,6 @@
       "thumb": "/media/gallery/frame-ocean-establishing-thumb.webp"
     },
     {
-      "slug": "dubai-game",
-      "id": "dubai-downtown",
-      "source": "docs/media/dubai-downtown.webp",
-      "src": "/media/dubai-downtown.webp",
-      "thumb": "/media/gallery/dubai-downtown-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-marina",
-      "source": "docs/media/dubai-marina.webp",
-      "src": "/media/dubai-marina.webp",
-      "thumb": "/media/gallery/dubai-marina-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-marina-cafe",
-      "source": "Dubai Game/assets/previous-exploration/marina-concept.png",
-      "src": "/media/gallery/dubai-marina-cafe.webp",
-      "thumb": "/media/gallery/dubai-marina-cafe-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-downtown-evening",
-      "source": "Dubai Game/assets/images/CAL-LOC-01-1-B.png",
-      "src": "/media/gallery/dubai-downtown-evening.webp",
-      "thumb": "/media/gallery/dubai-downtown-evening-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-madinat",
-      "source": "Dubai Game/assets/images/LOC-16-1-madinat-establishing.png",
-      "src": "/media/gallery/dubai-madinat.webp",
-      "thumb": "/media/gallery/dubai-madinat-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-al-seef",
-      "source": "Dubai Game/assets/images/LOC-15-1-al-seef-establishing.png",
-      "src": "/media/gallery/dubai-al-seef.webp",
-      "thumb": "/media/gallery/dubai-al-seef-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-atlantis",
-      "source": "Dubai Game/assets/images/LOC-05-1-atlantis-palm-establishing.png",
-      "src": "/media/gallery/dubai-atlantis.webp",
-      "thumb": "/media/gallery/dubai-atlantis-thumb.webp"
-    },
-    {
-      "slug": "dubai-game",
-      "id": "dubai-al-fahidi",
-      "source": "Dubai Game/assets/images/LOC-07-1-al-fahidi-establishing.png",
-      "src": "/media/gallery/dubai-al-fahidi.webp",
-      "thumb": "/media/gallery/dubai-al-fahidi-thumb.webp"
-    },
-    {
       "slug": "quote-operations",
       "id": "quote-requests",
       "source": "Quote Operations/Media/requests.png",

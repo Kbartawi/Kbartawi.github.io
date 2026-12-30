@@ -21,7 +21,6 @@ Avoid motivational slogans, founder manifestos, rhyming sales lines and claims t
 - [ ] One consistent two-column project grid on desktop; one column on phone. Equal card structure and visual height at each breakpoint.
 - [ ] Each card immediately explains the product with relevant imagery, outcome, audience and stage.
 - [ ] Frame describes its current private personal-planner workflow: capture, review, plan and complete. Separate current simulator screens from historical voice-memory/video concepts and do not imply full phone or AI acceptance.
-- [ ] Dubai Game uses the actual project’s Marina/Downtown/Burj assets. Do not substitute a newly invented old-town image. Label concept art and avoid gameplay claims.
 - [ ] Preserve product-specific branding within one system of spacing, navigation and controls.
 - [ ] Each project page includes overview, capabilities, audience, use cases, workflow, deliverables, technical/commercial readiness, verification gates, stack and next milestone.
 - [ ] Each project has a curated gallery. Match approved visual references; preserve complete images and landmarks. Clearly distinguish real product screens, public website captures, sample data and generated concept artwork.
@@ -34,7 +33,7 @@ Avoid motivational slogans, founder manifestos, rhyming sales lines and claims t
 
 ## Portfolio scope and verification (29 December 2026)
 
-The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl, Quote Operations and Stackline as products, then Dubai Game and Frame as side projects. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
+The owner reduced the portfolio from thirteen entries. It now shows ReadyCheck, Miara, Manzl, Quote Operations and Stackline as products, then Frame as a personal project. Dubai Game was removed on 30 December 2026 at the owner’s request. The approved cards, layout, typography and themes are unchanged. The earlier sections below are dated records and still name the projects shown at the time.
 
 | Area | Result | Evidence |
 | --- | --- | --- |

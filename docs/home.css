@@ -217,7 +217,6 @@ h2 { font-weight: 550; font-size: clamp(40px, 3.65vw, 56px); line-height: 1.05; 
 .stackline { --card: #d9dbe6; --type: #1f2438; }
 .readycheck { --card: #cdebdc; --type: #063f34; }
 .frame { --card: #ece3d6; }
-.dubai-game { --card: #273351; --type: white; }
 .projects {
   display: grid;
   grid-template-columns: repeat(2,minmax(0,1fr));

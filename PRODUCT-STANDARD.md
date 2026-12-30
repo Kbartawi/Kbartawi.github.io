@@ -1,6 +1,6 @@
 # Product review standard
 
-The portfolio covers AI products for hospitality, customer support, leasing and equipment quotations, an engineering tool for industrial plants, and two side projects: a game in preproduction and a private personal planner. Each project has its own audience and development stage. This document defines how that progress is described and reviewed.
+The portfolio covers AI products for hospitality, customer support, leasing and equipment quotations, an engineering tool for industrial plants, and one personal project: a private personal planner. Each project has its own audience and development stage. This document defines how that progress is described and reviewed.
 
 ## What each project should explain
 
@@ -35,7 +35,7 @@ Study direct competitors and the manual alternative for the same customer task. 
 
 Use professional, human language. Explain the customer, purpose, current capability and next milestone. Keep the website, GitHub bio and project READMEs consistent without forcing identical copy onto different products.
 
-Use **Problem** when there is a customer problem and **Concept** for exploratory work. Present Dubai Game as a game in preproduction. Label concept artwork, fictional sample data and real product captures accurately. Preserve each product’s identity within a consistent visual system.
+Use **Problem** when there is a customer problem and **Concept** for exploratory work. Label concept artwork, fictional sample data and real product captures accurately. Preserve each product’s identity within a consistent visual system.
 
 Avoid vague slogans, casual hobby framing, invented traction and unsupported claims of superiority. A useful description should help someone understand the product and assess the evidence.
 

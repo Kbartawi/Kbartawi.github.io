@@ -55,7 +55,7 @@ function hero(intro) {
 }
 
 // Business products are sold to companies; everything else is a side project.
-const filters = { all: 'All work', business: 'Business', side: 'Side projects' };
+const filters = { all: 'All work', business: 'Business', side: 'Personal' };
 function category(project) {
   return project.model === 'B2B' ? 'business' : 'side';
 }
@@ -82,8 +82,7 @@ const covers = {
   'quote-operations': ['Sample data', 'quote-review.webp'],
   oris: ['Local demo · Fictional data', 'oris-product-inbox.webp'],
   manzl: ['Local demo · Seed data', 'manzl-product-pipeline.webp'],
-  frame: ['Simulator · Build 33', 'Frame33-Today.png', 'Frame33-Search.png'],
-  'dubai-game': ['Concept art · Not gameplay', 'dubai-downtown.webp']
+  frame: ['Simulator · Build 33', 'Frame33-Today.png', 'Frame33-Search.png']
 };
 
 function cover(p, index) {
@@ -91,7 +90,7 @@ function cover(p, index) {
   const chosen = p.cover ? [p.cover.caption, ...(p.cover.files || [])] : covers[p.slug];
   if (!chosen || typeof chosen[0] !== 'string' || !chosen[0].trim() || chosen.length < 2 || chosen.length > 3) throw new Error('Choose a cover caption and one or two gallery images for ' + p.slug);
   const [caption, ...files] = chosen;
-  const kind = files.length === 2 ? 'phones' : p.slug === 'dubai-game' ? 'world' : 'desktop';
+  const kind = files.length === 2 ? 'phones' : 'desktop';
   const loading = index < 2 ? 'eager' : 'lazy';
   const images = files.map(file => {
     const shot = p.gallery.items.find(item => item.src.endsWith('/' + file));
