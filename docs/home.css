@@ -212,7 +212,7 @@ h2 { font-weight: 550; font-size: clamp(40px, 3.65vw, 56px); line-height: 1.05; 
 
 /* Each cover uses a fixed colour of its own, like ink on a book jacket. */
 .quote-operations { --card: #d7e6df; --type: #123e35; }
-.oris { --card: #f9daca; --type: #512615; }
+.oris { --card: #ffebd2; --type: #382319; }
 .manzl { --card: #d6e5ef; --type: #163345; }
 .stackline { --card: #d9dbe6; --type: #1f2438; }
 .readycheck { --card: #cdebdc; --type: #063f34; }
@@ -239,7 +239,9 @@ h3 {
   letter-spacing: -.042em;
   line-height: 1.12;
 }
-.oris h3 span { color: #c25532; font-size: .85em; margin-left: .12em; vertical-align: top; }
+.oris .desktop .art { padding: .3% 0 0; }
+.oris .desktop img { width: auto; height: 100%; border-radius: 1.2cqw; }
+.oris .caption { font-size: clamp(10px, 2cqw, 12px); }
 .card-arrow {
   display: grid;
   place-items: center;

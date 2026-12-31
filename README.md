@@ -9,7 +9,7 @@ A founder portfolio covering AI products for hospitality, customer support, leas
 Products, in homepage order:
 
 1. [ReadyCheck](https://kbartawi.github.io/projects/readycheck/): room inspections for holiday homes and hotels.
-2. [Miara](https://kbartawi.github.io/projects/oris/): AI customer support in Arabic and English. The address keeps the earlier `oris` slug.
+2. [Miara](https://kbartawi.github.io/projects/oris/) brings Arabic and English web chat into one support inbox. [Visit the website](https://trymiara.com/).
 3. [Manzl](https://kbartawi.github.io/projects/manzl/): AI leasing assistant for UAE property teams, shown as a guided demo.
 4. [Quote Operations](https://kbartawi.github.io/projects/quote-operations/): a public sample of AI quoting for equipment distributors.
 5. [Stackline](https://kbartawi.github.io/projects/stackline/): an offline demo about electricity and membrane wear in chlor-alkali plants.
@@ -18,7 +18,13 @@ Personal project: [Frame](https://kbartawi.github.io/projects/frame/), a private
 
 On 29 December 2026 the portfolio was reduced from thirteen entries. Aqd, Sanad, Scribe, Clarity, Cadence, Apollo and Mandoob are no longer presented. Aqd’s tenancy pack is being merged into Manzl and Sanad’s planned features into Miara, so `/projects/aqd/` forwards to Manzl and `/projects/sanad/` forwards to Miara.
 
-Product screenshots use fictional data. Quote Operations was captured with sample data. Its draft preparation screen comes from a local test, because the public sample does not run live AI. Miara and Manzl were captured from real application components in isolated local demos; the Miara screens date from September 2026 and still carry the earlier Oris AI name. Manzl’s gallery also holds three screens from the separate Aqd demo, labelled as a tenancy pack demo that is being merged into Manzl. Frame presents actual personal-planner screenshots only; phone acceptance is pending. The screenshots demonstrate interfaces, not live customer activity or production backend acceptance.
+Product screenshots use fictional data. Quote Operations was captured with sample data. Its draft preparation screen comes from a local test, because the public sample does not run live AI. Miara and Manzl use real application components rendered locally with fictional records. Manzl’s gallery also holds three screens from the separate Aqd demo, labelled as a tenancy pack demo that is being merged into Manzl. Frame presents actual personal-planner screenshots only; phone acceptance is pending. The screenshots demonstrate interfaces, not live customer activity or production backend acceptance.
+
+## Miara · From the gate to the inbox
+
+[![Miara’s homepage with the illustrative driver and the road through the desert](docs/media/gallery/miara-site.webp)](https://trymiara.com/)
+
+A driver needs help at the gate. [Explore the support desk](https://kbartawi.github.io/projects/oris/#gallery-product) to see an Arabic conversation, the teammate who takes over and the documents available to the team. The app screens use fictional data. The website’s voice sample is illustrative.
 
 ## Product notes
 
@@ -83,7 +89,7 @@ Repository: `Kbartawi/Kbartawi.github.io`. GitHub Pages uses **Deploy from a bra
 The Miara, Manzl, Quote Operations and Stackline facts below were checked on 30 December 2026.
 
 - **ReadyCheck:** see Product notes above.
-- **Miara:** deployed at trymiara.com. Sign-up creates a workspace, a business uploads documents, and the assistant answers from them on a web widget in Arabic and English. Staff can reply from the dashboard and subscription checkout exists. WhatsApp is built and switched off. It needs Meta business verification and one setting. Automated tests pass on the live code. It answers questions only: no actions in a customer’s systems yet. A larger next version is built and in review. It is not released. No verified paying customers.
+- **Miara** was reviewed on 31 December 2026. Web chat is the available channel. Voice and WhatsApp are unavailable. The five images cover the public site on desktop and phone and the local dashboard. Live tenant acceptance and customer outcomes still need verification.
 - **Manzl:** the website and a guided demo are live at manzl.vercel.app in English and Arabic. The demo shows how Reem qualifies a rental enquiry (budget, area, move-in date, cheques), proposes a viewing slot and writes a handoff summary. WhatsApp is simulated and the data is fictional. The team product is built and in review. It is not released and not hosted. No customers and no pilot yet. Next: hosting, a live WhatsApp number, real viewing slots from a customer, and the tenancy pack.
 - **Quote Operations:** public sample at quote-operations.vercel.app with fictional companies, products and prices. It shows a prepared request, suggested products and price sources, flags missing details and requires a second person to approve before a versioned quotation is produced. It does not run live AI. Automated tests and browser checks pass. The team product, where AI reads English or Arabic text or a PDF, is built and in review. It is not released, so a customer’s own catalogue and prices cannot be loaded yet. No verified customers.
 - **Stackline:** one offline HTML file with invented plant data. It is not released and not for plant decisions. 35 automated tests pass. Its wear forecast was tested on one published record. Nothing else has been tested on a plant and no plant engineer has reviewed its rules. No customers. Next: one plant engineer’s review, then one plant’s own readings.

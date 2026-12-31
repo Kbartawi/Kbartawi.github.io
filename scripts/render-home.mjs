@@ -80,7 +80,7 @@ function toolbar(projects) {
 const covers = {
   readycheck: ['Web beta · Fictional data', 'readycheck-assistant-visit.webp', 'readycheck-camera.webp'],
   'quote-operations': ['Sample data', 'quote-review.webp'],
-  oris: ['Local demo · Fictional data', 'oris-product-inbox.webp'],
+  oris: ['Website · Illustrative voice', 'miara-site.webp'],
   manzl: ['Local demo · Seed data', 'manzl-product-pipeline.webp'],
   frame: ['Simulator · Build 33', 'Frame33-Today.png', 'Frame33-Search.png']
 };
@@ -110,7 +110,7 @@ function card(p, index) {
   return `<article class="project-card ${id}" data-category="${category(p)}">
       <a class="card-link" href="/projects/${id}/" aria-labelledby="name-${id} title-${id}" aria-describedby="stage-${id}">
         <div class="card-head">
-          <h3 id="name-${id}">${escape(p.name)}${p.slug === 'oris' ? '<span aria-hidden="true">✳</span>' : ''}</h3>
+          <h3 id="name-${id}">${escape(p.name)}</h3>
           <span class="card-arrow">${icon('out')}</span>
         </div>
         ${cover(p, index)}
@@ -169,7 +169,7 @@ export function renderHome(data, origin = 'https://kbartawi.github.io') {
   <link rel="preload" as="font" type="font/woff" href="/fonts/InstrumentSerif-Italic.woff" crossorigin>
   <script src="/home.js"></script>
   <link rel="stylesheet" href="/fonts.css">
-  <link rel="stylesheet" href="/home.css">
+  <link rel="stylesheet" href="/home.css?v=20261231">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

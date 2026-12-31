@@ -60,3 +60,9 @@ The portfolio now shows fewer projects, so the sections above describe some file
 ## Stackline screens, 29 December 2026
 
 `stackline-overview`, `stackline-electrolyzer`, `stackline-actions` and `stackline-load-plan` were captured in Chromium from the offline demo file, version 0.5.0, with its built-in fictional plant. The equipment library screen is not used because it names other manufacturers.
+
+## Miara · 31 December 2026
+
+The Miara gallery replaces the three September Oris examples. The existing project address remains /projects/oris/. The desktop and mobile screenshots show the public homepage at https://trymiara.com/ with first-party assets, scripts disabled and the opening artwork visible. The driver portrait and voice are synthetic. The voice-to-ticket story is illustrative.
+
+The inbox, Arabic conversation and knowledge base show Miara’s current dashboard components rendered in an isolated local copy with a synthetic user and intercepted API responses. All names, messages, documents and counts are fictional. No production customer data, hosted sign-in or live channel was used. The interface includes voice-related labels even though voice is unavailable. The card, share image and README use the public desktop shot. Full-size images and thumbnails are catalogued in content/gallery-sources.json.

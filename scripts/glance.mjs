@@ -9,11 +9,11 @@ export const glance = {
     status: 'Web beta you can try. Preparing a first pilot.'
   },
   oris: {
-    what: 'AI customer service agent in Arabic and English',
-    industry: 'Retail, travel and hospitality, technology, telecoms', for: 'Customer service teams', buyer: 'Heads of customer service and operations',
+    what: 'Arabic and English customer support in web chat',
+    industry: 'Retail, hospitality, travel and delivery', for: 'Customer service teams', buyer: 'Heads of customer service and operations',
     where: 'Arabic-speaking markets · Arabic and English',
-    features: ['Answers from documents the business uploads', 'Works in a chat on the business’s website', 'Replies in Arabic and English', 'Staff can read every chat and reply'],
-    status: 'Live on web chat. WhatsApp is switched off. No verified paying customers yet.'
+    features: ['Uses the team’s own guides and policies', 'Supports Arabic and English web chat', 'Shows who is answering each chat', 'Lets a teammate take over and reply'],
+    status: 'Web chat available. Voice and WhatsApp unavailable. No verified paying customers yet.'
   },
   manzl: {
     what: 'AI leasing assistant for residential property',
